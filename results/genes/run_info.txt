@@ -1,0 +1,15 @@
+Time	Step	Details
+2026-12-29 18:52:47	session started	seed=1234; workers=2; program=PathOlogist 2026.19; python=3.13.18; numpy=2.6.0; scipy=1.18.1
+2026-12-29 18:52:48	raw counts loaded	file=data/counts.txt; genes=12000; samples=46; zeros=9.5%; genes_all_zero=9
+2026-12-29 18:52:48	gene annotation	type=Ensembl gene ID; species=human; genes=Entrez Gene ID; linked=11998; rows_in_file=12000
+2026-12-29 18:52:48	designation	role=Condition; column=Condition
+2026-12-29 18:52:48	designation	role=Survival; column=Survival
+2026-12-29 18:52:48	designation	role=Censor; column=Censor
+2026-12-29 18:52:48	sample metadata	file=data/metadata.csv; columns=Condition, Oxygen_percent, Batch, Sex, Age, Lactate_mM, Survival, Censor
+2026-12-29 18:52:48	designation	role=Condition; column=Condition
+2026-12-29 18:52:48	designation	role=Value; column=Lactate_mM
+2026-12-29 18:52:48	normalized	method=TMM + voom log2-CPM; genes=11998; counts=raw; offset=5.805881; factors=0.980-1.015
+2026-12-29 18:52:48	gene filter (gene analysis only)	low_normalized_count=below 10; samples=10; samples_from=smallest condition; genes_kept=9586; genes_left_out=2412
+2026-12-29 18:52:48	sample QC	genes=9586; similarity=pearson; pca_genes=500; scaled=False; pc1=6.5%; pc2=5.3%; to_check=S17
+2026-12-29 18:52:48	heatmap	level=gene; rows=96; samples=46
+2026-12-29 18:52:52	saved	files=14; items=gene_annotation (gene_annotation_used.txt), gene_filter (gene_filter.txt), libraries (library_sizes.txt), norm_plot (normalization_overview.png), qc_table (qc_samples.txt), qc_pca (qc_pca.png), qc_share (qc_components.png), qc_plot (qc_measures.png), heatmap_samples (heatmap_samples.png), heatmap_genes (heatmap_genes.png)

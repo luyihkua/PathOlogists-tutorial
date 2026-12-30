@@ -1,0 +1,7 @@
+Pathway	Metric	Normoxia	Mild_hypoxia	Severe_hypoxia	Reoxygenation
+glycolysis(reactome)	activity	0.392	0.714	0.703	0.361
+glycolysis(reactome)	consistency	0.522	0.845	0.833	0.491
+hif-1-alpha transcription factor network(nci/nature)	activity	0.973	0.982	0.984	0.970
+hif-1-alpha transcription factor network(nci/nature)	consistency	0.377	0.876	0.878	0.371
+cell cycle: g1/s check point(biocarta)	activity	0.888	0.927	0.443	0.409
+cell cycle: g1/s check point(biocarta)	consistency	0.851	0.866	0.827	0.839

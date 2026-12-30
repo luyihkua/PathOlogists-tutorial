@@ -1,0 +1,15 @@
+Time	Step	Details
+2026-12-29 18:53:54	session started	seed=1234; workers=2; program=PathOlogist 2026.19; python=3.13.18; numpy=2.6.0; scipy=1.18.1
+2026-12-29 18:53:54	raw counts loaded	file=data/counts_with_batch.txt; genes=12000; samples=46; zeros=10.2%; genes_all_zero=21
+2026-12-29 18:53:54	gene annotation	type=Ensembl gene ID; species=human; genes=Entrez Gene ID; linked=11998; rows_in_file=12000
+2026-12-29 18:53:54	designation	role=Condition; column=Condition
+2026-12-29 18:53:54	designation	role=Survival; column=Survival
+2026-12-29 18:53:54	designation	role=Censor; column=Censor
+2026-12-29 18:53:54	sample metadata	file=data/metadata.csv; columns=Condition, Oxygen_percent, Batch, Sex, Age, Lactate_mM, Survival, Censor
+2026-12-29 18:53:54	batch column	column=Batch
+2026-12-29 18:53:55	batch effect corrected	method=ComBat; priors=parametric; adjusted=mean and spread; reference_batch=none; column=Batch; batches=2; condition=kept; genes=11469; unchanged=508; variance_by_batch=22.9% before, 0.0% after
+2026-12-29 18:53:55	normalized	method=TMM + voom log2-CPM; genes=11998; counts=batch-corrected; offset=5.878690; factors=0.975-1.025
+2026-12-29 18:53:55	gene filter (gene analysis only)	low_normalized_count=below 10; samples=10; samples_from=smallest condition; genes_kept=9504; genes_left_out=2494
+2026-12-29 18:53:55	batch column	column=Batch
+2026-12-29 18:53:55	differential expression test	method=limma-voom algorithm; compared=Severe_hypoxia; reference=Normoxia; samples=24; genes_tested=9504; genes_filtered=2494; df_prior=3.39489; s2_prior=1.00324; span=0.421745; zeros=as limma; batch=in the model; lfc=1.0; fdr=0.05; up=95; down=91
+2026-12-29 18:53:56	saved	files=5; items=batch_pca (batch_pca.png), batch_summary (batch_effect_samples.txt), deg (deg_results.txt)

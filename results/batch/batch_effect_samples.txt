@@ -1,0 +1,3 @@
+Batch	Mild_hypoxia	Normoxia	Reoxygenation	Severe_hypoxia
+run1	6	6	5	6
+run2	6	6	5	6

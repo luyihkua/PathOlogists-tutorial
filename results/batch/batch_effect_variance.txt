@@ -1,0 +1,3 @@
+Explained_by	Percent_before	Percent_after	Percent_by_chance
+Batch	22.91	0.01842	2.222
+Condition	12.02	15.96	6.667

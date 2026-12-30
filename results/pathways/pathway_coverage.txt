@@ -1,0 +1,2057 @@
+Pathway	Interactions	Scored_activity	Scored_consistency	Scored_with_genes_skipped
+a4b7 integrin signaling(nci/nature)	4	4	4	0
+a6b1 and a6b4 integrin signaling(nci/nature)	31	31	31	0
+abasic sugar-phosphate removal via the single-nucleotide replacement pathway(reactome)	2	2	2	0
+abc transporters in lipid homeostasis(reactome)	11	11	11	0
+abc-family protein mediated transport(reactome)	27	27	27	0
+abo blood group biosynthesis(reactome)	7	7	7	0
+acetylation and deacetylation of rela in nucleus(biocarta)	9	9	8	2
+acetylation(reactome)	4	4	4	0
+acetylcholine inhibits contraction of outer hair cells(reactome)	4	4	4	0
+acetylcholine neurotransmitter release cycle(reactome)	6	6	6	0
+acetylcholine regulates insulin secretion(reactome)	7	7	7	0
+acrosome reaction and sperm:oocyte membrane binding(reactome)	3	3	3	0
+actions of nitric oxide in the heart(biocarta)	31	31	31	2
+activated notch1 transmits signal to the nucleus(reactome)	21	21	21	0
+activated ntrk2 signals through cdk5(reactome)	6	6	6	0
+activated ntrk2 signals through frs2 and frs3(reactome)	7	7	7	0
+activated ntrk2 signals through fyn(reactome)	7	7	7	0
+activated ntrk2 signals through pi3k(reactome)	2	2	2	0
+activated ntrk2 signals through plcg1(reactome)	3	3	3	0
+activated ntrk2 signals through ras(reactome)	4	4	4	0
+activated ntrk3 signals through pi3k(reactome)	5	5	5	0
+activated ntrk3 signals through plcg1(reactome)	3	3	3	0
+activated ntrk3 signals through ras(reactome)	4	4	4	0
+activated pkn1 stimulates transcription of ar (androgen receptor) regulated genes klk2 and klk3(reactome)	11	11	11	0
+activated tak1 mediates p38 mapk activation(reactome)	5	5	5	0
+activation and oligomerization of bak protein(reactome)	3	3	3	0
+activation of ampa receptors(reactome)	5	5	5	0
+activation of ampk downstream of nmdars(reactome)	3	3	3	0
+activation of anterior hox genes in hindbrain development during early embryogenesis(reactome)	49	49	49	0
+activation of atr in response to replication stress(reactome)	9	9	9	0
+activation of bad and translocation to mitochondria(reactome)	5	5	5	0
+activation of bid and translocation to mitochondria(reactome)	4	4	4	0
+activation of bim and translocation to mitochondria(reactome)	2	2	2	0
+activation of bmf and translocation to mitochondria(reactome)	2	2	2	0
+activation of c3 and c5(reactome)	5	5	5	2
+activation of ca-permeable kainate receptor(reactome)	2	2	2	0
+activation of camp-dependent protein kinase pka(biocarta)	5	5	5	1
+activation of caspases through apoptosome-mediated cleavage(reactome)	2	2	2	0
+activation of csk by camp-dependent protein kinase inhibits signaling through the t cell receptor(biocarta)	11	11	10	5
+activation of g protein gated potassium channels(reactome)	3	3	3	0
+activation of gene expression by srebf (srebp)(reactome)	45	45	45	0
+activation of irf3, irf7 mediated by tbk1, ikkε (ikbke)(reactome)	15	15	15	0
+activation of matrix metalloproteinases(reactome)	27	27	27	0
+activation of na-permeable kainate receptors(reactome)	2	2	2	0
+activation of nf-kappab in b cells(reactome)	10	10	10	0
+activation of nima kinases nek9, nek6, nek7(reactome)	4	4	4	0
+activation of noxa and translocation to mitochondria(reactome)	5	5	5	0
+activation of pkb(reactome)	3	3	3	0
+activation of pkc through g-protein coupled receptors(biocarta)	7	7	6	2
+activation of ppargc1a (pgc-1alpha) by phosphorylation(reactome)	2	2	2	0
+activation of puma and translocation to mitochondria(reactome)	5	5	5	0
+activation of rac1 downstream of nmdars(reactome)	6	6	6	0
+activation of rac1(reactome)	4	4	4	0
+activation of ras in b cells(reactome)	2	2	2	0
+activation of rrna expression by ercc6 (csb) and ehmt2 (g9a)(reactome)	4	4	4	0
+activation of smo(reactome)	13	13	13	0
+activation of src by protein-tyrosine phosphatase alpha(biocarta)	9	9	9	2
+activation of stat3 by cadherin engagement(reactome)	33	33	32	0
+activation of the ap-1 family of transcription factors(reactome)	5	5	5	0
+activation of the mrna upon binding of the cap-binding complex and eifs, and subsequent binding to 43s(reactome)	6	6	6	0
+activation of the phototransduction cascade(reactome)	8	8	8	0
+activation of the pre-replicative complex(reactome)	9	9	9	0
+activation of the tfap2 (ap-2) family of transcription factors(reactome)	4	4	4	0
+activation, translocation and oligomerization of bax(reactome)	4	4	4	0
+acyl chain remodeling of cl(reactome)	12	12	12	0
+acyl chain remodeling of dag and tag(reactome)	8	8	8	0
+acyl chain remodelling of pc(reactome)	9	9	9	0
+acyl chain remodelling of pe(reactome)	9	9	9	0
+acyl chain remodelling of pg(reactome)	10	10	10	0
+acyl chain remodelling of pi(reactome)	6	6	6	0
+acyl chain remodelling of ps(reactome)	8	8	8	0
+adenosine p1 receptors(reactome)	2	2	2	0
+adenylate cyclase activating pathway(reactome)	4	4	4	0
+adenylate cyclase inhibitory pathway(reactome)	5	5	5	0
+adhesion and diapedesis of granulocytes(biocarta)	7	6	3	4
+adhesion and diapedesis of lymphocytes(biocarta)	7	7	7	4
+adp signalling through p2y purinoceptor 1(reactome)	7	7	7	0
+adp signalling through p2y purinoceptor 12(reactome)	4	4	4	0
+adp-ribosylation factor(biocarta)	5	5	5	3
+adrenaline signalling through alpha-2 adrenergic receptor(reactome)	1	1	1	0
+adrenaline,noradrenaline inhibits insulin secretion(reactome)	6	6	6	0
+adrenoceptors(reactome)	13	13	13	0
+advanced glycosylation endproduct receptor signaling(reactome)	4	4	4	0
+aggrephagy(reactome)	15	15	15	0
+agmatine biosynthesis(reactome)	2	2	2	0
+agrin in postsynaptic differentiation(biocarta)	30	30	30	0
+ahr signal transduction pathway(biocarta)	5	5	4	0
+akap95 role in mitosis and chromosome dynamics(biocarta)	8	8	6	0
+akt phosphorylates targets in the cytosol(reactome)	9	9	9	0
+akt phosphorylates targets in the nucleus(reactome)	4	4	4	0
+akt signaling pathway(biocarta)	21	21	15	0
+akt-mediated inactivation of foxo1a(reactome)	2	2	2	0
+alanine metabolism(reactome)	4	4	4	0
+alk in cardiac myocytes(biocarta)	21	21	16	0
+alk1 pathway(nci/nature)	2	2	0	0
+alk1 signaling events(nci/nature)	28	28	28	0
+alk2 signaling events(nci/nature)	7	7	7	0
+alkbh2 mediated reversal of alkylation damage(reactome)	6	6	6	0
+alkbh3 mediated reversal of alkylation damage(reactome)	6	6	6	0
+alpha-defensins(reactome)	12	12	12	1
+alpha-linolenic acid (ala) metabolism(reactome)	15	15	15	0
+alpha-oxidation of phytanate(reactome)	8	8	8	0
+alpha-synuclein signaling(nci/nature)	41	40	34	13
+alpha4 beta1 integrin signaling events(nci/nature)	40	40	40	1
+alpha6 beta4 integrin-ligand interactions(nci/nature)	6	6	6	0
+alpha9 beta1 integrin signaling events(nci/nature)	29	29	28	1
+alphae beta7 integrin cell surface interactions(nci/nature)	1	1	1	0
+alpk1 signaling pathway(reactome)	10	10	10	0
+alternative complement activation(reactome)	9	9	9	0
+alternative complement pathway(biocarta)	14	14	13	2
+alternative nf-kappab pathway(nci/nature)	10	10	10	0
+amb2 integrin signaling(nci/nature)	24	24	24	4
+amino acid transport across the plasma membrane(reactome)	35	35	35	0
+amino acids regulate mtorc1(reactome)	12	12	12	0
+ampk inhibits chrebp transcriptional activation activity(reactome)	4	4	4	0
+ampk-induced erad and lysosome mediated degradation of pd-l1(cd274)(reactome)	5	5	5	0
+amplification and propagation of coagulation cascade(reactome)	15	15	15	0
+amplification of signal from unattached kinetochores via a mad2 inhibitory signal(reactome)	4	4	4	0
+anchoring fibril formation(reactome)	4	4	4	0
+anchoring of the basal body to the plasma membrane(reactome)	9	9	9	0
+androgen biosynthesis(reactome)	10	10	10	0
+androgen-mediated signaling(nci/nature)	2	2	0	0
+angiopoietin receptor tie2-mediated signaling(nci/nature)	53	53	53	0
+angiotensin ii mediated activation of jnk pathway via pyk2 dependent signaling(biocarta)	26	26	26	0
+angiotensin-converting enzyme 2 regulates heart function(biocarta)	10	10	10	0
+antagonism of activin by follistatin(reactome)	2	2	2	0
+antigen activates b cell receptor (bcr) leading to generation of second messengers(reactome)	26	26	26	11
+antigen dependent b cell activation(biocarta)	12	12	11	5
+antigen presentation: folding, assembly and peptide loading of class i mhc(reactome)	16	16	16	1
+antigen processing and presentation(biocarta)	15	13	10	5
+antigen processing: ub, atp-independent proteasomal degradation(reactome)	2	2	2	0
+antigen processing: ubiquitination & proteasome degradation(reactome)	9	9	9	0
+antisense pathway(biocarta)	6	3	1	3
+ap-1 transcription factor network(nci/nature)	134	134	115	0
+apc-cdc20 mediated degradation of nek2a(reactome)	3	3	3	0
+apc/c:cdc20 mediated degradation of cyclin b(reactome)	3	3	3	0
+apc/c:cdc20 mediated degradation of securin(reactome)	3	3	3	0
+apc/c:cdh1 mediated degradation of cdc20 and other apc/c:cdh1 targeted proteins in late mitosis/early g1(reactome)	6	6	6	0
+apex1-independent resolution of ap sites via the single nucleotide replacement pathway(reactome)	9	9	9	0
+apoptosis induced dna fragmentation(reactome)	12	12	12	0
+apoptotic cleavage of cell adhesion proteins(reactome)	10	10	10	0
+apoptotic dna-fragmentation and tissue homeostasis(biocarta)	7	7	5	0
+apoptotic signaling in response to dna damage(biocarta)	24	24	20	0
+arachidonate production from dag(reactome)	3	3	3	0
+arf1 pathway(nci/nature)	39	39	39	11
+arf6 downstream pathway(nci/nature)	21	21	17	0
+arf6 signaling events(nci/nature)	49	49	45	0
+arf6 trafficking events(nci/nature)	41	37	33	4
+arl13b-mediated ciliary trafficking of inpp5e(reactome)	4	4	4	0
+arms-mediated activation(reactome)	6	6	6	0
+aryl hydrocarbon receptor signalling(reactome)	5	5	5	0
+aspartate and asparagine metabolism(reactome)	11	11	11	0
+assembly and cell surface presentation of nmda receptors(reactome)	23	23	23	0
+assembly of active lpl and lipc lipase complexes(reactome)	12	12	12	0
+assembly of collagen fibrils and other multimeric structures(reactome)	26	26	26	0
+assembly of the orc complex at the origin of replication(reactome)	11	11	11	0
+assembly of the pre-replicative complex(reactome)	23	23	23	0
+association of tric/cct with target proteins during biosynthesis(reactome)	2	2	2	0
+astrocytic glutamate-glutamine uptake and metabolism(reactome)	3	3	3	0
+asymmetric localization of pcp proteins(reactome)	7	7	6	0
+atf-2 transcription factor network(nci/nature)	68	68	68	0
+atf4 activates genes in response to endoplasmic reticulum stress(reactome)	9	9	9	0
+atf6 (atf6-alpha) activates chaperone genes(reactome)	10	10	10	0
+atf6 (atf6-alpha) activates chaperones(reactome)	15	15	15	0
+atf6b (atf6-beta) activates chaperones(reactome)	5	5	5	0
+atm pathway(nci/nature)	40	40	32	0
+atm signaling pathway(biocarta)	20	20	15	0
+atp sensitive potassium channels(reactome)	2	2	2	0
+atr signaling pathway(nci/nature)	28	28	25	0
+attachment of gpi anchor to upar(reactome)	2	2	2	0
+attenuation of gpcr signaling(biocarta)	14	8	7	5
+attenuation phase(reactome)	5	5	5	0
+atypical nf-kappab pathway(nci/nature)	21	21	21	2
+auf1 (hnrnp d0) binds and destabilizes mrna(reactome)	4	4	4	0
+aurka activation by tpx2(reactome)	2	2	2	0
+aurora a signaling(nci/nature)	29	29	27	2
+aurora b signaling(nci/nature)	35	35	34	0
+aurora c signaling(nci/nature)	4	4	4	0
+autodegradation of cdh1 by cdh1:apc/c(reactome)	2	2	2	0
+autodegradation of the e3 ubiquitin ligase cop1(reactome)	5	5	5	0
+axonal growth inhibition (rhoa activation)(reactome)	6	6	6	0
+axonal growth stimulation(reactome)	2	2	2	0
+b cell survival pathway(biocarta)	16	16	11	0
+b-wich complex positively regulates rrna expression(reactome)	3	3	3	0
+bard1 signaling events(nci/nature)	24	24	24	1
+basic mechanism of action of ppara pparb(d) and pparg and effects on gene expression(biocarta)	8	8	5	0
+basic mechanisms of sumoylation(biocarta)	12	12	10	2
+basigin interactions(reactome)	10	10	10	0
+bbsome-mediated cargo-targeting to cilium(reactome)	5	5	5	0
+bckdh synthesizes bcaa-coa from kic, kmva, kiv(reactome)	3	3	3	0
+bcr signaling pathway(biocarta)	32	32	29	0
+bcr signaling pathway(nci/nature)	74	74	74	0
+bdnf activates ntrk2 (trkb) signaling(reactome)	3	3	3	0
+beta defensins(reactome)	5	5	5	2
+beta oxidation of butanoyl-coa to acetyl-coa(reactome)	4	4	4	0
+beta oxidation of decanoyl-coa to octanoyl-coa-coa(reactome)	5	5	5	0
+beta oxidation of hexanoyl-coa to butanoyl-coa(reactome)	4	4	4	0
+beta oxidation of lauroyl-coa to decanoyl-coa-coa(reactome)	4	4	4	0
+beta oxidation of myristoyl-coa to lauroyl-coa(reactome)	4	4	4	0
+beta oxidation of octanoyl-coa to hexanoyl-coa(reactome)	4	4	4	0
+beta oxidation of palmitoyl-coa to myristoyl-coa(reactome)	4	4	4	0
+beta-arrestins in gpcr desensitization(biocarta)	9	9	9	8
+beta-catenin phosphorylation cascade(reactome)	4	4	4	0
+beta-oxidation of pristanoyl-coa(reactome)	11	11	11	0
+beta-oxidation of very long chain fatty acids(reactome)	13	13	13	0
+beta1 integrin cell surface interactions(nci/nature)	93	93	91	2
+beta2 integrin cell surface interactions(nci/nature)	33	33	33	0
+beta3 integrin cell surface interactions(nci/nature)	36	36	36	2
+beta5 beta6 beta7 and beta8 integrin cell surface interactions(nci/nature)	14	14	14	0
+betaklotho-mediated ligand binding(reactome)	2	2	2	0
+bh3-only proteins associate with and inactivate anti-apoptotic bcl-2 members(reactome)	5	5	5	0
+bicarbonate transporters(reactome)	4	4	4	0
+binding of tcf/lef:ctnnb1 to target gene promoters(reactome)	4	4	4	0
+bioactive peptide induced signaling pathway(biocarta)	25	25	25	0
+biogenic amines are oxidatively deaminated to aldehydes by maoa and maob(reactome)	5	5	5	0
+biosynthesis of d-series resolvins(reactome)	11	11	11	0
+biosynthesis of dha-derived sulfido conjugates(reactome)	13	13	13	0
+biosynthesis of dpan-3-derived 13-series resolvins(reactome)	3	3	3	0
+biosynthesis of dpan-3-derived maresins(reactome)	5	5	5	0
+biosynthesis of dpan-3-derived protectins and resolvins(reactome)	9	9	9	0
+biosynthesis of dpan-6 spms(reactome)	3	3	3	0
+biosynthesis of e-series 18(r)-resolvins(reactome)	7	7	7	0
+biosynthesis of e-series 18(s)-resolvins(reactome)	9	9	9	0
+biosynthesis of electrophilic ω-3 pufa oxo-derivatives(reactome)	20	20	20	0
+biosynthesis of epa-derived spms(reactome)	17	17	17	0
+biosynthesis of lipoxins (lx)(reactome)	9	9	9	0
+biosynthesis of maresin conjugates in tissue regeneration (mctr)(reactome)	4	4	4	0
+biosynthesis of maresin-like spms(reactome)	7	7	7	0
+biosynthesis of maresins(reactome)	13	13	13	0
+biosynthesis of protectin and resolvin conjugates in tissue regeneration (pctr and rctr)(reactome)	8	8	8	0
+biosynthesis of protectins(reactome)	6	6	6	0
+biotin transport and metabolism(reactome)	13	13	13	0
+bmal1:clock,npas2 activates circadian expression(reactome)	20	20	20	0
+bmp receptor signaling(nci/nature)	37	37	36	0
+bone remodeling(biocarta)	17	17	14	0
+branched-chain amino acid catabolism(reactome)	27	27	27	0
+brca1 dependent ub ligase activity(biocarta)	8	8	6	0
+breakdown of the nuclear lamina(reactome)	3	3	3	0
+btg family proteins and cell cycle regulation(biocarta)	10	10	8	0
+butyrate response factor 1 (brf1) binds and destabilizes mrna(reactome)	6	6	6	0
+butyrophilin (btn) family interactions(reactome)	8	8	8	0
+bystander b cell activation(biocarta)	3	3	3	0
+c-myb transcription factor network(nci/nature)	92	92	92	0
+c-myc pathway(nci/nature)	20	20	14	4
+c6 deamination of adenosine(reactome)	2	2	2	0
+ca activated k+ channels(reactome)	3	3	3	0
+ca-calmodulin-dependent protein kinase activation(biocarta)	16	16	16	0
+ca2+ pathway(reactome)	27	27	27	0
+cadmium induces dna synthesis and proliferation in macrophages(biocarta)	22	21	18	1
+calcineurin activates nfat(reactome)	3	3	3	0
+calcineurin-regulated nfat-dependent transcription in lymphocytes(nci/nature)	56	56	56	0
+calcitonin-like ligand receptors(reactome)	8	8	8	2
+calcium signaling in the cd4+ tcr pathway(nci/nature)	24	24	24	8
+calnexin/calreticulin cycle(reactome)	13	13	13	0
+cam-pde 1 activation(reactome)	2	2	2	0
+camk iv-mediated phosphorylation of creb(reactome)	13	13	13	0
+canonical nf-kappab pathway(nci/nature)	31	31	29	0
+canonical wnt signaling pathway(nci/nature)	29	29	27	0
+carboxyterminal post-translational modifications of tubulin(reactome)	6	6	6	0
+cardiac protection against ros(biocarta)	14	14	14	0
+cardiogenesis(reactome)	31	31	31	0
+cargo concentration in the er(reactome)	12	12	12	0
+cargo recognition for clathrin-mediated endocytosis(reactome)	15	15	15	0
+carm1 and regulation of the estrogen receptor(biocarta)	11	8	7	2
+carnitine shuttle(reactome)	11	11	11	0
+carnitine synthesis(reactome)	6	6	6	0
+casp4 inflammasome assembly(reactome)	7	7	7	2
+casp4-mediated substrate cleavage(reactome)	4	4	4	0
+casp5 inflammasome assembly(reactome)	3	3	3	0
+casp5-mediated substrate cleavage(reactome)	3	3	3	0
+casp8 activity is inhibited(reactome)	2	2	2	0
+caspase cascade in apoptosis(biocarta)	22	22	22	2
+caspase cascade in apoptosis(nci/nature)	63	63	63	3
+caspase-mediated cleavage of cytoskeletal proteins(reactome)	10	10	10	0
+catabolic pathways for arginine , histidine, glutamate, glutamine, and proline(biocarta)	11	11	11	0
+catabolic pathways for methionine, isoleucine, threonine and valine(biocarta)	22	22	22	0
+catecholamine biosynthesis(reactome)	6	6	6	0
+cation-coupled chloride cotransporters(reactome)	4	4	4	0
+cbl mediated ligand-induced downregulation of egf receptors pathway(biocarta)	9	9	8	0
+ccr3 signaling in eosinophils(biocarta)	24	24	22	2
+cd209 (dc-sign) signaling(reactome)	11	11	11	0
+cd22 mediated bcr regulation(reactome)	4	4	4	3
+cd28 co-stimulation(reactome)	19	19	19	1
+cd28 dependent pi3k/akt signaling(reactome)	9	9	9	1
+cd28 dependent vav1 pathway(reactome)	6	6	6	0
+cd40/cd40l signaling(nci/nature)	40	40	37	0
+cd40l signaling pathway(biocarta)	7	7	7	0
+cdc20:phospho-apc/c mediated degradation of cyclin a(reactome)	3	3	3	0
+cdc25 and chk1 regulatory pathway in response to dna damage(biocarta)	6	6	6	0
+cdc42 gtpase cycle(reactome)	6	6	6	0
+cdc42 signaling events(nci/nature)	67	67	63	0
+cdc6 association with the orc:origin complex(reactome)	2	2	2	0
+cdh11 homotypic and heterotypic interactions(reactome)	3	3	3	0
+cdk regulation of dna replication(biocarta)	6	6	5	0
+cdk-mediated phosphorylation and removal of cdc6(reactome)	4	4	4	0
+cell cycle: g1/s check point(biocarta)	32	32	28	1
+cell cycle: g2/m checkpoint(biocarta)	32	32	30	0
+cell division(biocarta)	12	12	12	0
+cell division(reactome)	4	4	4	0
+cell to cell adhesion signaling(biocarta)	6	6	3	0
+cell-extracellular matrix interactions(reactome)	10	10	10	0
+cells and molecules involved in local acute inflammatory response(biocarta)	13	13	11	5
+cellular hexose transport(reactome)	18	18	18	0
+cellular response to hypoxia(reactome)	20	20	20	0
+cellular response to mitochondrial stress(reactome)	6	6	6	0
+ceramide signaling pathway(biocarta)	28	28	28	0
+ceramide signaling pathway(nci/nature)	54	52	52	1
+ceramide signalling(reactome)	2	2	2	0
+cgmp effects(reactome)	4	4	4	0
+chahp complex assembly(reactome)	4	4	4	0
+chaperone mediated autophagy(reactome)	19	19	19	0
+chaperones modulate interferon signaling pathway(biocarta)	8	8	7	0
+chd1 and chd2 subfamily(reactome)	5	5	5	0
+chd6, chd7, chd8, chd9 subfamily(reactome)	14	14	12	3
+chemokine receptors bind chemokines(reactome)	19	19	19	1
+chk1/chk2(cds1) mediated inactivation of cyclin b:cdk1 complex(reactome)	5	5	5	0
+chl1 interactions(reactome)	5	5	5	0
+cholesterol biosynthesis from zymosterol (modified kandutsch-russell pathway)(reactome)	4	4	4	0
+cholesterol biosynthesis via desmosterol (bloch pathway)(reactome)	13	13	13	0
+choline catabolism(reactome)	8	8	8	0
+chrebp activates metabolic gene expression(reactome)	13	13	13	0
+chrebp regulation by carbohydrates and camp(biocarta)	19	19	19	1
+chromatin modifications during the maternal to zygotic transition (mzt)(reactome)	12	12	12	0
+chromatin remodeling by hswi/snf atp-dependent complexes(biocarta)	8	8	6	4
+chylomicron assembly(reactome)	5	5	4	0
+chylomicron clearance(reactome)	4	4	4	0
+chylomicron remodeling(reactome)	3	3	3	0
+circadian rhythm pathway(nci/nature)	31	31	30	0
+circadian rhythms(biocarta)	7	7	7	0
+citric acid cycle (tca cycle)(reactome)	23	23	23	0
+class b/2 (secretin family receptors)(reactome)	24	24	24	2
+class c/3 (metabotropic glutamate/pheromone receptors)(reactome)	8	8	8	0
+class i peroxisomal membrane protein import(reactome)	6	6	6	0
+class i pi3k signaling events mediated by akt(nci/nature)	27	27	24	0
+class i pi3k signaling events(nci/nature)	34	34	29	0
+class ib pi3k non-lipid kinase events(nci/nature)	4	4	4	0
+classical antibody-mediated complement activation(reactome)	2	2	2	2
+classical complement pathway(biocarta)	15	15	14	0
+classical kir channels(reactome)	1	1	1	0
+clathrin-mediated endocytosis(reactome)	35	35	35	0
+clearance of dopamine(reactome)	9	9	9	0
+clearance of seratonin(reactome)	4	4	4	0
+cleavage of the damaged purine(reactome)	9	9	9	0
+cleavage of the damaged pyrimidine(reactome)	20	20	20	0
+clec7a (dectin-1) induces nfat activation(reactome)	6	6	6	0
+clec7a/inflammasome pathway(reactome)	4	4	4	0
+co-inhibition by btla(reactome)	4	4	4	0
+co-inhibition by ctla4(reactome)	5	5	5	0
+cobalamin (cbl) metabolism(reactome)	11	11	11	0
+coenzyme a biosynthesis(reactome)	7	7	7	0
+cohesin loading onto chromatin(reactome)	2	2	2	0
+collagen biosynthesis and modifying enzymes(reactome)	51	51	51	0
+collagen chain trimerization(reactome)	28	28	28	0
+collagen degradation(reactome)	34	34	30	0
+competing endogenous rnas (cernas) regulate pten translation(reactome)	11	11	11	0
+complement pathway(biocarta)	29	29	29	2
+complex i biogenesis(reactome)	17	17	17	0
+complex iii assembly(reactome)	10	10	10	0
+complex iv assembly(reactome)	13	13	13	0
+condensation of prometaphase chromosomes(reactome)	4	4	4	0
+condensation of prophase chromosomes(reactome)	10	10	10	0
+conjugation of benzoate with glycine(reactome)	2	2	2	0
+conjugation of phenylacetate with glutamine(reactome)	2	2	2	0
+control of gene expression by vitamin d receptor(biocarta)	6	6	0	0
+control of skeletal myogenesis by hdac and calcium/calmodulin-dependent kinase (camk)(biocarta)	15	15	14	0
+conversion from apc/c:cdc20 to apc/c:cdh1 in late anaphase(reactome)	3	3	3	0
+cooperation of pdcl (phlp1) and tric/cct in g-protein beta folding(reactome)	11	11	11	0
+copi-dependent golgi-to-er retrograde traffic(reactome)	11	11	11	0
+copi-independent golgi-to-er retrograde traffic(reactome)	8	8	8	0
+copi-mediated anterograde transport(reactome)	12	12	12	0
+copii-mediated vesicle transport(reactome)	16	16	16	0
+coregulation of androgen receptor activity(nci/nature)	90	90	90	0
+cox reactions(reactome)	2	2	2	0
+creatine metabolism(reactome)	6	6	6	0
+creb phosphorylation(reactome)	4	4	4	0
+creb1 phosphorylation through nmda receptor-mediated activation of ras signaling(reactome)	7	7	7	0
+creb1 phosphorylation through the activation of adenylate cyclase(reactome)	6	6	6	0
+creb1 phosphorylation through the activation of camkii/camkk/camkiv cascasde(reactome)	10	10	10	0
+creb3 factors activate genes(reactome)	21	21	21	0
+cristae formation(reactome)	2	2	2	0
+crmps in sema3a signaling(reactome)	5	5	5	0
+cross-presentation of particulate exogenous antigens (phagosomes)(reactome)	6	6	6	0
+cross-presentation of soluble exogenous antigens (endosomes)(reactome)	7	7	7	0
+crosslinking of collagen fibrils(reactome)	13	13	13	0
+cs-gag biosynthesis(reactome)	9	9	9	0
+cs/ds degradation(reactome)	12	12	12	0
+ctcf: first multivalent nuclear factor(biocarta)	22	22	22	0
+ctl mediated immune response against target cells(biocarta)	44	44	43	4
+cxcr3-mediated signaling events(nci/nature)	28	28	28	0
+cxcr4 signaling pathway(biocarta)	9	9	9	1
+cxcr4-mediated signaling events(nci/nature)	63	63	62	0
+cyclin a/b1/b2 associated events during g2/m transition(reactome)	35	35	35	0
+cyclin a:cdk2-associated events at s phase entry(reactome)	20	20	20	0
+cyclin d associated events in g1(reactome)	17	17	17	0
+cyclin e associated events during g1/s transition(reactome)	21	21	21	0
+cyclin e destruction pathway(biocarta)	6	6	6	0
+cycling of ran in nucleocytoplasmic transport(biocarta)	6	6	6	4
+cyclins and cell cycle regulation(biocarta)	24	24	24	0
+cysteine formation from homocysteine(reactome)	2	2	2	0
+cystic fibrosis transmembrane conductance regulator (cftr) and beta 2 adrenergic receptor (b2ar) pathway(biocarta)	5	5	5	2
+cytokine network(biocarta)	25	25	0	25
+cytokines and inflammatory response(biocarta)	20	19	0	19
+cytoprotection by hmox1(reactome)	22	22	22	0
+cytosolic iron-sulfur cluster assembly(reactome)	3	3	3	0
+cytosolic sulfonation of small molecules(reactome)	20	20	20	0
+cytosolic trna aminoacylation(reactome)	21	21	21	0
+d4gdi signaling pathway(biocarta)	7	7	5	2
+dag1 core m1 glycosylations(reactome)	2	2	2	0
+dag1 core m2 glycosylations(reactome)	3	3	3	0
+dag1 core m3 glycosylations(reactome)	4	4	4	0
+dap12 interactions(reactome)	33	33	33	0
+dap12 signaling(reactome)	17	17	17	0
+darpp-32 events(reactome)	12	12	12	0
+dcc mediated attractive signaling(reactome)	12	12	12	0
+deactivation of the beta-catenin transactivating complex(reactome)	14	14	14	0
+deadenylation of mrna(reactome)	4	4	4	0
+dectin-1 mediated noncanonical nf-kb signaling(reactome)	9	9	9	0
+dectin-2 family(reactome)	12	12	12	3
+defensins(reactome)	19	19	19	4
+degradation of axin(reactome)	8	8	8	0
+degradation of beta catenin(nci/nature)	9	9	9	0
+degradation of beta-catenin by the destruction complex(reactome)	23	23	23	0
+degradation of cdh1(reactome)	11	11	11	0
+degradation of cry and per proteins(reactome)	9	9	9	0
+degradation of cysteine and homocysteine(reactome)	22	22	22	0
+degradation of dvl(reactome)	7	7	7	0
+degradation of gaba(reactome)	3	3	3	0
+degradation of gli1 by the proteasome(reactome)	6	6	6	0
+degradation of gli2 by the proteasome(reactome)	5	5	5	0
+degradation of the extracellular matrix(reactome)	105	105	101	0
+degradation of the rar and rxr by the proteasome(biocarta)	3	3	2	2
+dendritic cells in regulating th1 and th2 development(biocarta)	10	8	2	8
+depolymerization of the nuclear lamina(reactome)	6	6	6	0
+deposition of new cenpa-containing nucleosomes at the centromere(reactome)	4	4	4	0
+detoxification of reactive oxygen species(reactome)	34	34	34	0
+developmental lineage of mammary gland alveolar cells(reactome)	3	3	3	0
+developmental lineage of mammary gland luminal epithelial cells(reactome)	9	9	9	0
+developmental lineage of mammary gland myoepithelial cells(reactome)	4	4	4	0
+developmental lineage of mammary stem cells(reactome)	1	1	1	0
+developmental lineage of multipotent pancreatic progenitor cells(reactome)	13	13	13	0
+developmental lineage of pancreatic acinar cells(reactome)	3	3	3	0
+developmental lineage of pancreatic ductal cells(reactome)	2	2	2	0
+dex/h-box helicases activate type i ifn and inflammatory cytokines production(reactome)	5	5	5	0
+dicer pathway(biocarta)	2	2	0	2
+differentiation of keratinocytes in interfollicular epidermis in mammalian skin(reactome)	5	5	5	0
+differentiation of naive cd4+ t cells to t helper 1 cells (th1 cells)(reactome)	17	17	17	0
+differentiation of naive cd4+ t cells to t helper 2 cells (th2 cells)(reactome)	14	14	14	0
+digestion of dietary carbohydrate(reactome)	13	13	13	0
+digestion of dietary lipid(reactome)	8	8	8	0
+digestion(reactome)	24	24	24	0
+dimerization of procaspase-8(reactome)	3	3	3	0
+direct p53 effectors(nci/nature)	152	152	152	0
+disassembly of the destruction complex and recruitment of axin to the membrane(reactome)	7	7	7	0
+disinhibition of snare formation(reactome)	2	2	2	0
+displacement of dna glycosylase by apex1(reactome)	8	8	8	0
+dissolution of fibrin clot(reactome)	21	21	21	1
+dna damage recognition in gg-ner(reactome)	5	5	5	0
+dna damage/telomere stress induced senescence(reactome)	19	19	19	0
+dna methylation(reactome)	7	7	7	0
+dna replication initiation(reactome)	2	2	2	0
+dna-pk pathway in nonhomologous end joining(nci/nature)	18	18	18	1
+dopamine neurotransmitter release cycle(reactome)	5	5	5	0
+dopamine receptors(reactome)	4	4	4	0
+double stranded rna induced gene expression(biocarta)	15	15	10	1
+downregulation of erbb2 signaling(reactome)	14	14	14	0
+downregulation of erbb2:erbb3 signaling(reactome)	8	8	8	0
+downregulation of erbb4 signaling(reactome)	5	5	5	0
+downregulation of smad2/3:smad4 transcriptional activity(reactome)	28	28	25	0
+downregulation of tgf-beta receptor signaling(reactome)	28	28	25	0
+downstream signal transduction(reactome)	16	16	16	0
+downstream signaling in naïve cd8+ t cells(nci/nature)	55	55	55	1
+downstream tcr signaling(reactome)	24	24	24	0
+ds-gag biosynthesis(reactome)	5	5	5	0
+dscam interactions(reactome)	3	3	3	0
+dual incision in gg-ner(reactome)	3	3	3	0
+dual incision in tc-ner(reactome)	7	7	7	0
+e-cadherin signaling events(nci/nature)	2	2	0	0
+e-cadherin signaling in keratinocytes(nci/nature)	21	21	21	0
+e-cadherin signaling in the nascent adherens junction(nci/nature)	43	43	41	1
+e2f transcription factor network(nci/nature)	86	86	86	0
+e2f-enabled inhibition of pre-replication complex formation(reactome)	1	1	1	0
+e2f1 destruction pathway(biocarta)	6	6	4	1
+e3 ubiquitin ligases ubiquitinate target proteins(reactome)	16	16	16	2
+ecm proteoglycans(reactome)	23	23	23	0
+effects of calcineurin in keratinocyte differentiation(biocarta)	12	12	12	0
+effects of pip2 hydrolysis(reactome)	9	9	9	0
+egf signaling pathway(biocarta)	24	24	22	0
+egfr downregulation(reactome)	22	22	22	0
+egfr interacts with phospholipase c-gamma(reactome)	3	3	3	0
+egfr transactivation by gastrin(reactome)	6	6	6	0
+egfr-dependent endothelin signaling events(nci/nature)	8	8	7	0
+egr2 and sox10-mediated initiation of schwann cell myelination(reactome)	29	29	29	0
+eicosanoid ligand-binding receptors(reactome)	15	15	15	0
+eicosanoid metabolism(biocarta)	32	32	26	0
+eicosanoids(reactome)	6	6	6	0
+elastic fibre formation(reactome)	17	17	17	0
+electric transmission across gap junctions(reactome)	4	4	4	0
+electron transport from nadph to ferredoxin(reactome)	2	2	2	0
+electron transport reaction in mitochondria(biocarta)	8	7	7	0
+elevation of cytosolic ca2+ levels(reactome)	5	5	5	0
+eml4 and nudc in mitotic spindle formation(reactome)	5	5	5	0
+endocytotic role of ndk phosphins and dynamin(biocarta)	20	20	18	3
+endogenous sterols(reactome)	18	18	18	0
+endogenous tlr signaling(nci/nature)	33	33	29	0
+endosomal sorting complex required for transport (escrt)(reactome)	4	4	4	0
+endosomal/vacuolar pathway(reactome)	4	4	4	0
+endothelins(nci/nature)	50	50	48	0
+energy dependent regulation of mtor by lkb1-ampk(reactome)	7	7	7	0
+enos activation(reactome)	19	19	19	0
+enzymatic degradation of dopamine by comt(reactome)	4	4	4	0
+enzymatic degradation of dopamine by monoamine oxidase(reactome)	2	2	2	0
+eph kinases and ephrins support platelet aggregation(biocarta)	6	6	5	2
+eph-ephrin mediated repulsion of cells(reactome)	9	9	9	0
+epha forward signaling(nci/nature)	27	27	27	0
+epha-mediated growth cone collapse(reactome)	4	4	4	0
+epha2 forward signaling(nci/nature)	23	23	23	0
+ephb forward signaling(nci/nature)	37	37	37	0
+ephb-mediated forward signaling(reactome)	26	26	26	0
+ephrin a reverse signaling(nci/nature)	2	2	2	0
+ephrin b reverse signaling(nci/nature)	15	15	15	0
+ephrin signaling(reactome)	11	11	11	0
+ephrina-epha pathway(nci/nature)	4	4	0	0
+ephrinb-ephb pathway(nci/nature)	6	6	0	0
+epigenetic regulation of gene expression by mll3 and mll4 complexes(reactome)	43	43	43	0
+epithelial-mesenchymal transition (emt) during gastrulation(reactome)	6	6	6	0
+epo signaling pathway(biocarta)	11	11	10	0
+epo signaling pathway(nci/nature)	44	44	44	0
+er associated degradation (erad) pathway(biocarta)	15	13	10	2
+er quality control compartment (erqc)(reactome)	9	9	9	0
+er-phagosome pathway(reactome)	11	11	11	1
+erbb receptor signaling network(nci/nature)	50	50	33	0
+erbb1 downstream signaling(nci/nature)	143	143	135	0
+erbb2 activates ptk6 signaling(reactome)	2	2	2	0
+erbb2 regulates cell motility(reactome)	2	2	2	0
+erbb2/erbb3 signaling events(nci/nature)	40	40	40	0
+erbb4 signaling events(nci/nature)	46	46	46	0
+erk and pi-3 kinase are necessary for collagen binding in corneal epithelia(biocarta)	24	24	20	5
+erk/mapk targets(reactome)	7	7	7	0
+erk1/erk2 mapk signaling pathway(biocarta)	25	25	18	2
+erks are inactivated(reactome)	2	2	2	0
+erythrocyte differentiation pathway(biocarta)	4	4	0	4
+erythrocytes take up carbon dioxide and release oxygen(reactome)	8	8	8	0
+erythrocytes take up oxygen and release carbon dioxide(reactome)	6	6	6	0
+erythropoietin activates phosphoinositide-3-kinase (pi3k)(reactome)	7	7	7	0
+erythropoietin activates phospholipase c gamma (plcg)(reactome)	3	3	3	0
+erythropoietin activates ras(reactome)	8	8	8	0
+erythropoietin activates stat5(reactome)	3	3	3	0
+erythropoietin mediated neuroprotection through nf-kb(biocarta)	9	9	8	1
+establishment of sister chromatid cohesion(reactome)	4	4	4	0
+estrogen biosynthesis(reactome)	8	8	8	0
+estrogen-dependent gene expression(reactome)	72	72	72	0
+estrogen-dependent nuclear events downstream of esr-membrane signaling(reactome)	14	14	14	0
+estrogen-stimulated signaling through prkcz(reactome)	6	6	6	0
+ethanol oxidation(reactome)	8	8	8	0
+eukaryotic protein translation(biocarta)	9	8	6	4
+eukaryotic translation elongation(reactome)	9	9	9	0
+eukaryotic translation termination(reactome)	5	5	5	0
+events associated with phagocytolytic activity of pmn cells(reactome)	14	14	14	0
+expression and translocation of olfactory receptors(reactome)	4	4	4	1
+expression of bmal (arntl), clock, and npas2(reactome)	17	17	17	0
+expression of notch2nl genes(reactome)	9	9	9	0
+extra-nuclear estrogen signaling(reactome)	42	42	42	0
+extrinsic prothrombin activation pathway(biocarta)	10	10	10	0
+factors involved in megakaryocyte development and platelet production(reactome)	43	43	43	0
+fanconi anemia pathway(nci/nature)	16	16	16	0
+fanconi anemia pathway(reactome)	15	15	15	0
+fas (cd95) signaling pathway(nci/nature)	38	38	35	1
+fas signaling pathway (cd95)(biocarta)	18	18	18	0
+fasl/ cd95l signaling(reactome)	5	5	5	0
+fastk family proteins regulate processing and stability of mitochondrial rnas(reactome)	4	4	4	0
+fatty acids bound to gpr40 (ffar1) regulate insulin secretion(reactome)	6	6	6	0
+fatty acids(reactome)	7	7	7	0
+fatty acyl-coa biosynthesis(reactome)	25	25	25	0
+fbxl7 down-regulates aurka during mitotic entry and in early mitosis(reactome)	6	6	6	0
+fc epsilon receptor i signaling in mast cells(biocarta)	29	29	24	0
+fc-epsilon receptor i signaling in mast cells(nci/nature)	74	74	72	3
+fceri mediated ca+2 mobilization(reactome)	11	11	11	2
+fceri mediated mapk activation(reactome)	20	20	20	2
+fceri mediated nf-kb activation(reactome)	19	19	19	1
+fcgr activation(reactome)	6	6	6	6
+fgf signaling pathway(nci/nature)	50	49	47	11
+fgfr1b ligand binding and activation(reactome)	3	3	3	0
+fgfr1c and klotho ligand binding and activation(reactome)	2	2	2	0
+fgfr1c ligand binding and activation(reactome)	5	5	5	0
+fgfr2 alternative splicing(reactome)	4	4	2	2
+fgfr2b ligand binding and activation(reactome)	4	4	4	0
+fgfr2c ligand binding and activation(reactome)	2	2	2	0
+fgfr3b ligand binding and activation(reactome)	2	2	2	0
+fgfr3c ligand binding and activation(reactome)	4	4	4	0
+fgfr4 ligand binding and activation(reactome)	4	4	4	0
+fgfrl1 modulation of fgfr1 signaling(reactome)	2	2	2	0
+fibrin formation(reactome)	7	7	7	0
+fibrinolysis pathway(biocarta)	17	17	13	8
+fibronectin matrix formation(reactome)	4	4	4	0
+ficolins bind to repetitive carbohydrate structures on the target cell surface(reactome)	3	3	3	0
+flt3 signaling through src family kinases(reactome)	4	4	4	0
+fmlp induced chemokine gene expression in hmc-1 cells(biocarta)	42	42	38	3
+fmo oxidises nucleophiles(reactome)	3	3	3	0
+folding of actin by cct/tric(reactome)	2	2	2	0
+formation of a pool of free 40s subunits(reactome)	2	2	2	0
+formation of annular gap junctions(reactome)	2	2	2	0
+formation of apoptosome(reactome)	10	10	10	0
+formation of atp by chemiosmotic coupling(reactome)	3	3	3	0
+formation of axial mesoderm(reactome)	9	9	9	0
+formation of definitive endoderm(reactome)	16	15	15	1
+formation of editosomes by adar proteins(reactome)	4	4	4	0
+formation of incision complex in gg-ner(reactome)	10	10	10	0
+formation of intermediate mesoderm(reactome)	13	13	13	0
+formation of lateral plate mesoderm(reactome)	8	8	8	0
+formation of neuronal progenitor and neuronal baf (npbaf and nbaf)(reactome)	2	2	2	0
+formation of paraxial mesoderm(reactome)	34	34	34	0
+formation of rna pol ii elongation complex(reactome)	2	2	2	0
+formation of selenosugars for excretion(reactome)	4	4	4	0
+formation of senescence-associated heterochromatin foci (sahf)(reactome)	3	3	3	0
+formation of tc-ner pre-incision complex(reactome)	7	7	7	0
+formation of the active cofactor, udp-glucuronate(reactome)	5	5	5	0
+formation of the anterior neural plate(reactome)	19	19	19	0
+formation of the beta-catenin:tcf transactivating complex(reactome)	13	13	13	0
+formation of the canonical baf (cbaf) complex(reactome)	5	5	5	0
+formation of the cornified envelope(reactome)	27	27	27	0
+formation of the dystrophin-glycoprotein complex (dgc)(reactome)	11	11	11	0
+formation of the early elongation complex(reactome)	3	3	3	0
+formation of the editosome(reactome)	3	3	3	0
+formation of the embryonic stem cell baf (esbaf) complex(reactome)	5	5	5	0
+formation of the nephric duct(reactome)	33	33	33	0
+formation of the non-canonical baf (ncbaf) complex(reactome)	2	2	2	0
+formation of the polybromo-baf (pbaf) complex(reactome)	6	6	6	0
+formation of the posterior neural plate(reactome)	11	11	11	0
+formation of the ternary complex, and subsequently, the 43s complex(reactome)	3	3	3	0
+formation of the ureteric bud(reactome)	17	17	17	0
+formation of tubulin folding intermediates by cct/tric(reactome)	2	2	2	0
+formation of wdr5-containing histone-modifying complexes(reactome)	30	30	30	0
+formation of xylulose-5-phosphate(reactome)	6	6	6	0
+formyl peptide receptors bind formyl peptides and many other ligands(reactome)	3	3	3	2
+foxa transcription factor networks(nci/nature)	3	3	0	0
+foxa1 transcription factor network(nci/nature)	62	62	59	3
+foxa2 and foxa3 transcription factor networks(nci/nature)	48	48	48	0
+foxm1 transcription factor network(nci/nature)	41	41	41	0
+foxo family signaling(nci/nature)	50	50	50	0
+foxo-mediated transcription of cell cycle genes(reactome)	23	23	23	0
+foxo-mediated transcription of cell death genes(reactome)	17	17	17	0
+foxo-mediated transcription of oxidative stress, metabolic and neuronal genes(reactome)	37	37	37	0
+free fatty acid receptors(reactome)	5	5	5	0
+free radical induced apoptosis(biocarta)	11	11	11	0
+frs-mediated fgfr1 signaling(reactome)	9	9	9	0
+frs-mediated fgfr2 signaling(reactome)	9	9	9	0
+frs-mediated fgfr3 signaling(reactome)	9	9	9	0
+frs-mediated fgfr4 signaling(reactome)	9	9	9	0
+frs2-mediated activation(reactome)	13	13	13	0
+fructose biosynthesis(reactome)	2	2	2	0
+fructose catabolism(reactome)	5	5	5	0
+fxiia activates plasma kallikrein-kinin system(reactome)	18	18	18	0
+fxiia, pka activate coagulation factors(reactome)	5	5	5	0
+fxr and lxr regulation of cholesterol metabolism(biocarta)	9	9	9	0
+g alpha (12/13) signalling events(reactome)	15	15	15	0
+g alpha (s) signalling events(reactome)	28	28	28	0
+g alpha (z) signalling events(reactome)	13	13	13	0
+g beta:gamma signalling through btk(reactome)	3	3	3	0
+g beta:gamma signalling through cdc42(reactome)	6	6	6	0
+g beta:gamma signalling through pi3kgamma(reactome)	4	4	4	0
+g beta:gamma signalling through plc beta(reactome)	2	2	2	0
+g-protein activation(reactome)	6	6	6	0
+g-protein signaling through tubby proteins(biocarta)	4	4	3	1
+g-secretase mediated erbb4 signaling pathway(biocarta)	7	7	6	0
+g0 and early g1(reactome)	28	28	28	0
+g1/s-specific transcription(reactome)	28	28	28	0
+g2 phase(reactome)	2	2	2	0
+g2/m dna damage checkpoint(reactome)	12	12	12	0
+g2/m dna replication checkpoint(reactome)	2	2	2	0
+gab1 signalosome(reactome)	11	11	11	0
+gaba synthesis(reactome)	2	2	2	0
+galactose catabolism(reactome)	6	6	6	0
+gamma-aminobutyric acid receptor life cycle pathway(biocarta)	17	17	14	2
+gamma-carboxylation of protein precursors(reactome)	9	9	9	0
+gap junction degradation(reactome)	4	4	3	0
+gap-filling dna repair synthesis and ligation in gg-ner(reactome)	2	2	2	0
+gap-filling dna repair synthesis and ligation in tc-ner(reactome)	2	2	2	0
+gastrin-creb signalling pathway via pkc and mapk(reactome)	9	9	9	0
+gata3 participate in activating the th2 cytokine genes expression(biocarta)	10	10	10	0
+gbp-mediated host defense(reactome)	15	15	15	1
+gdp-fucose biosynthesis(reactome)	7	7	7	0
+gene and protein expression by jak-stat signaling after interleukin-12 stimulation(reactome)	36	36	36	0
+generation of second messenger molecules(reactome)	17	17	17	0
+gli proteins bind promoters of hh responsive genes to promote transcription(reactome)	4	4	4	0
+gli3 is processed to gli3r by the proteasome(reactome)	5	5	5	0
+glucagon signaling in metabolic regulation(reactome)	6	6	6	0
+glucagon-like peptide-1 (glp1) regulates insulin secretion(reactome)	12	12	12	1
+glucagon-type ligand receptors(reactome)	8	8	8	0
+glucocorticoid biosynthesis(reactome)	9	9	9	0
+glucocorticoid receptor regulatory network(nci/nature)	67	67	67	0
+glucocorticoid receptor signaling(nci/nature)	2	2	0	0
+gluconeogenesis(reactome)	17	17	17	0
+glucuronidation(reactome)	13	13	13	0
+glutamate and glutamine metabolism(reactome)	14	14	14	0
+glutamate neurotransmitter release cycle(reactome)	8	8	8	0
+glutathione conjugation(reactome)	14	14	14	0
+glutathione synthesis and recycling(reactome)	9	9	9	0
+glycerophospholipid catabolism(reactome)	7	7	7	0
+glycine degradation(reactome)	3	3	3	0
+glycogen breakdown (glycogenolysis)(reactome)	16	16	16	0
+glycogen synthesis(reactome)	22	22	22	0
+glycolysis pathway(biocarta)	10	10	10	0
+glycolysis(reactome)	23	23	23	0
+glycoprotein hormones(reactome)	4	4	4	0
+glycosaminoglycan-protein linkage region biosynthesis(reactome)	7	7	7	0
+glycosphingolipid biosynthesis(reactome)	15	15	15	0
+glycosphingolipid catabolism(reactome)	34	34	34	0
+glycosphingolipid transport(reactome)	6	6	6	0
+glyoxylate metabolism and glycine degradation(reactome)	19	19	19	0
+glypican 1 network(nci/nature)	17	17	15	0
+glypican 2 network(nci/nature)	1	1	1	0
+glypican 3 network(nci/nature)	5	5	5	0
+glypican pathway(nci/nature)	3	3	0	0
+gmcsf-mediated signaling events(nci/nature)	40	40	37	0
+golgi associated vesicle biogenesis(reactome)	7	7	7	0
+golgi cisternae pericentriolar stack reorganization(reactome)	6	6	6	0
+gp1b-ix-v activation signalling(reactome)	9	9	9	0
+gper1 signaling(reactome)	10	10	10	0
+gpvi-mediated activation cascade(reactome)	25	25	25	0
+granzyme a mediated apoptosis pathway(biocarta)	11	11	6	0
+grb2 events in egfr signaling(reactome)	3	3	3	0
+grb2 events in erbb2 signaling(reactome)	4	4	4	0
+grb2:sos provides linkage to mapk signaling for integrins(reactome)	2	2	2	0
+grb7 events in erbb2 signaling(reactome)	1	1	1	0
+growth hormone receptor signaling(reactome)	28	28	28	0
+growth hormone signaling pathway(biocarta)	22	22	19	0
+gsk3b and btrc:cul1-mediated-degradation of nfe2l2(reactome)	4	4	4	0
+gsk3b-mediated proteasomal degradation of pd-l1(cd274)(reactome)	7	7	7	0
+gtp hydrolysis and joining of the 60s ribosomal subunit(reactome)	3	3	3	0
+hats acetylate histones(reactome)	15	15	15	0
+hcn channels(reactome)	3	3	3	0
+hdacs deacetylate histones(reactome)	5	5	5	0
+hdl assembly(reactome)	9	9	9	0
+hdl clearance(reactome)	5	5	4	0
+hdl remodeling(reactome)	13	13	13	0
+hdms demethylate histones(reactome)	17	17	17	0
+hdr through mmej (alt-nhej)(reactome)	8	8	8	0
+hdr through single strand annealing (ssa)(reactome)	9	9	9	0
+hedgehog ligand biogenesis(reactome)	15	15	15	0
+hedgehog signaling events mediated by gli proteins(nci/nature)	51	51	51	0
+heme biosynthesis(reactome)	20	20	20	0
+heme degradation(reactome)	22	21	21	0
+heme signaling(reactome)	32	32	32	0
+hemoglobins chaperone(biocarta)	14	14	11	0
+hif-1-alpha transcription factor network(nci/nature)	66	66	66	0
+hif-2-alpha transcription factor network(nci/nature)	32	32	32	0
+high laminar flow shear stress activates signaling by piezo1 and pecam1:cdh5:kdr in endothelial cells(reactome)	34	34	34	0
+highly calcium permeable nicotinic acetylcholine receptors(reactome)	2	2	2	0
+highly calcium permeable postsynaptic nicotinic acetylcholine receptors(reactome)	2	2	2	0
+highly sodium permeable postsynaptic acetylcholine nicotinic receptors(reactome)	2	2	2	0
+histamine receptors(reactome)	7	7	7	0
+histidine catabolism(reactome)	10	10	10	0
+homologous dna pairing and strand exchange(reactome)	10	10	10	0
+hop pathway in cardiac development(biocarta)	4	4	2	0
+hormone ligand-binding receptors(reactome)	8	8	8	2
+how progesterone initiates the oocyte maturation(biocarta)	15	15	14	0
+hs-gag biosynthesis(reactome)	14	14	14	0
+hs-gag degradation(reactome)	16	16	16	0
+hsf1 activation(reactome)	7	7	7	0
+hsf1-dependent transactivation(reactome)	9	9	9	0
+hsp90 chaperone cycle for shrs(reactome)	22	22	22	0
+hur (elavl1) binds and stabilizes mrna(reactome)	7	7	7	0
+hyaluronan degradation(reactome)	12	12	12	0
+hyaluronan metabolism(reactome)	15	15	15	0
+hydrolysis of lpc(reactome)	6	6	6	0
+hydrolysis of lpe(reactome)	3	3	3	0
+hydroxycarboxylic acid-binding receptors(reactome)	3	3	3	0
+hypoxia and p53 in the cardiovascular system(biocarta)	20	20	20	1
+hypoxia-inducible factor in the cardivascular system(biocarta)	14	12	9	3
+hypoxic and oxygen homeostasis regulation of hif-1-alpha(nci/nature)	11	11	9	0
+hypusinylation(reactome)	3	3	3	0
+icos co-stimulation(reactome)	2	2	2	0
+ifn alpha signaling pathway(biocarta)	14	14	12	0
+ifn gamma signaling pathway(biocarta)	6	6	5	0
+ifn-gamma pathway(nci/nature)	45	45	42	0
+ifng signaling activates mapks(reactome)	3	3	3	0
+igf-1 signaling pathway(biocarta)	22	22	20	0
+igf1 pathway(nci/nature)	30	30	29	0
+ikk complex recruitment mediated by rip1(reactome)	3	3	3	0
+il 17 signaling pathway(biocarta)	12	10	6	6
+il 18 signaling pathway(biocarta)	9	5	1	4
+il 2 signaling pathway(biocarta)	8	8	7	0
+il 3 signaling pathway(biocarta)	8	8	8	0
+il 4 signaling pathway(biocarta)	17	17	14	1
+il 5 signaling pathway(biocarta)	12	9	6	7
+il 6 signaling pathway(biocarta)	13	13	11	0
+il-10 anti-inflammatory signaling pathway(biocarta)	14	14	11	0
+il-2 receptor beta chain in t cell activation(biocarta)	41	41	35	0
+il-6-type cytokine receptor ligand interactions(reactome)	14	14	14	0
+il-7 signal transduction(biocarta)	18	18	12	0
+il1-mediated signaling events(nci/nature)	35	35	33	0
+il12 and stat4 dependent signaling pathway in th1 development(biocarta)	15	15	14	0
+il12 signaling mediated by stat4(nci/nature)	30	30	30	3
+il12-mediated signaling events(nci/nature)	59	59	53	2
+il2 signaling events mediated by pi3k(nci/nature)	26	26	25	0
+il2 signaling events mediated by stat5(nci/nature)	16	16	16	0
+il2-mediated signaling events(nci/nature)	50	50	45	0
+il22 soluble receptor signaling pathway(biocarta)	7	7	7	0
+il23-mediated signaling events(nci/nature)	39	39	38	0
+il27-mediated signaling events(nci/nature)	23	23	23	0
+il3-mediated signaling events(nci/nature)	31	31	30	0
+il4-mediated signaling events(nci/nature)	73	73	73	0
+il5-mediated signaling events(nci/nature)	17	17	16	0
+il6-mediated signaling events(nci/nature)	45	45	45	0
+il8- and cxcr1-mediated signaling events(nci/nature)	27	27	27	0
+il8- and cxcr2-mediated signaling events(nci/nature)	32	32	32	2
+il8-mediated signaling events(nci/nature)	2	2	0	0
+immunoregulatory interactions between a lymphoid and a non-lymphoid cell(reactome)	44	44	44	5
+inactivation of apc/c via direct inhibition of the apc/c complex(reactome)	2	2	2	0
+inactivation of cdc42 and rac1(reactome)	4	4	4	0
+inactivation of csf3 (g-csf) signaling(reactome)	9	9	9	0
+inactivation of gsk3 by akt causes accumulation of b-catenin in alveolar macrophages(biocarta)	30	30	29	0
+inactivation, recovery and regulation of the phototransduction cascade(reactome)	19	19	19	0
+induction of apoptosis through dr3 and dr4/5 death receptors(biocarta)	20	20	15	0
+influence of ras and rho proteins on g1 to s transition(biocarta)	26	26	25	0
+inhibition of dna recombination at telomere(reactome)	4	4	4	0
+inhibition of matrix metalloproteinases(biocarta)	10	10	4	6
+inhibition of replication initiation of damaged dna by rb1/e2f1(reactome)	3	3	3	0
+inhibition of the proteolytic activity of apc/c required for the onset of anaphase by mitotic spindle checkpoint components(reactome)	3	3	3	0
+inhibition of tsc complex formation by akt (pkb)(reactome)	2	2	2	0
+inhibition of voltage gated ca2+ channels via gbeta/gamma subunits(reactome)	3	3	3	0
+initiation of coagulation cascade(reactome)	18	18	18	0
+initiation of nuclear envelope (ne) reformation(reactome)	7	7	7	0
+inorganic anion exchange by slc26 transporters(reactome)	5	5	5	0
+inositol transporters(reactome)	3	3	3	0
+insertion of tail-anchored proteins into the endoplasmic reticulum membrane(reactome)	7	7	7	0
+insulin effects increased synthesis of xylulose-5-phosphate(reactome)	3	3	3	0
+insulin pathway(nci/nature)	54	54	50	1
+insulin processing(reactome)	17	17	17	0
+insulin receptor recycling(reactome)	6	6	5	0
+insulin signaling pathway(biocarta)	11	11	11	0
+insulin-like growth factor-2 mrna binding proteins (igf2bps/imps/vickzs) bind rna(reactome)	3	3	3	0
+insulin-mediated glucose transport(nci/nature)	15	15	15	0
+integrin cell surface interactions(reactome)	55	55	55	1
+integrin family cell surface interactions(nci/nature)	28	28	0	0
+integrin signaling pathway(biocarta)	18	18	17	7
+integrin signaling(reactome)	24	24	24	0
+integrin-linked kinase signaling(nci/nature)	53	53	49	0
+integrins in angiogenesis(nci/nature)	47	47	46	0
+interaction between l1 and ankyrins(reactome)	4	4	4	0
+interaction between phlda1 and aurka(reactome)	2	2	2	0
+interaction of nurd complexes with transcription factors(reactome)	11	11	11	0
+interaction with cumulus cells and the zona pellucida(reactome)	2	2	2	0
+interconversion of 2-oxoglutarate and 2-hydroxyglutarate(reactome)	4	4	4	0
+interconversion of nucleotide di- and triphosphates(reactome)	34	34	34	0
+interconversion of polyamines(reactome)	7	7	7	0
+interferon alpha/beta signaling(reactome)	25	25	25	2
+interferon gamma signaling(reactome)	23	23	23	1
+interleukin receptor shc signaling(reactome)	6	6	6	0
+interleukin-1 processing(reactome)	5	5	5	0
+interleukin-10 signaling(reactome)	15	15	15	1
+interleukin-12 signaling(reactome)	56	56	56	0
+interleukin-15 signaling(reactome)	17	17	17	0
+interleukin-18 signaling(reactome)	4	4	4	0
+interleukin-2 signaling(reactome)	19	19	19	0
+interleukin-20 family signaling(reactome)	56	56	56	0
+interleukin-21 signaling(reactome)	5	5	5	0
+interleukin-23 signaling(reactome)	12	12	12	0
+interleukin-27 signaling(reactome)	20	20	20	0
+interleukin-3, interleukin-5 and gm-csf signaling(reactome)	38	38	38	0
+interleukin-33 signaling(reactome)	2	2	2	0
+interleukin-35 signalling(reactome)	26	26	26	0
+interleukin-36 pathway(reactome)	3	3	3	0
+interleukin-37 signaling(reactome)	14	14	14	0
+interleukin-38 signaling(reactome)	5	5	5	0
+interleukin-4 and interleukin-13 signaling(reactome)	47	47	47	0
+interleukin-6 signaling(reactome)	20	20	20	1
+interleukin-7 signaling(reactome)	26	26	26	0
+interleukin-9 signaling(reactome)	13	13	13	0
+internal ribosome entry pathway(biocarta)	4	4	3	2
+internalization of erbb1(nci/nature)	57	57	54	1
+intestinal hexose absorption(reactome)	3	3	3	0
+intestinal lipid absorption(reactome)	3	3	3	0
+intra-golgi traffic(reactome)	10	10	10	0
+intracellular metabolism of fatty acids regulates insulin secretion(reactome)	2	2	2	0
+intracellular oxygen transport(reactome)	6	6	6	0
+intraflagellar transport(reactome)	12	12	12	0
+intrinsic prothrombin activation pathway(biocarta)	16	16	15	2
+invadopodia formation(reactome)	1	1	1	0
+ion channel and phorbal esters signaling pathway(biocarta)	6	6	6	0
+ion channels and their functional role in vascular endothelium(biocarta)	14	14	14	1
+ion homeostasis(reactome)	17	17	17	0
+ion transport by p-type atpases(reactome)	17	17	17	0
+ionomycin and phorbal ester signaling pathway(biocarta)	8	8	8	0
+ip3 and ip4 transport between cytosol and nucleus(reactome)	3	3	3	0
+ip6 and ip7 transport between cytosol and nucleus(reactome)	2	2	2	0
+ips transport between cytosol and er lumen(reactome)	3	3	3	0
+ips transport between er lumen and cytosol(reactome)	2	2	2	0
+ips transport between er lumen and nucleus(reactome)	2	2	2	0
+ips transport between nucleus and cytosol(reactome)	4	4	4	0
+ips transport between nucleus and er lumen(reactome)	1	1	1	0
+irak1 recruits ikk complex upon tlr7/8 or 9 stimulation(reactome)	4	4	4	0
+irak1 recruits ikk complex(reactome)	4	4	4	0
+irak2 mediated activation of tak1 complex upon tlr7/8 or 9 stimulation(reactome)	5	5	5	0
+irak2 mediated activation of tak1 complex(reactome)	5	5	5	0
+ire1alpha activates chaperones(reactome)	53	53	53	0
+irf3 mediated activation of type 1 ifn(reactome)	6	6	6	0
+irf3-mediated induction of type i ifn(reactome)	11	11	11	0
+iron uptake and transport(reactome)	33	33	33	0
+irs activation(reactome)	3	3	3	0
+isg15 antiviral mechanism(reactome)	16	16	16	3
+jnk (c-jun kinases) phosphorylation and activation mediated by activated human tak1(reactome)	3	3	3	0
+jnk signaling in the cd4+ tcr pathway(nci/nature)	11	11	10	0
+josephin domain dubs(reactome)	6	6	6	0
+keratan sulfate biosynthesis(reactome)	9	9	9	0
+keratan sulfate degradation(reactome)	7	7	7	0
+keratinization(reactome)	34	34	34	0
+keratinocyte differentiation(biocarta)	44	44	42	1
+ketone body catabolism(reactome)	3	3	3	0
+kinesins(reactome)	14	14	14	0
+ksrp (khsrp) binds and destabilizes mrna(reactome)	5	5	5	0
+l13a-mediated translational silencing of ceruloplasmin expression(reactome)	3	3	3	0
+lactose synthesis(reactome)	3	3	3	0
+laminin interactions(reactome)	15	15	15	0
+lanosterol biosynthesis(reactome)	18	18	18	0
+late endosomal microautophagy(reactome)	4	4	4	0
+lck and fyn tyrosine kinases in initiation of tcr activation(biocarta)	5	5	5	3
+ldl clearance(reactome)	20	20	20	1
+ldl remodeling(reactome)	3	3	3	0
+lectin induced complement pathway(biocarta)	14	14	13	0
+lectin pathway of complement activation(reactome)	6	6	6	1
+leloir pathway of galactose metabolism(biocarta)	3	3	3	0
+leukotriene receptors(reactome)	5	5	5	0
+lewis blood group biosynthesis(reactome)	13	13	13	0
+lgi-adam interactions(reactome)	5	5	5	0
+ligand-dependent caspase activation(reactome)	9	9	9	1
+ligand-independent caspase activation via dcc(reactome)	8	8	8	0
+ligand-receptor interactions(reactome)	4	4	4	0
+links between pyk2 and map kinases(biocarta)	30	30	30	0
+linoleic acid (la) metabolism(reactome)	10	10	10	0
+lipid particle organization(reactome)	5	5	5	0
+lipophagy(reactome)	5	5	5	0
+lissencephaly gene (lis1) in neuronal migration and development(biocarta)	12	12	10	3
+lissencephaly gene (lis1) in neuronal migration and development(nci/nature)	30	30	30	4
+lkb1 signaling events(nci/nature)	38	37	36	4
+localization of the pinch-ilk-parvin complex to focal adhesions(reactome)	2	2	2	0
+long-term potentiation(reactome)	7	7	7	0
+loss of nlp from mitotic centrosomes(reactome)	2	2	2	0
+loss of proteins required for interphase microtubule organization from the centrosome(reactome)	3	3	3	0
+lpa receptor mediated events(nci/nature)	64	64	62	0
+lpa4-mediated signaling events(nci/nature)	9	9	9	0
+lrr flii-interacting protein 1 (lrrfip1) activates type i ifn production(reactome)	5	5	5	0
+lxrs regulate gene expression linked to cholesterol transport and efflux(reactome)	40	40	40	0
+lxrs regulate gene expression linked to gluconeogenesis(reactome)	2	2	2	0
+lxrs regulate gene expression linked to lipogenesis(reactome)	8	8	8	0
+lxrs regulate gene expression linked to triglyceride lipolysis in adipose(reactome)	2	2	2	0
+lxrs regulate gene expression to control bile acid homeostasis(reactome)	6	6	6	0
+lxrs regulate gene expression to limit cholesterol uptake(reactome)	2	2	2	0
+lysine catabolism(reactome)	16	16	16	0
+lysosomal oligosaccharide catabolism(reactome)	5	5	5	0
+lysosome vesicle biogenesis(reactome)	8	8	8	0
+lysosphingolipid and lpa receptors(reactome)	5	5	5	0
+m-decay: degradation of maternal mrnas by maternally stored factors(reactome)	7	7	7	0
+major pathway of rrna processing in the nucleolus and cytosol(reactome)	42	42	42	0
+malate-aspartate shuttle(biocarta)	6	6	6	0
+malate-aspartate shuttle(reactome)	7	7	7	0
+map kinase inactivation of smrt corepressor(biocarta)	15	15	12	0
+map2k and mapk activation(reactome)	12	12	12	0
+map3k8 (tpl2)-dependent mapk1/3 activation(reactome)	8	8	8	0
+mapk1 (erk2) activation(reactome)	3	3	3	0
+mapk3 (erk1) activation(reactome)	4	4	4	0
+mapk6/mapk4 signaling(reactome)	40	40	40	0
+mapkinase signaling pathway(biocarta)	44	44	42	2
+mastl facilitates mitotic progression(reactome)	4	4	4	0
+matriglycan biosynthesis on dag1(reactome)	11	11	11	0
+maturation of tca enzymes and regulation of tca cycle(reactome)	10	10	10	0
+mcalpain and friends in cell motility(biocarta)	19	19	15	0
+mdk and ptn in alk signaling(reactome)	7	7	7	0
+mechanical load activates signaling by piezo1 and integrins in osteocytes(reactome)	12	12	12	0
+mechanism of gene regulation by peroxisome proliferators via ppara(biocarta)	14	13	13	4
+mechanism of protein import into the nucleus(biocarta)	12	12	12	2
+mechanisms of transcriptional repression by dna methylation(biocarta)	1	1	1	0
+mecp2 regulates neuronal receptors and channels(reactome)	26	26	26	0
+mecp2 regulates transcription factors(reactome)	8	8	8	0
+mecp2 regulates transcription of genes involved in gaba signaling(reactome)	4	4	4	0
+mecp2 regulates transcription of neuronal ligands(reactome)	8	8	8	0
+meiotic recombination(reactome)	11	11	11	0
+meiotic synapsis(reactome)	6	6	6	0
+melanin biosynthesis(reactome)	11	11	11	0
+melanocyte development and pigmentation pathway(biocarta)	12	12	12	0
+met activates pi3k/akt signaling(reactome)	5	5	5	0
+met activates ptk2 signaling(reactome)	5	5	5	0
+met activates ptpn11(reactome)	1	1	1	0
+met activates rap1 and rac1(reactome)	5	5	5	0
+met activates ras signaling(reactome)	10	10	10	0
+met activates stat3(reactome)	4	4	4	0
+met interacts with tns proteins(reactome)	2	2	2	0
+met receptor activation(reactome)	5	5	5	0
+met receptor recycling(reactome)	2	2	2	0
+metabolism of anandamide an endogenous cannabinoid(biocarta)	12	12	9	0
+metabolism of angiotensinogen to angiotensins(reactome)	22	22	22	0
+metabolism of folate and pterines(reactome)	31	31	31	0
+metabolism of ingested h2seo4 and h2seo3 into h2se(reactome)	7	7	7	0
+metabolism of ingested meseo2h into meseh(reactome)	2	2	2	0
+metabolism of ingested semet, sec, mesec into h2se(reactome)	10	10	10	0
+metabolism of serotonin(reactome)	2	2	2	0
+metabolism of vitamin k(reactome)	4	4	4	0
+metal sequestration by antimicrobial proteins(reactome)	5	5	5	0
+metalloprotease dubs(reactome)	6	6	6	0
+metallothioneins bind metals(reactome)	27	27	27	0
+methionine salvage pathway(reactome)	7	7	7	0
+methylation of meseh for excretion(reactome)	2	2	2	0
+methylation(reactome)	13	13	13	0
+mets affect on macrophage differentiation(biocarta)	13	13	8	0
+mgmt-mediated dna damage reversal(reactome)	2	2	2	0
+mhc class ii antigen presentation(reactome)	27	27	27	0
+microrna (mirna) biogenesis(reactome)	8	8	8	0
+microtubule-dependent trafficking of connexons from golgi to the plasma membrane(reactome)	2	2	2	0
+mineralocorticoid biosynthesis(reactome)	7	7	7	0
+miscellaneous substrates(reactome)	5	5	5	0
+miscellaneous transport and binding events(reactome)	18	18	18	0
+mismatch repair (mmr) directed by msh2:msh3 (mutsbeta)(reactome)	9	9	9	0
+mismatch repair (mmr) directed by msh2:msh6 (mutsalpha)(reactome)	10	10	10	0
+mitochondrial abc transporters(reactome)	2	2	2	0
+mitochondrial calcium ion transport(reactome)	10	10	8	0
+mitochondrial carnitine palmitoyltransferase (cpt) system(biocarta)	8	8	8	0
+mitochondrial fatty acid beta-oxidation of unsaturated fatty acids(reactome)	8	8	8	0
+mitochondrial iron-sulfur cluster biogenesis(reactome)	6	6	6	0
+mitochondrial mrna modification(reactome)	8	8	8	0
+mitochondrial protein degradation(reactome)	20	20	20	0
+mitochondrial protein import(reactome)	14	14	13	0
+mitochondrial ribosome-associated quality control(reactome)	5	5	5	0
+mitochondrial rna degradation(reactome)	10	10	10	0
+mitochondrial transcription initiation(reactome)	2	2	2	0
+mitochondrial transcription termination(reactome)	1	1	1	0
+mitochondrial translation elongation(reactome)	8	8	8	0
+mitochondrial translation initiation(reactome)	4	4	4	0
+mitochondrial translation termination(reactome)	7	7	7	0
+mitochondrial trna aminoacylation(reactome)	21	21	21	0
+mitochondrial uncoupling(reactome)	10	10	10	0
+mitochondrial unfolded protein response (uprmt)(reactome)	21	21	21	0
+mitotic metaphase/anaphase transition(reactome)	1	1	1	0
+modulation of host responses by ifn-stimulated genes(reactome)	6	6	6	0
+molecules associated with elastic fibres(reactome)	10	10	10	0
+molybdenum cofactor biosynthesis(reactome)	6	6	6	0
+mrna 3'-end processing(reactome)	21	21	21	0
+mrna capping(reactome)	11	11	11	0
+mrna decay by 3' to 5' exoribonuclease(reactome)	3	3	3	0
+mrna decay by 5' to 3' exoribonuclease(reactome)	3	3	3	0
+mrna editing: a to i conversion(reactome)	7	7	7	0
+mrna editing: c to u conversion(reactome)	4	4	4	0
+mrna polyadenylation(reactome)	20	20	20	0
+msp/ron receptor signaling pathway(biocarta)	11	6	4	1
+mtf1 activates gene expression(reactome)	4	4	4	0
+mtor signaling pathway(biocarta)	27	26	26	2
+mtor signaling pathway(nci/nature)	47	47	47	0
+mtorc1-mediated signalling(reactome)	8	8	8	0
+multi-step regulation of transcription by pitx2(biocarta)	19	19	19	0
+multiple antiapoptotic pathways from igf-1r signaling lead to bad phosphorylation(biocarta)	9	9	7	0
+muscarinic acetylcholine receptors(reactome)	5	5	5	0
+myogenesis(reactome)	14	14	14	0
+n-cadherin signaling events(nci/nature)	39	38	37	1
+n-glycan antennae elongation(reactome)	6	6	6	0
+n-glycan trimming and elongation in the cis-golgi(reactome)	5	5	5	0
+n-glycan trimming in the er and calnexin/calreticulin cycle(reactome)	18	18	18	0
+nade modulates death signalling(reactome)	3	3	3	0
+nadph regeneration(reactome)	4	4	4	0
+ncam signaling for neurite out-growth(reactome)	23	23	23	0
+ncam1 interactions(reactome)	10	10	10	0
+nectin adhesion pathway(nci/nature)	43	43	38	2
+nectin/necl trans heterodimerization(reactome)	8	8	8	0
+neddylation(reactome)	44	44	44	1
+negative feedback regulation of mapk pathway(reactome)	3	3	3	0
+negative regulation of activity of tfap2 (ap-2) family transcription factors(reactome)	6	6	6	0
+negative regulation of cdh1 gene transcription(reactome)	42	42	42	0
+negative regulation of fgfr1 signaling(reactome)	15	15	15	0
+negative regulation of fgfr2 signaling(reactome)	14	14	14	0
+negative regulation of fgfr3 signaling(reactome)	14	14	14	0
+negative regulation of fgfr4 signaling(reactome)	14	14	14	0
+negative regulation of flt3(reactome)	14	14	14	0
+negative regulation of mapk pathway(reactome)	17	17	17	0
+negative regulation of met activity(reactome)	12	12	12	1
+negative regulation of nmda receptor-mediated neuronal transmission(reactome)	4	4	4	0
+negative regulation of notch4 signaling(reactome)	6	6	6	0
+negative regulation of tcf-dependent signaling by dvl-interacting proteins(reactome)	2	2	2	0
+negative regulation of tcf-dependent signaling by wnt ligand antagonists(reactome)	5	5	5	0
+negative regulation of the pi3k/akt network(reactome)	10	10	10	0
+negative regulators of rig-i/mda5 signaling(reactome)	13	13	13	0
+neil3-mediated resolution of icls(reactome)	2	2	2	0
+nephrin family interactions(reactome)	13	13	13	0
+nephrin/neph1 signaling in the kidney podocyte(nci/nature)	27	27	27	0
+nephron development(reactome)	19	19	19	0
+nerve growth factor pathway (ngf)(biocarta)	15	15	14	0
+netrin mediated repulsion signals(reactome)	4	4	4	0
+netrin-mediated signaling events(nci/nature)	47	47	47	1
+neurexins and neuroligins(reactome)	19	19	19	0
+neurofascin interactions(reactome)	7	7	7	0
+neuropeptides vip and pacap inhibit the apoptosis of activated t cells(biocarta)	14	14	13	4
+neuropilin interactions with vegf and vegfr(reactome)	2	2	2	0
+neuroregulin receptor degredation protein-1 controls erbb3 receptor recycling(biocarta)	6	6	5	0
+neurotrophic factor-mediated trk receptor signaling(nci/nature)	75	75	67	2
+neutrophil degranulation(reactome)	10	10	10	2
+nf-kb activation through fadd/rip-1 pathway mediated by caspase-8 and -10(reactome)	5	5	5	0
+nf-kb is activated and signals survival(reactome)	4	4	4	0
+nf-kb signaling pathway(biocarta)	18	18	18	0
+nfe2l2 regulates pentose phosphate pathway genes(reactome)	8	8	8	0
+nfe2l2 regulating anti-oxidant/detoxification enzymes(reactome)	28	28	28	0
+nfe2l2 regulating er-stress associated genes(reactome)	2	2	2	0
+nfe2l2 regulating inflammation associated genes(reactome)	3	3	2	1
+nfe2l2 regulating tca cycle genes(reactome)	4	4	4	0
+nfg and prongf binds to p75ntr(reactome)	2	2	2	0
+ngf processing(reactome)	5	5	5	0
+ngf-independant trka activation(reactome)	4	4	4	0
+ngf-stimulated transcription(reactome)	41	41	41	0
+nicotinate metabolism(reactome)	28	28	28	0
+nik-->noncanonical nf-kb signaling(reactome)	9	9	9	0
+nitric oxide signaling pathway(biocarta)	7	7	7	0
+nitric oxide stimulates guanylate cyclase(reactome)	7	7	7	0
+no2-dependent il-12 pathway in nk cells(biocarta)	10	10	9	0
+nod1/2 signaling pathway(reactome)	18	18	18	1
+non-integrin membrane-ecm interactions(reactome)	33	33	33	0
+noncanonical activation of notch3(reactome)	2	2	2	0
+noncanonical wnt signaling pathway(nci/nature)	25	25	25	1
+nongenotropic androgen signaling(nci/nature)	24	24	24	0
+nonhomologous end-joining (nhej)(reactome)	13	13	13	0
+nonsense mediated decay (nmd) enhanced by the exon junction complex (ejc)(reactome)	6	6	6	0
+nonsense mediated decay (nmd) independent of the exon junction complex (ejc)(reactome)	1	1	1	0
+norc negatively regulates rrna expression(reactome)	7	6	5	2
+norepinephrine neurotransmitter release cycle(reactome)	6	6	6	0
+nosip mediated enos trafficking(reactome)	2	2	2	0
+nostrin mediated enos trafficking(reactome)	4	4	4	0
+notch signaling pathway(nci/nature)	74	74	73	0
+notch-hlh transcription pathway(reactome)	2	2	2	0
+notch-mediated hes/hey network(nci/nature)	45	45	45	0
+notch1 intracellular domain regulates transcription(reactome)	18	18	18	0
+notch2 activation and transmission of signal to the nucleus(reactome)	13	13	13	0
+notch2 intracellular domain regulates transcription(reactome)	9	9	9	0
+notch3 activation and transmission of signal to the nucleus(reactome)	15	15	15	0
+notch3 intracellular domain regulates transcription(reactome)	24	24	24	0
+notch4 activation and transmission of signal to the nucleus(reactome)	5	5	5	0
+notch4 intracellular domain regulates transcription(reactome)	9	9	9	0
+npas4 regulates expression of target genes(reactome)	37	37	37	0
+nrage signals death through jnk(reactome)	7	7	7	0
+nrcam interactions(reactome)	4	4	4	0
+nrif signals cell death from the nucleus(reactome)	7	7	7	0
+ntf3 activates ntrk2 (trkb) signaling(reactome)	3	3	3	0
+ntf3 activates ntrk3 signaling(reactome)	2	2	2	0
+ntf4 activates ntrk2 (trkb) signaling(reactome)	3	3	3	0
+ntrk2 activates rac1(reactome)	2	2	2	0
+ntrk3 as a dependence receptor(reactome)	4	4	4	0
+nuclear pore complex (npc) disassembly(reactome)	2	2	2	0
+nuclear receptor transcription pathway(reactome)	2	2	2	0
+nuclear rna decay(reactome)	15	15	12	0
+nuclear signaling by erbb4(reactome)	34	34	34	0
+nurd complex assembly(reactome)	21	21	21	0
+o-glycosylation of tsr domain-containing proteins(reactome)	2	2	2	0
+o-linked glycosylation of mucins(reactome)	16	16	16	16
+oadh complex synthesizes glutaryl-coa from 2-oa(reactome)	3	3	3	0
+oas antiviral response(reactome)	15	14	14	2
+oleoyl-phe metabolism(reactome)	2	2	2	0
+olfactory signaling pathway(reactome)	13	13	13	1
+oligomerization of connexins into connexons(reactome)	3	3	3	0
+oncogene induced senescence(reactome)	19	19	19	0
+opposing roles of aif in apoptosis and cell survival(biocarta)	5	5	3	0
+opsins(reactome)	2	2	2	0
+orc1 removal from chromatin(reactome)	4	4	4	0
+orexin and neuropeptides ff and qrfp bind to their respective receptors(reactome)	4	4	4	0
+organic anion transport by slc22 transporters(reactome)	3	3	3	0
+organic anion transport by slc5/17/25 transporters(reactome)	8	8	8	0
+organic cation transport(reactome)	12	12	12	0
+osteopontin-mediated events(nci/nature)	29	29	29	0
+other interleukin signaling(reactome)	17	17	17	0
+other semaphorin interactions(reactome)	9	9	9	0
+ovarian tumor domain proteases(reactome)	14	14	14	0
+overview of telomerase protein component gene htert transcriptional regulation(biocarta)	9	9	9	0
+overview of telomerase rna component gene hterc transcriptional regulation(biocarta)	6	6	6	0
+ox40 signaling pathway(biocarta)	2	1	1	1
+oxidative demethylation of dna(reactome)	5	5	5	0
+oxidative stress induced gene expression via nrf2(biocarta)	12	12	12	0
+oxidative stress induced senescence(reactome)	41	41	41	0
+oxygen-dependent proline hydroxylation of hypoxia-inducible factor alpha(reactome)	12	12	12	0
+p130cas linkage to mapk signaling for integrins(reactome)	3	3	3	0
+p2y receptors(reactome)	13	13	13	0
+p38 mapk signaling pathway(biocarta)	42	42	31	0
+p38 mapk signaling pathway(nci/nature)	30	30	25	0
+p38 signaling mediated by mapkap kinases(nci/nature)	16	16	16	0
+p38mapk events(reactome)	5	5	5	0
+p53 pathway(nci/nature)	65	65	59	0
+p53 signaling pathway(biocarta)	8	8	8	0
+p63 transcription factor network(nci/nature)	2	2	0	0
+p73 transcription factor network(nci/nature)	83	83	83	0
+p75(ntr)-mediated signaling(nci/nature)	60	60	57	0
+p75ntr negatively regulates cell cycle via sc1(reactome)	3	3	3	0
+p75ntr recruits signalling complexes(reactome)	9	9	9	0
+packaging of telomere ends(reactome)	2	2	2	0
+paos oxidise polyamines to amines(reactome)	3	3	3	0
+par1-mediated thrombin signaling events(nci/nature)	43	43	41	0
+par4-mediated thrombin signaling events(nci/nature)	11	11	11	0
+passive transport by aquaporins(reactome)	8	8	8	0
+pcna-dependent long patch base excision repair(reactome)	6	6	6	0
+pd-l1(cd274) glycosylation and translocation to plasma membrane(reactome)	7	7	7	0
+pde3b signalling(reactome)	2	2	2	0
+pdgf receptor signaling network(nci/nature)	16	16	10	0
+pdgf signaling pathway(biocarta)	34	34	32	0
+pdgfr-alpha signaling pathway(nci/nature)	24	24	24	1
+pdgfr-beta signaling pathway(nci/nature)	145	145	135	5
+pdh complex synthesizes acetyl-coa from pyr(reactome)	3	3	3	0
+pecam1 interactions(reactome)	7	7	7	0
+pelo:hbs1l and abce1 dissociate a ribosome on a non-stop mrna(reactome)	3	3	3	0
+pelp1 modulation of estrogen receptor activity(biocarta)	7	7	6	0
+pentose phosphate pathway(reactome)	20	20	20	0
+peptide chain elongation(reactome)	5	5	5	0
+peptide hormone biosynthesis(reactome)	5	5	5	0
+perk regulates gene expression(reactome)	13	13	13	0
+peroxisomal protein import(reactome)	26	26	26	0
+pertussis toxin-insensitive ccr5 signaling in macrophage(biocarta)	10	10	10	1
+pexophagy(reactome)	13	13	13	0
+phase 0 - rapid depolarisation(reactome)	2	2	2	0
+phase 1 - inactivation of fast na+ channels(reactome)	1	1	1	0
+phase 2 - plateau phase(reactome)	3	3	3	0
+phase 3 - rapid repolarisation(reactome)	4	4	4	0
+phase 4 - resting membrane potential(reactome)	2	2	2	0
+phenylalanine metabolism(reactome)	6	6	6	0
+phosphate bond hydrolysis by ntpdase proteins(reactome)	12	12	12	0
+phosphate bond hydrolysis by nudt proteins(reactome)	17	17	17	0
+phosphatidylcholine biosynthesis pathway(biocarta)	3	3	3	0
+phospho-pla2 pathway(reactome)	3	3	3	0
+phosphoinositides and their downstream targets(biocarta)	36	36	26	2
+phospholipase c delta in phospholipid associated cell signaling(biocarta)	6	6	6	0
+phospholipase c signaling pathway(biocarta)	4	4	4	0
+phospholipase c-epsilon pathway(biocarta)	13	13	13	0
+phospholipase c-mediated cascade: fgfr1(reactome)	3	3	3	0
+phospholipase c-mediated cascade; fgfr2(reactome)	3	3	3	0
+phospholipase c-mediated cascade; fgfr3(reactome)	3	3	3	0
+phospholipase c-mediated cascade; fgfr4(reactome)	3	3	3	0
+phospholipids as signalling intermediaries(biocarta)	31	31	26	0
+phosphorylated bmal1:clock (arntl:clock) activates expression of core clock genes(reactome)	21	21	21	0
+phosphorylation and nuclear translocation of bmal1 (arntl) and clock(reactome)	4	4	4	0
+phosphorylation and nuclear translocation of the cry:per:kinase complex(reactome)	4	4	4	0
+phosphorylation of cd3 and tcr zeta chains(reactome)	7	7	7	0
+phosphorylation of clock, acetylation of bmal1 (arntl) at target gene promoters(reactome)	2	2	2	0
+phosphorylation of emi1(reactome)	2	2	2	0
+phosphorylation of mek1 by cdk5/p35 down regulates the map kinase pathway(biocarta)	11	11	11	0
+phosphorylation of proteins involved in g1/s transition by active cyclin e:cdk2 complexes(reactome)	1	1	1	0
+phosphorylation of the apc/c(reactome)	2	2	2	0
+physiological factors(reactome)	7	7	7	0
+pi and pc transport between er and golgi membranes(reactome)	4	4	4	0
+pi-3k cascade:fgfr1(reactome)	7	7	7	0
+pi-3k cascade:fgfr2(reactome)	7	7	7	0
+pi-3k cascade:fgfr3(reactome)	7	7	7	0
+pi-3k cascade:fgfr4(reactome)	7	7	7	0
+pi3k events in erbb2 signaling(reactome)	7	7	7	0
+pi3k events in erbb4 signaling(reactome)	2	2	2	0
+pi3k/akt activation(reactome)	5	5	5	0
+pi5p regulates tp53 acetylation(reactome)	8	8	8	0
+pi5p, pp2a and ier3 regulate pi3k/akt signaling(reactome)	7	7	7	0
+pink1-prkn mediated mitophagy(reactome)	16	16	16	0
+pips transport between early and late endosome membranes(reactome)	1	1	1	0
+pips transport between early endosome and golgi membranes(reactome)	1	1	1	0
+pips transport between golgi and plasma membranes(reactome)	1	1	1	0
+pips transport between late endosome and golgi membranes(reactome)	1	1	1	0
+pips transport between plasma and early endosome membranes(reactome)	1	1	1	0
+piwi-interacting rna (pirna) biogenesis(reactome)	16	16	16	0
+pka activation in glucagon signalling(reactome)	2	2	2	0
+pka activation(reactome)	4	4	4	0
+pka-mediated phosphorylation of creb(reactome)	7	7	7	0
+pka-mediated phosphorylation of key metabolic factors(reactome)	5	5	5	0
+pkc-catalyzed phosphorylation of inhibitory phosphoprotein of myosin phosphatase(biocarta)	23	23	21	3
+pkmts methylate histone lysines(reactome)	22	22	22	0
+pkr-mediated signaling(reactome)	46	46	46	15
+plasma membrane estrogen receptor signaling(nci/nature)	39	39	38	0
+plasmalogen biosynthesis(reactome)	4	4	4	0
+platelet adhesion to exposed collagen(reactome)	8	8	8	1
+platelet amyloid precursor protein pathway(biocarta)	7	7	7	0
+platelet degranulation(reactome)	11	11	11	0
+platelet sensitization by ldl(reactome)	9	9	9	0
+plc-gamma1 signalling(reactome)	3	3	3	0
+plcg1 events in erbb2 signaling(reactome)	2	2	2	0
+plexin-d1 signaling(nci/nature)	19	19	14	0
+plk1 signaling events(nci/nature)	53	53	52	0
+plk3 signaling events(nci/nature)	6	6	6	0
+polb-dependent long patch base excision repair(reactome)	10	10	10	0
+polo-like kinase mediated events(reactome)	15	15	15	0
+polo-like kinase signaling events in the cell cycle(nci/nature)	4	4	0	0
+polyadenylation of mrna(biocarta)	6	4	4	2
+polymerase switching on the c-strand of the telomere(reactome)	6	6	6	0
+polymerase switching(reactome)	4	4	4	0
+positive regulation of cdh1 gene transcription(reactome)	15	15	15	0
+post-chaperonin tubulin folding pathway(reactome)	9	9	9	0
+post-transcriptional silencing by small rnas(reactome)	3	3	3	0
+post-translational protein phosphorylation(reactome)	1	1	1	0
+postmitotic nuclear pore complex (npc) reformation(reactome)	10	10	10	0
+posttranslational regulation of adherens junction stability and dissassembly(nci/nature)	64	64	58	1
+potassium transport channels(reactome)	1	1	1	0
+pou5f1 (oct4), sox2, nanog activate genes related to proliferation(reactome)	16	16	16	0
+pou5f1 (oct4), sox2, nanog repress genes related to differentiation(reactome)	7	7	7	0
+pp2a-mediated dephosphorylation of key metabolic factors(reactome)	4	4	4	0
+ppara activates gene expression(reactome)	52	52	52	0
+prc2 methylates histones and dna(reactome)	4	4	4	0
+pre-mrna splicing(reactome)	11	11	11	1
+pre-notch processing in golgi(reactome)	9	9	9	0
+pre-notch processing in the endoplasmic reticulum(reactome)	2	2	2	0
+pre-notch transcription and translation(reactome)	41	41	41	0
+prefoldin mediated transfer of substrate to cct/tric(reactome)	2	2	2	0
+pregnenolone biosynthesis(reactome)	8	8	8	0
+presenilin action in notch and wnt signaling(biocarta)	9	9	7	1
+presenilin action in notch and wnt signaling(nci/nature)	33	33	33	0
+presynaptic depolarization and calcium channel opening(reactome)	1	1	1	0
+presynaptic function of kainate receptors(reactome)	2	2	2	0
+presynaptic phase of homologous dna pairing and strand exchange(reactome)	7	7	7	0
+primitive streak formation(reactome)	12	12	12	0
+processing of dna double-strand break ends(reactome)	17	17	17	0
+processing of intronless pre-mrnas(reactome)	5	5	5	0
+processing of smdt1(reactome)	5	5	3	0
+processive synthesis on the c-strand of the telomere(reactome)	7	7	7	0
+processive synthesis on the lagging strand(reactome)	7	7	7	0
+proepithelin conversion to epithelin and wound repair control(biocarta)	10	5	4	2
+progressive trimming of alpha-1,2-linked mannose residues from man9/8/7glcnac2 to produce man5glcnac2(reactome)	3	3	3	0
+prolactin receptor signaling(reactome)	14	14	14	0
+proline catabolism(reactome)	5	5	5	0
+propionyl-coa catabolism(reactome)	3	3	3	0
+prostacyclin signalling through prostacyclin receptor(reactome)	5	5	5	1
+prostanoid ligand receptors(reactome)	9	9	9	0
+proteasome assembly(reactome)	40	40	40	0
+proteasome complex(biocarta)	8	8	8	6
+protein hydroxylation(reactome)	10	10	10	0
+protein kinase a at the centrosome(biocarta)	4	4	4	0
+protein lipoylation(reactome)	4	4	4	0
+protein methylation(reactome)	9	9	9	0
+protein repair(reactome)	7	7	7	0
+proteoglycan syndecan-mediated signaling events(nci/nature)	5	5	1	0
+proteolysis and signaling pathway of notch(biocarta)	9	9	8	0
+proton-coupled monocarboxylate transport(reactome)	4	4	4	0
+proton-coupled neutral amino acid transporters(reactome)	2	2	2	0
+proton/oligopeptide cotransporters(reactome)	2	2	2	0
+prpp biosynthesis(reactome)	2	2	2	0
+pten dependent cell cycle arrest and apoptosis(biocarta)	20	20	16	1
+ptk6 activates stat3(reactome)	9	9	9	0
+ptk6 down-regulation(reactome)	3	3	3	0
+ptk6 expression(reactome)	4	4	4	0
+ptk6 promotes hif1a stabilization(reactome)	6	6	6	0
+ptk6 regulates cell cycle(reactome)	2	2	2	0
+ptk6 regulates proteins involved in rna processing(reactome)	7	7	7	0
+ptk6 regulates rho gtpases, ras gtpase and map kinases(reactome)	13	13	13	0
+ptk6 regulates rtks and their effectors akt1 and dok1(reactome)	8	8	8	0
+purine catabolism(reactome)	33	33	33	0
+purine ribonucleoside monophosphate biosynthesis(reactome)	19	19	19	0
+purine salvage(reactome)	12	12	12	0
+pyrimidine biosynthesis(reactome)	7	7	7	0
+pyrimidine catabolism(reactome)	17	17	17	0
+pyrimidine salvage(reactome)	10	10	10	0
+pyrophosphate hydrolysis(reactome)	3	3	3	0
+pyroptosis(reactome)	27	27	27	0
+ra biosynthesis pathway(reactome)	11	11	11	0
+rab gefs exchange gtp for gdp on rabs(reactome)	21	21	21	0
+rab geranylgeranylation(reactome)	5	5	5	0
+rab gtpases mark targets in the endocytotic machinery(biocarta)	13	13	1	12
+rac1 cell motility signaling pathway(biocarta)	24	24	18	0
+rac1 gtpase cycle(reactome)	6	6	6	0
+rac1 signaling pathway(nci/nature)	45	45	44	0
+rac2 gtpase cycle(reactome)	10	10	10	0
+rac3 gtpase cycle(reactome)	6	6	6	0
+raf activation(reactome)	12	12	12	0
+raf-independent mapk1/3 activation(reactome)	12	12	12	0
+rap1 signalling(reactome)	7	7	7	0
+rapid glucocorticoid signaling(nci/nature)	3	3	3	0
+ras activation upon ca2+ influx through nmda receptor(reactome)	2	2	2	0
+ras processing(reactome)	21	21	21	0
+ras signaling in the cd4+ tcr pathway(nci/nature)	19	19	18	0
+ras signaling pathway(biocarta)	23	23	20	0
+ras-independent pathway in nk cell-mediated cytotoxicity(biocarta)	16	16	15	2
+rb tumor suppressor/checkpoint signaling in response to dna damage(biocarta)	12	12	12	0
+reactions specific to the complex n-glycan synthesis pathway(reactome)	7	7	7	0
+reactions specific to the hybrid n-glycan synthesis pathway(reactome)	1	1	1	0
+receptor mediated mitophagy(reactome)	7	7	7	0
+receptor-type tyrosine-protein phosphatases(reactome)	6	6	6	0
+recognition and association of dna glycosylase with site containing an affected purine(reactome)	10	10	10	0
+recognition and association of dna glycosylase with site containing an affected pyrimidine(reactome)	21	21	21	0
+recognition of dna damage by pcna-containing replication complex(reactome)	7	7	7	0
+recruitment and atm-mediated phosphorylation of repair and signaling proteins at dna double strand breaks(reactome)	39	39	39	0
+recruitment of mitotic centrosome proteins and complexes(reactome)	3	3	3	0
+recruitment of numa to mitotic centrosomes(reactome)	2	2	2	0
+recycling of bile acids and salts(reactome)	17	17	17	0
+recycling of eif2:gdp(reactome)	2	2	2	0
+recycling pathway of l1(reactome)	14	14	14	0
+reduction of cytosolic ca++ levels(reactome)	3	3	3	0
+reelin signaling pathway(biocarta)	6	6	6	0
+reelin signaling pathway(nci/nature)	21	21	21	0
+reelin signalling pathway(reactome)	4	4	4	0
+regulated proteolysis of p75ntr(reactome)	5	5	5	0
+regulation by c-flip(reactome)	4	4	4	0
+regulation by trex1(reactome)	2	2	2	0
+regulation of actin dynamics for phagocytic cup formation(reactome)	24	24	24	6
+regulation of activated pak-2p34 by proteasome mediated degradation(reactome)	2	2	2	0
+regulation of androgen receptor activity(nci/nature)	65	65	64	0
+regulation of apoptosis(reactome)	5	5	5	0
+regulation of bach1 activity(reactome)	8	8	8	0
+regulation of bad phosphorylation(biocarta)	22	22	20	1
+regulation of cdc42 activity(nci/nature)	32	32	31	0
+regulation of cdh1 function(reactome)	17	17	17	0
+regulation of cdh1 mrna translation by micrornas(reactome)	6	6	6	0
+regulation of cdh1 posttranslational processing and trafficking to plasma membrane(reactome)	15	15	15	0
+regulation of cdh11 function(reactome)	10	10	10	0
+regulation of cdh11 gene transcription(reactome)	19	19	19	0
+regulation of cdh11 mrna translation by micrornas(reactome)	4	4	4	0
+regulation of cdh19 expression and function(reactome)	5	5	5	0
+regulation of cell cycle progression by plk3(biocarta)	21	21	17	0
+regulation of cholesterol biosynthesis by srebp (srebf)(reactome)	55	55	55	0
+regulation of ck1/cdk5 by type 1 glutamate receptors(biocarta)	23	23	23	0
+regulation of clotting cascade(reactome)	48	47	47	5
+regulation of commissural axon pathfinding by slit and robo(reactome)	5	5	5	0
+regulation of complement cascade(reactome)	44	44	44	5
+regulation of cortical dendrite branching(reactome)	2	2	2	0
+regulation of cytoplasmic and nuclear smad2/3 signaling(nci/nature)	24	24	22	0
+regulation of cytoskeletal remodeling and cell spreading by ipp complex components(reactome)	5	5	5	0
+regulation of eif-4e and p70s6 kinase(biocarta)	32	32	31	0
+regulation of eif2(biocarta)	17	17	16	2
+regulation of endogenous retroelements by krab-zfp proteins(reactome)	7	7	7	0
+regulation of endogenous retroelements by piwi-interacting rnas (pirnas)(reactome)	2	2	2	0
+regulation of endogenous retroelements by the human silencing hub (hush) complex(reactome)	8	8	8	0
+regulation of expression of slits and robos(reactome)	20	20	19	3
+regulation of foxo transcriptional activity by acetylation(reactome)	9	9	9	0
+regulation of fxiia and plasma kallikrein activity(reactome)	6	6	6	0
+regulation of fzd by ubiquitination(reactome)	6	6	6	0
+regulation of gap junction activity(reactome)	4	4	4	1
+regulation of gbp-mediated host defense(reactome)	3	3	3	0
+regulation of gene expression by hypoxia-inducible factor(reactome)	7	7	7	0
+regulation of gene expression in beta cells(reactome)	19	19	19	0
+regulation of gene expression in early pancreatic precursor cells(reactome)	8	8	8	0
+regulation of gene expression in endocrine-committed (neurog3+) progenitor cells(reactome)	4	4	4	0
+regulation of gene expression in late stage (branching morphogenesis) pancreatic bud precursor cells(reactome)	4	4	4	0
+regulation of glucokinase by glucokinase regulatory protein(reactome)	5	5	5	0
+regulation of glycolysis by fructose 2,6-bisphosphate metabolism(reactome)	4	4	4	0
+regulation of hematopoiesis by cytokines(biocarta)	19	17	0	17
+regulation of hmox1 expression and activity(reactome)	4	4	4	0
+regulation of hsf1-mediated heat shock response(reactome)	14	14	14	0
+regulation of ifna/ifnb signaling(reactome)	5	5	5	0
+regulation of ifng signaling(reactome)	4	4	4	0
+regulation of igf activity by igfbp(reactome)	14	14	14	0
+regulation of innate immune responses to cytosolic dna(reactome)	9	9	9	0
+regulation of kit signaling(reactome)	8	8	8	0
+regulation of lipid metabolism by pparalpha(reactome)	57	57	57	0
+regulation of localization of foxo transcription factors(reactome)	5	5	5	0
+regulation of map kinase pathways through dual specificity phosphatases(biocarta)	4	4	3	0
+regulation of mecp2 expression and activity(reactome)	14	14	14	0
+regulation of mitf-m dependent genes involved in invasion(reactome)	6	6	6	0
+regulation of mitf-m dependent genes involved in metabolism(reactome)	4	4	4	0
+regulation of mitf-m-dependent genes involved in apoptosis(reactome)	15	15	15	0
+regulation of mitf-m-dependent genes involved in cell cycle and proliferation(reactome)	21	21	21	0
+regulation of mitf-m-dependent genes involved in dna replication, damage repair and senescence(reactome)	10	10	10	0
+regulation of mitf-m-dependent genes involved in extracellular matrix, focal adhesion and epithelial-to-mesenchymal transition(reactome)	22	22	22	0
+regulation of mitf-m-dependent genes involved in lysosome biogenesis and autophagy(reactome)	13	13	13	0
+regulation of mitf-m-dependent genes involved in pigmentation(reactome)	25	25	25	0
+regulation of necroptotic cell death(reactome)	21	21	21	0
+regulation of nf-kappa b signaling(reactome)	11	11	11	0
+regulation of nfe2l2 gene expression(reactome)	8	8	8	0
+regulation of npas4 gene transcription(reactome)	9	9	9	0
+regulation of npas4 mrna translation(reactome)	2	2	2	0
+regulation of nuclear beta catenin signaling and target gene transcription(nci/nature)	92	92	91	1
+regulation of nuclear smad2/3 signaling(nci/nature)	64	64	63	0
+regulation of ornithine decarboxylase (odc)(reactome)	3	3	3	0
+regulation of p27 phosphorylation during cell cycle progression(biocarta)	7	7	7	0
+regulation of p38-alpha and p38-beta(nci/nature)	24	24	22	0
+regulation of pak-2p34 activity by ps-gap/rhg10(reactome)	2	2	2	0
+regulation of pd-l1(cd274) transcription(reactome)	30	30	30	0
+regulation of pd-l1(cd274) translation(reactome)	13	13	13	0
+regulation of pgc-1a(biocarta)	26	26	24	0
+regulation of plk1 activity at g2/m transition(reactome)	12	12	12	0
+regulation of pten gene transcription(reactome)	19	19	19	0
+regulation of pten localization(reactome)	4	4	4	0
+regulation of pten mrna translation(reactome)	24	24	24	0
+regulation of pten stability and activity(reactome)	13	13	13	0
+regulation of pyruvate dehydrogenase (pdh) complex(reactome)	6	6	6	0
+regulation of pyruvate metabolism(reactome)	11	11	11	0
+regulation of rac1 activity(nci/nature)	39	39	38	0
+regulation of ras by gaps(reactome)	5	5	5	0
+regulation of ras family activation(nci/nature)	86	86	86	0
+regulation of retinoblastoma protein(nci/nature)	56	56	56	0
+regulation of rhoa activity(nci/nature)	51	51	50	0
+regulation of runx1 expression and activity(reactome)	19	19	19	0
+regulation of runx2 expression and activity(reactome)	32	32	32	0
+regulation of runx3 expression and activity(reactome)	9	9	9	0
+regulation of signaling by cbl(reactome)	7	7	7	0
+regulation of signaling by nodal(reactome)	3	3	3	0
+regulation of spermatogenesis by crem(biocarta)	7	7	6	0
+regulation of splicing through sam68(biocarta)	11	11	9	0
+regulation of tbk1, ikkε (ikbke)-mediated activation of irf3, irf7(reactome)	3	3	3	0
+regulation of tbk1, ikkε-mediated activation of irf3, irf7 upon tlr3 ligation(reactome)	3	3	3	0
+regulation of telomerase(nci/nature)	53	53	53	6
+regulation of the apoptosome activity(reactome)	6	6	6	0
+regulation of thyroid hormone activity(reactome)	2	2	2	0
+regulation of tlr by endogenous ligand(reactome)	14	14	14	0
+regulation of tnfr1 signaling(reactome)	41	41	41	2
+regulation of tp53 activity through acetylation(reactome)	14	14	14	0
+regulation of tp53 activity through association with co-factors(reactome)	10	10	10	0
+regulation of tp53 activity through methylation(reactome)	12	12	12	0
+regulation of tp53 activity through phosphorylation(reactome)	26	26	26	0
+regulation of tp53 degradation(reactome)	30	30	30	0
+regulation of tp53 expression(reactome)	5	5	5	0
+regulation of transcriptional activity by pml(biocarta)	16	16	11	1
+regulators of bone mineralization(biocarta)	9	9	9	0
+relaxin receptors(reactome)	4	4	4	0
+release of apoptotic factors from the mitochondria(reactome)	6	6	6	0
+release of hh-np from the secreting cell(reactome)	5	5	5	0
+removal of aminoterminal propeptides from gamma-carboxylated proteins(reactome)	9	9	9	0
+removal of the flap intermediate from the c-strand(reactome)	4	4	4	0
+removal of the flap intermediate(reactome)	4	4	4	0
+replacement of protamines by nucleosomes in the male pronucleus(reactome)	6	6	6	0
+repression of pain sensation by the transcriptional regulator dream(biocarta)	14	14	12	2
+repression of wnt target genes(reactome)	7	7	7	0
+resolution of ap sites via the multiple-nucleotide patch replacement pathway(reactome)	19	19	19	0
+resolution of ap sites via the single-nucleotide replacement pathway(reactome)	6	6	6	0
+resolution of d-loop structures through holliday junction intermediates(reactome)	12	12	12	0
+resolution of d-loop structures through synthesis-dependent strand annealing (sdsa)(reactome)	2	2	2	0
+resolution of sister chromatid cohesion(reactome)	13	13	13	0
+response of eif2ak1 (hri) to heme deficiency(reactome)	20	20	20	0
+response of eif2ak4 (gcn2) to amino acid deficiency(reactome)	16	16	16	0
+response to elevated platelet cytosolic ca2+(reactome)	14	14	14	0
+ret signaling(reactome)	24	24	24	0
+retinoic acid receptors-mediated signaling(nci/nature)	30	30	29	0
+retinoid metabolism and transport(reactome)	28	28	28	0
+retrograde neurotrophin signalling(reactome)	3	3	3	0
+retrograde transport at the trans-golgi-network(reactome)	20	20	20	0
+reuptake of gaba(reactome)	2	2	2	0
+reversal of alkylation damage by dna dioxygenases(reactome)	13	13	13	0
+reversible hydration of carbon dioxide(reactome)	8	8	8	0
+rhesus blood group biosynthesis(reactome)	2	2	2	0
+rhesus glycoproteins mediate ammonium transport(reactome)	5	5	5	0
+rho cell motility signaling pathway(biocarta)	18	18	13	0
+rho gtpases activate cit(reactome)	6	6	6	0
+rho gtpases activate formins(reactome)	27	27	27	0
+rho gtpases activate iqgaps(reactome)	5	5	5	0
+rho gtpases activate ktn1(reactome)	2	2	2	0
+rho gtpases activate nadph oxidases(reactome)	14	14	14	0
+rho gtpases activate paks(reactome)	15	15	15	0
+rho gtpases activate pkns(reactome)	20	20	20	0
+rho gtpases activate rhotekin and rhophilins(reactome)	6	6	6	0
+rho gtpases activate rocks(reactome)	7	7	7	0
+rho gtpases activate wasps and waves(reactome)	10	10	10	0
+rho gtpases regulate cftr trafficking(reactome)	3	3	3	0
+rho-selective guanine exchange factor akap13 mediates stress fiber formation(biocarta)	6	6	5	0
+rhoa gtpase cycle(reactome)	6	6	6	0
+rhoa signaling pathway(nci/nature)	42	42	42	0
+rhob gtpase cycle(reactome)	6	6	6	0
+rhobtb1 gtpase cycle(reactome)	2	2	2	0
+rhobtb2 gtpase cycle(reactome)	2	2	2	0
+rhobtb3 atpase cycle(reactome)	3	3	3	0
+rhoc gtpase cycle(reactome)	6	6	6	0
+rhod gtpase cycle(reactome)	9	9	9	0
+rhof gtpase cycle(reactome)	3	3	3	0
+rhog gtpase cycle(reactome)	6	6	6	0
+rhoh gtpase cycle(reactome)	3	3	3	0
+rhoj gtpase cycle(reactome)	3	3	3	0
+rhoq gtpase cycle(reactome)	5	5	5	0
+rhot1 gtpase cycle(reactome)	3	3	3	0
+rhot2 gtpase cycle(reactome)	3	3	3	0
+rhou gtpase cycle(reactome)	4	4	4	0
+rhov gtpase cycle(reactome)	2	2	2	0
+ribosomal scanning and start codon recognition(reactome)	2	2	2	0
+ribosome quality control (rqc) complex extracts and degrades nascent peptide(reactome)	13	13	13	0
+rip-mediated nfkb activation via zbp1(reactome)	5	5	5	0
+ripk1-mediated regulated necrosis(reactome)	30	30	30	2
+rmts methylate histone arginines(reactome)	22	22	22	0
+rna pol ii ctd phosphorylation and interaction with ce(reactome)	5	5	5	0
+rna polymerase i promoter escape(reactome)	2	2	2	0
+rna polymerase i promoter opening(reactome)	2	2	2	0
+rna polymerase i transcription initiation(reactome)	6	6	6	0
+rna polymerase i transcription termination(reactome)	4	4	4	2
+rna polymerase ii pre-transcription events(reactome)	17	17	17	0
+rna polymerase ii promoter escape(reactome)	7	7	7	0
+rna polymerase ii transcribes snrna genes(reactome)	11	11	11	0
+rna polymerase ii transcription elongation(reactome)	8	8	8	0
+rna polymerase ii transcription initiation and promoter clearance(reactome)	11	11	11	0
+rna polymerase ii transcription initiation(reactome)	3	3	3	0
+rna polymerase ii transcription pre-initiation and promoter opening(reactome)	5	5	5	0
+rna polymerase ii transcription termination(reactome)	3	3	3	0
+rna polymerase iii abortive and retractive initiation(reactome)	17	17	17	0
+rna polymerase iii chain elongation(reactome)	3	3	3	0
+rna polymerase iii transcription initiation from type 1 promoter(reactome)	5	5	5	0
+rna polymerase iii transcription initiation from type 2 promoter(reactome)	4	4	4	0
+rna polymerase iii transcription initiation from type 3 promoter(reactome)	4	4	4	0
+rna polymerase iii transcription termination(reactome)	6	6	6	0
+rna polymerase iii transcription(biocarta)	4	4	2	0
+rnd1 gtpase cycle(reactome)	2	2	2	0
+rnd2 gtpase cycle(reactome)	2	2	2	0
+rnd3 gtpase cycle(reactome)	2	2	2	0
+robo receptors bind akap5(reactome)	7	7	7	0
+role of abl in robo-slit signaling(reactome)	4	4	4	0
+role of beta-arrestins in the activation and targeting of map kinases(biocarta)	5	5	5	5
+role of calcineurin-dependent nfat signaling in lymphocytes(nci/nature)	52	52	49	7
+role of erk5 in neuronal survival pathway(biocarta)	24	24	18	0
+role of lat2/ntal/lab on calcium mobilization(reactome)	7	7	7	2
+role of mal in rho-mediated activation of srf(biocarta)	20	20	19	0
+role of mef2d in t-cell apoptosis(biocarta)	21	21	19	4
+role of mitochondria in apoptotic signaling(biocarta)	16	16	14	0
+role of nicotinic acetylcholine receptors in the regulation of apoptosis(biocarta)	15	15	14	0
+role of parkin in ubiquitin-proteasomal pathway(biocarta)	7	7	7	6
+role of phospholipids in phagocytosis(reactome)	12	12	12	5
+role of pi3k subunit p85 in regulation of actin organization and cell migration(biocarta)	10	10	8	0
+role of ran in mitotic spindle regulation(biocarta)	6	6	5	0
+role of second messengers in netrin-1 signaling(reactome)	4	4	4	0
+role of tob in t-cell activation(biocarta)	5	5	4	1
+roles of beta arrestin dependent recruitment of src kinases in gpcr signaling(biocarta)	12	12	11	8
+rora,b,c and nr1d1 (rev-erba) regulate gene expression(reactome)	10	10	10	0
+ros and rns production in phagocytes(reactome)	45	45	45	0
+rrna modification in the mitochondrion(reactome)	6	6	5	6
+rrna modification in the nucleus and cytosol(reactome)	8	8	7	5
+rrna processing in the mitochondrion(reactome)	7	7	6	7
+rsk activation(reactome)	4	4	4	0
+runx1 and foxp3 control the development of regulatory t lymphocytes (tregs)(reactome)	20	20	20	0
+runx1 interacts with co-factors whose precise effect on runx1 targets is not known(reactome)	5	5	5	0
+runx1 regulates estrogen receptor mediated transcription(reactome)	8	8	8	0
+runx1 regulates expression of components of tight junctions(reactome)	6	6	6	0
+runx1 regulates genes involved in megakaryocyte differentiation and platelet function(reactome)	33	33	33	0
+runx1 regulates transcription of genes involved in bcr signaling(reactome)	4	4	4	0
+runx1 regulates transcription of genes involved in differentiation of hscs(reactome)	15	15	15	0
+runx1 regulates transcription of genes involved in differentiation of keratinocytes(reactome)	8	8	8	0
+runx1 regulates transcription of genes involved in differentiation of myeloid cells(reactome)	8	8	8	0
+runx1 regulates transcription of genes involved in interleukin signaling(reactome)	5	5	5	0
+runx1 regulates transcription of genes involved in wnt signaling(reactome)	4	4	4	0
+runx2 regulates bone development(reactome)	35	35	35	0
+runx2 regulates chondrocyte maturation(reactome)	4	4	4	0
+runx2 regulates genes involved in cell migration(reactome)	7	7	7	0
+runx2 regulates genes involved in differentiation of myeloid cells(reactome)	3	3	3	0
+runx2 regulates osteoblast differentiation(reactome)	27	27	27	0
+runx3 regulates bcl2l11 (bim) transcription(reactome)	2	2	2	0
+runx3 regulates cdkn1a transcription(reactome)	6	6	6	0
+runx3 regulates immune response and cell migration(reactome)	5	5	5	0
+runx3 regulates notch signaling(reactome)	7	7	7	0
+runx3 regulates p14-arf(reactome)	8	8	8	0
+runx3 regulates runx1-mediated transcription(reactome)	2	2	2	0
+runx3 regulates wnt signaling(reactome)	5	5	5	0
+runx3 regulates yap1-mediated transcription(reactome)	4	4	4	0
+rxr and rar heterodimerization with other nuclear receptor(nci/nature)	16	16	16	3
+s1p1 pathway(nci/nature)	17	17	16	0
+s1p2 pathway(nci/nature)	15	15	15	0
+s1p3 pathway(nci/nature)	15	15	15	0
+s1p4 pathway(nci/nature)	8	8	8	0
+s1p5 pathway(nci/nature)	3	3	3	0
+scavenging by class a receptors(reactome)	10	10	10	0
+scavenging by class b receptors(reactome)	7	7	7	0
+scavenging by class f receptors(reactome)	2	2	2	2
+scavenging by class h receptors(reactome)	4	4	4	0
+scavenging of heme from plasma(reactome)	12	12	12	1
+scf(skp2)-mediated degradation of p27/p21(reactome)	7	7	7	0
+scf-beta-trcp mediated degradation of emi1(reactome)	3	3	3	0
+sdk interactions(reactome)	2	2	2	0
+sealing of the nuclear envelope (ne) by escrt-iii(reactome)	7	7	7	0
+segmentation clock(biocarta)	17	17	17	0
+selective expression of chemokine receptors during t-cell polarization(biocarta)	12	7	1	7
+selenocysteine synthesis(reactome)	7	7	7	0
+sema3a pak dependent axon repulsion(reactome)	6	6	6	0
+sema3a-plexin repulsion signaling by inhibiting integrin adhesion(reactome)	8	8	8	0
+sema4d induced cell migration and growth-cone collapse(reactome)	7	7	7	0
+sema4d mediated inhibition of cell attachment and migration(reactome)	6	6	6	0
+senescence-associated secretory phenotype (sasp)(reactome)	24	24	24	0
+sensing of dna double strand breaks(reactome)	9	9	9	0
+sensory perception of salty taste(reactome)	2	2	2	0
+sensory perception of sour taste(reactome)	3	3	3	0
+sensory perception of sweet, bitter, and umami (glutamate) taste(reactome)	21	21	21	0
+sensory processing of sound by inner hair cells of the cochlea(reactome)	7	7	7	0
+sensory processing of sound by outer hair cells of the cochlea(reactome)	8	8	8	0
+separation of sister chromatids(reactome)	8	8	8	0
+serine metabolism(reactome)	8	8	8	0
+serotonin and melatonin biosynthesis(reactome)	4	4	4	0
+serotonin neurotransmitter release cycle(reactome)	4	4	4	0
+serotonin receptors(reactome)	6	6	6	0
+shc-mediated cascade:fgfr1(reactome)	4	4	4	0
+shc-mediated cascade:fgfr2(reactome)	4	4	4	0
+shc-mediated cascade:fgfr3(reactome)	4	4	4	0
+shc-mediated cascade:fgfr4(reactome)	4	4	4	0
+shc-related events triggered by igf1r(reactome)	5	5	5	0
+shc1 events in egfr signaling(reactome)	4	4	4	0
+shc1 events in erbb2 signaling(reactome)	6	6	6	0
+shc1 events in erbb4 signaling(reactome)	4	4	4	0
+shp2 signaling(nci/nature)	37	37	25	0
+shuttle for transfer of acetyl groups from mitochondria to the cytosol(biocarta)	10	10	9	0
+sialic acid metabolism(reactome)	21	21	21	0
+signal attenuation(reactome)	7	7	7	0
+signal dependent regulation of myogenesis by corepressor mitr(biocarta)	6	6	4	0
+signal regulatory protein family interactions(reactome)	10	10	10	0
+signal transduction by l1(reactome)	11	11	11	0
+signal transduction through il1r(biocarta)	29	29	29	0
+signaling by activin(reactome)	10	10	10	0
+signaling by alk(reactome)	42	42	42	0
+signaling by aurora kinases(nci/nature)	3	3	0	0
+signaling by bmp(reactome)	17	17	15	0
+signaling by csf1 (m-csf) in myeloid cells(reactome)	14	14	14	0
+signaling by csf3 (g-csf)(reactome)	21	21	21	0
+signaling by hippo(reactome)	30	30	30	0
+signaling by leptin(reactome)	19	19	19	0
+signaling by ltk(reactome)	10	10	10	0
+signaling by mst1(reactome)	4	4	4	0
+signaling by nodal(reactome)	12	12	12	0
+signaling by pdgf(reactome)	31	31	31	1
+signaling by retinoic acid(reactome)	21	21	21	0
+signaling by scf-kit(reactome)	39	39	39	0
+signaling events mediated by focal adhesion kinase(nci/nature)	60	60	59	0
+signaling events mediated by hdac class i(nci/nature)	54	54	52	1
+signaling events mediated by hdac class ii(nci/nature)	37	37	37	0
+signaling events mediated by hdac class iii(nci/nature)	24	24	24	2
+signaling events mediated by hepatocyte growth factor receptor (c-met)(nci/nature)	91	91	88	0
+signaling events mediated by prl(nci/nature)	24	24	24	0
+signaling events mediated by ptp1b(nci/nature)	53	53	53	0
+signaling events mediated by stem cell factor receptor (c-kit)(nci/nature)	66	66	66	0
+signaling events mediated by tcptp(nci/nature)	37	37	37	0
+signaling events mediated by the hedgehog family(nci/nature)	36	36	31	1
+signaling events mediated by vegfr1 and vegfr2(nci/nature)	89	89	87	2
+signaling events regulated by ret tyrosine kinase(nci/nature)	46	46	45	0
+signaling mediated by p38-alpha and p38-beta(nci/nature)	37	37	35	1
+signaling mediated by p38-gamma and p38-delta(nci/nature)	10	10	10	0
+signaling of hepatocyte growth factor receptor(biocarta)	18	18	18	0
+signaling pathway from g-protein families(biocarta)	21	21	21	0
+signalling to erk5(reactome)	2	2	2	0
+signalling to p38 via rit and rin(reactome)	3	3	3	0
+signalling to ras(reactome)	10	10	10	0
+signalling to stat3(reactome)	1	1	1	0
+sirt1 negatively regulates rrna expression(reactome)	5	5	5	2
+skeletal muscle hypertrophy is regulated via akt-mtor pathway(biocarta)	25	25	22	0
+slbp dependent processing of replication-dependent histone pre-mrnas(reactome)	3	3	3	0
+slbp independent processing of histone pre-mrnas(reactome)	2	2	2	0
+slc-mediated bile acid transport(reactome)	3	3	3	0
+slc-mediated transport of amino acids(reactome)	36	36	36	0
+slc-mediated transport of neurotransmitters(reactome)	14	14	14	0
+slc-mediated transport of oligopeptides(reactome)	3	3	3	0
+slc15a4:tasl-dependent irf5 activation(reactome)	6	6	6	0
+slit2:robo1 increases rhoa activity(reactome)	2	2	2	0
+smac (diablo) binds to iaps(reactome)	4	4	4	0
+smac(diablo)-mediated dissociation of iap:caspase complexes(reactome)	3	3	3	0
+smac, xiap-regulated apoptotic response(reactome)	10	10	10	0
+smad2/smad3:smad4 heterotrimer regulates transcription(reactome)	24	24	23	0
+small interfering rna (sirna) biogenesis(reactome)	5	5	5	0
+smooth muscle contraction(reactome)	16	16	16	0
+snrnp assembly(reactome)	6	6	6	2
+sodd/tnfr1 signaling pathway(biocarta)	2	2	2	0
+sodium-coupled phosphate cotransporters(reactome)	4	4	4	0
+sodium-coupled sulphate, di- and tri-carboxylate transporters(reactome)	2	2	2	0
+sodium/calcium exchangers(reactome)	4	4	4	0
+sodium/proton exchangers(reactome)	4	4	4	0
+somitogenesis(reactome)	19	19	19	0
+sonic hedgehog (shh) pathway(biocarta)	8	8	5	2
+sonic hedgehog receptor ptc1 regulates cell cycle(biocarta)	10	10	8	0
+sos-mediated signalling(reactome)	2	2	2	0
+specification of primordial germ cells(reactome)	21	21	21	0
+specification of the neural plate border(reactome)	32	32	32	0
+sperm motility and taxes(reactome)	4	4	4	0
+sphingolipid catabolism(reactome)	10	10	10	0
+sphingolipid de novo biosynthesis(reactome)	18	18	18	0
+sphingosine 1-phosphate (s1p) pathway(nci/nature)	19	19	13	0
+spliceosomal assembly(biocarta)	7	7	6	1
+spop-mediated proteasomal degradation of pd-l1(cd274)(reactome)	6	6	6	0
+sprouty regulation of tyrosine kinase signals(biocarta)	16	16	14	0
+spry regulation of fgf signaling(reactome)	11	11	11	0
+src activates stat3 in a quantitative manner, through cadherin-11 (cdh11), rac1 and gp130 (il6st)(reactome)	9	9	9	0
+srebp control of lipid synthesis(biocarta)	10	10	8	0
+srp-dependent cotranslational protein targeting to membrane(reactome)	5	5	5	0
+stabilization and expansion of the e-cadherin adherens junction(nci/nature)	35	35	34	1
+stabilization of p53(reactome)	15	15	15	0
+stat3 nuclear events downstream of alk signaling(reactome)	11	11	11	0
+stat3 signaling pathway(biocarta)	7	7	6	0
+stat5 activation(reactome)	3	3	3	0
+stat6-mediated induction of chemokines(reactome)	6	6	6	0
+steps in the glycosylation of mammalian n-linked oligosaccarides(biocarta)	6	6	6	0
+sterols are 12-hydroxylated by cyp8b1(reactome)	3	3	3	0
+stimulation of the cell death response by pak-2p34(reactome)	4	4	4	0
+stimuli-sensing channels(reactome)	33	33	33	0
+sting mediated induction of host immune responses(reactome)	25	25	25	0
+strand-asynchronous mitochondrial dna replication(reactome)	15	15	15	0
+stress induction of hsp regulation(biocarta)	20	20	15	0
+striated muscle contraction(reactome)	4	4	4	0
+succinyl-coa biosynthesis(reactome)	3	3	3	0
+sulfide oxidation to sulfate(reactome)	6	6	6	0
+sumo is conjugated to e1 (uba2:sae1)(reactome)	3	3	3	0
+sumo is proteolytically processed(reactome)	3	3	3	0
+sumo is transferred from e1 to e2 (ube2i, ubc9)(reactome)	3	3	3	0
+sumoylation as a mechanism to modulate ctbp-dependent gene responses(biocarta)	7	7	7	0
+sumoylation by ranbp2 regulates transcriptional repression(biocarta)	17	17	17	3
+sumoylation by ranbp2 regulates transcriptional repression(nci/nature)	15	15	15	1
+sumoylation of chromatin organization proteins(reactome)	15	15	15	0
+sumoylation of dna damage response and repair proteins(reactome)	24	24	24	0
+sumoylation of dna methylation proteins(reactome)	3	3	3	0
+sumoylation of dna replication proteins(reactome)	9	9	9	0
+sumoylation of immune response proteins(reactome)	6	6	6	0
+sumoylation of intracellular receptors(reactome)	25	25	25	0
+sumoylation of nuclear envelope proteins(reactome)	1	1	1	0
+sumoylation of rna binding proteins(reactome)	4	4	4	0
+sumoylation of sumoylation proteins(reactome)	5	5	5	0
+sumoylation of transcription cofactors(reactome)	27	27	27	0
+sumoylation of transcription factors(reactome)	11	11	11	0
+sumoylation of ubiquitinylation proteins(reactome)	3	3	3	0
+surfactant metabolism(reactome)	31	31	31	0
+switching of origins to a post-replicative state(reactome)	10	10	10	0
+synaptic adhesion-like molecules(reactome)	8	8	8	0
+synaptic proteins at the synaptic junction(biocarta)	6	6	6	4
+syndecan interactions(reactome)	15	15	15	0
+syndecan-1-mediated signaling events(nci/nature)	17	17	16	0
+syndecan-2-mediated signaling events(nci/nature)	30	30	29	0
+syndecan-3-mediated signaling events(nci/nature)	12	12	12	1
+syndecan-4-mediated signaling events(nci/nature)	34	34	33	0
+synthesis of (16-20)-hydroxyeicosatetraenoic acids (hete)(reactome)	5	5	5	0
+synthesis of 12-eicosatetraenoic acid derivatives(reactome)	6	6	6	0
+synthesis of 15-eicosatetraenoic acid derivatives(reactome)	4	4	4	0
+synthesis of 5-eicosatetraenoic acids(reactome)	4	4	4	0
+synthesis of active ubiquitin: roles of e1 and e2 enzymes(reactome)	16	16	16	0
+synthesis of bile acids and bile salts via 24-hydroxycholesterol(reactome)	28	28	28	0
+synthesis of bile acids and bile salts via 27-hydroxycholesterol(reactome)	12	12	12	0
+synthesis of bile acids and bile salts via 7alpha-hydroxycholesterol(reactome)	39	39	39	0
+synthesis of bmp(reactome)	2	2	2	0
+synthesis of cl(reactome)	1	1	1	0
+synthesis of diphthamide-eef2(reactome)	4	4	4	0
+synthesis of dolichyl-phosphate mannose(reactome)	2	2	2	0
+synthesis of dolichyl-phosphate(reactome)	8	8	8	0
+synthesis of dolichyl-phosphate-glucose(reactome)	3	3	3	0
+synthesis of epoxy (eet) and dihydroxyeicosatrienoic acids (dhet)(reactome)	8	8	8	0
+synthesis of gdp-mannose(reactome)	4	4	4	0
+synthesis of glycosylphosphatidylinositol (gpi)(reactome)	11	11	11	0
+synthesis of hepoxilins (hx) and trioxilins (trx)(reactome)	2	2	2	0
+synthesis of ip2, ip, and ins in the cytosol(reactome)	14	14	14	0
+synthesis of ip3 and ip4 in the cytosol(reactome)	12	12	12	0
+synthesis of ips in the er lumen(reactome)	3	3	3	0
+synthesis of ips in the nucleus(reactome)	10	10	10	0
+synthesis of ketone bodies(reactome)	8	8	8	0
+synthesis of leukotrienes (lt) and eoxins (ex)(reactome)	20	20	20	0
+synthesis of pa(reactome)	17	17	17	0
+synthesis of pc(reactome)	17	17	17	0
+synthesis of pe(reactome)	9	9	9	0
+synthesis of pg(reactome)	5	5	5	0
+synthesis of pi(reactome)	3	3	3	0
+synthesis of pips at the early endosome membrane(reactome)	13	13	13	0
+synthesis of pips at the er membrane(reactome)	5	5	5	0
+synthesis of pips at the golgi membrane(reactome)	11	11	11	0
+synthesis of pips at the late endosome membrane(reactome)	7	7	7	0
+synthesis of pips at the plasma membrane(reactome)	33	33	33	0
+synthesis of pips in the nucleus(reactome)	3	3	3	0
+synthesis of prostaglandins (pg) and thromboxanes (tx)(reactome)	35	35	35	0
+synthesis of ps(reactome)	2	2	2	0
+synthesis of pyrophosphates in the cytosol(reactome)	15	15	15	0
+synthesis of udp-n-acetyl-glucosamine(reactome)	7	7	7	0
+synthesis of very long-chain fatty acyl-coas(reactome)	12	12	12	0
+synthesis of wybutosine at g37 of trna(phe)(reactome)	8	8	8	0
+synthesis, secretion, and deacylation of ghrelin(reactome)	8	8	8	0
+synthesis, secretion, and inactivation of glucagon-like peptide-1 (glp-1)(reactome)	17	17	17	0
+synthesis, secretion, and inactivation of glucose-dependent insulinotropic polypeptide (gip)(reactome)	10	10	10	0
+t cell receptor signaling pathway(biocarta)	43	43	39	5
+tachykinin receptors bind tachykinins(reactome)	3	3	3	0
+taci and bcma stimulation of b cell immune responses(biocarta)	10	10	10	0
+tak1-dependent ikk and nf-kappa-b activation(reactome)	17	17	17	1
+tandem of pore domain in a weak inwardly rectifying k+ channels (twik)(reactome)	1	1	1	0
+tandem pore domain halothane-inhibited k+ channel (thik)(reactome)	1	1	1	0
+tbc/rabgaps(reactome)	14	14	14	1
+tcr signaling in naïve cd4+ t cells(nci/nature)	95	95	88	0
+tcr signaling in naïve cd8+ t cells(nci/nature)	72	71	63	0
+telomere c-strand synthesis initiation(reactome)	4	4	4	0
+telomere extension by telomerase(reactome)	11	11	11	0
+telomeres telomerase cellular aging and immortality(biocarta)	17	17	17	2
+terminal pathway of complement(reactome)	5	5	5	0
+termination of o-glycan biosynthesis(reactome)	4	4	4	4
+termination of translesion dna synthesis(reactome)	9	9	9	0
+tetrahydrobiopterin (bh4) synthesis, recycling, salvage and regulation(reactome)	16	16	16	0
+tfap2 (ap-2) family regulates transcription of cell cycle factors(reactome)	4	4	4	0
+tfap2 (ap-2) family regulates transcription of growth factors and their receptors(reactome)	18	18	18	0
+tfap2 (ap-2) family regulates transcription of other transcription factors(reactome)	2	2	2	0
+tfap2a acts as a transcriptional repressor during retinoic acid induced cell differentiation(reactome)	7	7	7	0
+tgf beta signaling pathway(biocarta)	22	22	21	0
+tgf-beta receptor signaling activates smads(reactome)	44	44	41	0
+tgf-beta receptor signaling in emt (epithelial to mesenchymal transition)(reactome)	6	6	5	0
+tgf-beta receptor signaling(nci/nature)	44	44	40	0
+tgfbr3 expression(reactome)	10	10	10	0
+tgfbr3 ptm regulation(reactome)	3	3	2	0
+tgfbr3 regulates activin signaling(reactome)	2	2	2	0
+tgfbr3 regulates fgf2 signaling(reactome)	2	2	2	0
+tgfbr3 regulates tgf-beta signaling(reactome)	8	8	7	0
+th1/th2 differentiation(biocarta)	10	10	10	10
+the 41bb-dependent immune response(biocarta)	9	9	9	0
+the activation of arylsulfatases(reactome)	2	2	2	0
+the aim2 inflammasome(reactome)	4	4	4	0
+the canonical retinoid cycle in rods (twilight vision)(reactome)	20	20	20	0
+the co-stimulatory signal during t-cell activation(biocarta)	17	17	15	2
+the cry:per:kinase complex represses transactivation by the bmal:clock (arntl:clock) complex(reactome)	4	4	4	0
+the fatty acid cycling model(reactome)	6	6	6	0
+the igf-1 receptor and longevity(biocarta)	14	14	10	0
+the information processing pathway at the ifn beta enhancer(biocarta)	7	7	6	0
+the ipaf inflammasome(reactome)	2	2	2	2
+the nlrp1 inflammasome(reactome)	4	4	4	0
+the nlrp3 inflammasome(reactome)	18	18	18	2
+the prc2 complex sets long-term gene silencing through modification of histone tails(biocarta)	4	4	3	0
+the retinoid cycle in cones (daylight vision)(reactome)	13	13	13	0
+the role of fyve-finger proteins in vesicle transport(biocarta)	8	8	8	0
+the role of gtse1 in g2/m progression after g2 checkpoint(reactome)	10	10	10	0
+threonine catabolism(reactome)	2	2	2	0
+thrombin signaling and protease-activated receptors(biocarta)	19	19	18	0
+thrombin signalling through proteinase activated receptors (pars)(reactome)	16	16	16	0
+thrombin/protease-activated receptor (par) pathway(nci/nature)	2	2	0	0
+thromboxane a2 receptor signaling(nci/nature)	38	38	38	0
+thromboxane signalling through tp receptor(reactome)	8	8	8	0
+thyroxine biosynthesis(reactome)	11	11	11	0
+ticam1, rip1-mediated ikk complex recruitment(reactome)	3	3	3	0
+ticam1,traf6-dependent induction of tak1 complex(reactome)	6	6	6	0
+ticam1-dependent activation of irf3/irf7(reactome)	15	15	15	0
+tie2 signaling(reactome)	14	14	14	0
+tight junction interactions(reactome)	3	3	3	1
+tlr3-mediated ticam1-dependent programmed cell death(reactome)	3	3	3	0
+tnf receptor signaling pathway(nci/nature)	34	34	30	0
+tnf receptor superfamily (tnfsf) members mediating non-canonical nf-kb pathway(reactome)	12	12	12	0
+tnf/stress related signaling(biocarta)	13	13	13	0
+tnfr1 signaling pathway(biocarta)	7	7	7	0
+tnfr1-induced nf-kappa-b signaling pathway(reactome)	5	5	5	0
+tnfr1-induced proapoptotic signaling(reactome)	3	3	3	1
+tnfr1-mediated ceramide production(reactome)	3	3	3	0
+tnfr2 signaling pathway(biocarta)	6	6	6	0
+tnfs bind their physiological receptors(reactome)	13	13	13	1
+toll-like receptor pathway(biocarta)	36	36	34	0
+tp53 regulates metabolic genes(reactome)	34	34	34	0
+tp53 regulates transcription of additional cell cycle genes whose exact role in the p53 pathway remain uncertain(reactome)	14	14	14	0
+tp53 regulates transcription of caspase activators and caspases(reactome)	17	17	17	0
+tp53 regulates transcription of death receptors and ligands(reactome)	7	7	7	0
+tp53 regulates transcription of dna repair genes(reactome)	17	17	17	0
+tp53 regulates transcription of genes involved in cytochrome c release(reactome)	25	25	25	0
+tp53 regulates transcription of genes involved in g1 cell cycle arrest(reactome)	17	17	17	0
+tp53 regulates transcription of genes involved in g2 cell cycle arrest(reactome)	11	11	11	0
+tp53 regulates transcription of several additional cell death genes whose specific roles in p53-dependent apoptosis remain uncertain(reactome)	19	19	19	0
+tpo signaling pathway(biocarta)	28	28	25	0
+traf3-dependent irf activation pathway(reactome)	11	11	11	3
+traf6 mediated irf7 activation in tlr7/8 or 9 signaling(reactome)	5	5	5	0
+traf6 mediated irf7 activation(reactome)	13	13	13	0
+traf6 mediated nf-kb activation(reactome)	4	4	4	0
+traf6-mediated induction of tak1 complex within tlr4 complex(reactome)	6	6	6	0
+trafficking and processing of endosomal tlr(reactome)	7	7	7	0
+trafficking of ampa receptors(reactome)	4	4	4	0
+trafficking of glur2-containing ampa receptors(reactome)	3	3	3	0
+trafficking of myristoylated proteins to the cilium(reactome)	8	8	8	0
+trail signaling pathway(nci/nature)	33	33	28	0
+trail signaling(reactome)	6	6	6	0
+trans-golgi network vesicle budding(reactome)	19	19	19	0
+transcription factor creb and its extracellular signals(biocarta)	25	24	23	3
+transcription of e2f targets under negative control by dream complex(reactome)	13	13	13	0
+transcription of e2f targets under negative control by p107 (rbl1) and p130 (rbl2) in complex with hdac1(reactome)	8	8	8	0
+transcription regulation by methyltransferase of carm1(biocarta)	11	11	7	2
+transcriptional activation of cell cycle inhibitor p21(reactome)	5	5	5	0
+transcriptional activation of dbpb from mrna(biocarta)	7	7	7	3
+transcriptional activation of mitochondrial biogenesis(reactome)	40	40	40	0
+transcriptional and post-translational regulation of mitf-m expression and activity(reactome)	43	43	43	0
+transcriptional regulation by e2f6(reactome)	33	33	33	0
+transcriptional regulation by small rnas(reactome)	5	5	5	0
+transcriptional regulation by ventx(reactome)	14	14	14	0
+transcriptional regulation of brown and beige adipocyte differentiation by ebf2(reactome)	16	16	16	1
+transcriptional regulation of granulopoiesis(reactome)	33	33	33	0
+transcriptional regulation of pluripotent stem cells(reactome)	40	40	40	0
+transcriptional regulation of testis differentiation(reactome)	22	22	22	0
+transcriptional regulation of white adipocyte differentiation(reactome)	37	37	37	0
+transfer of lps from lbp carrier to cd14(reactome)	2	2	2	0
+transferrin endocytosis and recycling(reactome)	11	11	11	0
+translation initiation complex formation(reactome)	2	2	2	0
+translesion synthesis by polh(reactome)	8	8	8	0
+translesion synthesis by poli(reactome)	3	3	3	0
+translesion synthesis by polk(reactome)	3	3	3	0
+translesion synthesis by rev1(reactome)	5	5	5	0
+translocation of slc2a4 (glut4) to the plasma membrane(reactome)	15	15	15	0
+translocation of zap-70 to immunological synapse(reactome)	4	4	4	0
+transport and metabolism of paps(reactome)	5	5	5	0
+transport of connexins along the secretory pathway(reactome)	2	2	2	0
+transport of connexons to the plasma membrane(reactome)	3	3	3	0
+transport of fatty acids(reactome)	2	2	2	0
+transport of gamma-carboxylated protein precursors from the endoplasmic reticulum to the golgi apparatus(reactome)	9	9	9	0
+transport of glycerol from adipocytes to the liver by aquaporins(reactome)	2	2	2	0
+transport of mature mrna derived from an intron-containing transcript(reactome)	5	5	5	0
+transport of mature mrna derived from an intronless transcript(reactome)	3	3	3	0
+transport of nucleosides and free purine and pyrimidine bases across the plasma membrane(reactome)	16	16	16	0
+transport of nucleotide sugars(reactome)	12	12	12	0
+transport of organic anions(reactome)	9	9	9	0
+transport of rcbl within the body(reactome)	9	9	9	0
+transport of the slbp dependant mature mrna(reactome)	3	3	3	0
+transport of the slbp independent mature mrna(reactome)	3	3	3	0
+trefoil factors initiate mucosal healing(biocarta)	33	33	29	0
+trif-mediated programmed cell death(reactome)	3	3	3	0
+triglyceride biosynthesis(reactome)	7	7	7	0
+triglyceride catabolism(reactome)	17	17	17	0
+tristetraprolin (ttp, zfp36) binds and destabilizes mrna(reactome)	4	4	4	0
+trk receptor signaling mediated by pi3k and plc-gamma(nci/nature)	28	28	27	0
+trk receptor signaling mediated by the mapk pathway(nci/nature)	37	37	37	0
+trka activation by ngf(reactome)	4	4	4	0
+trka receptor signaling pathway(biocarta)	12	12	11	0
+trna modification in the mitochondrion(reactome)	10	10	10	0
+trna modification in the nucleus and cytosol(reactome)	38	38	38	0
+trna processing in the mitochondrion(reactome)	3	3	3	2
+trna processing in the nucleus(reactome)	7	7	7	0
+trna-derived small rna (tsrna or trna-related fragment, trf) biogenesis(reactome)	4	4	1	3
+trp channels(reactome)	7	7	7	0
+tryptophan catabolism(reactome)	18	18	18	0
+tsp-1 induced apoptosis in microvascular endothelial cell(biocarta)	5	5	4	0
+tumor suppressor arf inhibits ribosomal biogenesis(biocarta)	16	16	13	4
+turbulent (oscillatory, disturbed) flow shear stress activates signaling by piezo1 and integrins in endothelial cells(reactome)	26	26	26	0
+twik related potassium channel (trek)(reactome)	1	1	1	0
+twik-related alkaline ph activated k+ channel (talk)(reactome)	1	1	1	0
+twik-related spinal cord k+ channel (tresk)(reactome)	1	1	1	0
+twik-releated acid-sensitive k+ channel (task)(reactome)	1	1	1	0
+type i hemidesmosome assembly(reactome)	6	6	6	0
+type ii na+/pi cotransporters(reactome)	2	2	2	0
+tyrosine catabolism(reactome)	7	7	7	0
+tysnd1 cleaves peroxisomal proteins(reactome)	7	7	7	0
+u12 dependent splicing(reactome)	5	5	5	0
+ub-specific processing proteases(reactome)	40	40	40	0
+ubiquinol biosynthesis(reactome)	14	14	14	0
+ubiquitin-dependent degradation of cyclin d(reactome)	5	5	5	0
+ubiquitin-mediated degradation of phosphorylated cdc25a(reactome)	11	11	11	0
+ucalpain and friends in cell spread(biocarta)	13	13	6	0
+uch proteinases(reactome)	11	11	11	0
+unblocking of nmda receptors, glutamate binding and activation(reactome)	6	6	6	0
+unwinding of dna(reactome)	4	4	4	0
+uptake of dietary cobalamins into enterocytes(reactome)	7	7	7	0
+urea cycle(reactome)	17	17	17	0
+urokinase-type plasminogen activator (upa) and upar-mediated signaling(nci/nature)	68	68	64	2
+validated nuclear estrogen receptor alpha network(nci/nature)	72	72	71	1
+validated nuclear estrogen receptor beta network(nci/nature)	10	10	10	0
+validated targets of c-myc transcriptional activation(nci/nature)	78	78	78	0
+validated targets of c-myc transcriptional repression(nci/nature)	62	62	62	0
+validated transcriptional targets of ap1 family members fra1 and fra2(nci/nature)	55	55	51	0
+validated transcriptional targets of deltanp63 isoforms(nci/nature)	64	64	64	0
+validated transcriptional targets of tap63 isoforms(nci/nature)	82	82	82	0
+vasopressin regulates renal water homeostasis via aquaporins(reactome)	15	15	15	0
+vasopressin-like receptors(reactome)	7	7	7	3
+vegf and vegfr signaling network(nci/nature)	41	41	33	0
+vegf binds to vegfr leading to receptor dimerization(reactome)	3	3	3	0
+vegf hypoxia and angiogenesis(biocarta)	19	19	18	1
+vegf ligand-receptor interactions(reactome)	4	4	4	0
+vegfa-vegfr2 pathway(reactome)	79	79	79	2
+vegfr1 specific signals(nci/nature)	32	32	31	0
+vegfr2 mediated cell proliferation(reactome)	12	12	12	0
+vegfr2 mediated vascular permeability(reactome)	15	15	15	1
+vegfr3 signaling in lymphatic endothelium(nci/nature)	21	21	21	0
+visual signal transduction(biocarta)	14	14	14	3
+visual signal transduction: cones(nci/nature)	27	27	27	0
+visual signal transduction: rods(nci/nature)	26	26	26	1
+vitamin b1 (thiamin) metabolism(reactome)	5	5	5	0
+vitamin b2 (riboflavin) metabolism(reactome)	5	5	5	0
+vitamin b5 (pantothenate) metabolism(reactome)	16	16	16	0
+vitamin b6 activation to pyridoxal phosphate(reactome)	6	6	6	0
+vitamin c (ascorbate) metabolism(reactome)	9	9	9	0
+vitamin c in the brain(biocarta)	7	7	7	0
+vitamin d (calciferol) metabolism(reactome)	19	19	19	0
+vitamin e transport(reactome)	1	1	1	0
+vitamins(reactome)	5	5	5	0
+vldl assembly(reactome)	5	5	5	0
+vldl clearance(reactome)	3	3	3	0
+vldlr internalisation and degradation(reactome)	4	4	4	0
+voltage gated potassium channels(reactome)	1	1	1	0
+vxpx cargo-targeting to cilium(reactome)	10	10	10	0
+wax biosynthesis(reactome)	6	6	6	0
+wnt ligand biogenesis and trafficking(reactome)	12	12	12	0
+wnt lrp6 signalling(biocarta)	4	4	4	0
+wnt mediated activation of dvl(reactome)	4	4	4	0
+wnt signaling network(nci/nature)	33	33	29	1
+wnt signaling pathway(biocarta)	22	22	21	0
+wnt5a-dependent internalization of fzd2, fzd5 and ror2(reactome)	2	2	2	0
+wnt5a-dependent internalization of fzd4(reactome)	5	5	5	0
+xbp1(s) activates chaperone genes(reactome)	47	47	47	0
+y branching of actin filaments(biocarta)	7	7	5	0
+yaci and bcma stimulation of b cell immune responses(biocarta)	4	4	4	0
+yap1- and wwtr1 (taz)-stimulated gene expression(reactome)	11	11	11	0
+z-decay: degradation of maternal mrnas by zygotically expressed factors(reactome)	4	4	4	0
+zbp1(dai) mediated induction of type i ifns(reactome)	12	12	12	0
+zinc efflux and compartmentalization by the slc30 family(reactome)	7	7	7	0
+zinc influx into cells by the slc39 gene family(reactome)	6	6	6	0
+znf598 and the ribosome-associated quality trigger (rqt) complex dissociate a ribosome stalled on a no-go mrna(reactome)	4	4	4	0
+zygotic genome activation (zga)(reactome)	20	20	20	0
+zymostenol biosynthesis via lathosterol (kandutsch-russell pathway)(reactome)	9	9	9	0

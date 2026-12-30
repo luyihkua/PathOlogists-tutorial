@@ -1,0 +1,48 @@
+Time	Step	Details
+2026-12-29 18:52:47	session started	seed=1234; workers=2; program=PathOlogist 2026.19; python=3.13.18; numpy=2.6.0; scipy=1.18.1
+2026-12-29 18:52:48	raw counts loaded	file=data/counts.txt; genes=12000; samples=46; zeros=9.5%; genes_all_zero=9
+2026-12-29 18:52:48	gene annotation	type=Ensembl gene ID; species=human; genes=Entrez Gene ID; linked=11998; rows_in_file=12000
+2026-12-29 18:52:48	designation	role=Condition; column=Condition
+2026-12-29 18:52:48	designation	role=Survival; column=Survival
+2026-12-29 18:52:48	designation	role=Censor; column=Censor
+2026-12-29 18:52:48	sample metadata	file=data/metadata.csv; columns=Condition, Oxygen_percent, Batch, Sex, Age, Lactate_mM, Survival, Censor
+2026-12-29 18:52:48	designation	role=Condition; column=Condition
+2026-12-29 18:52:48	designation	role=Value; column=Lactate_mM
+2026-12-29 18:52:48	normalized	method=TMM + voom log2-CPM; genes=11998; counts=raw; offset=5.805881; factors=0.980-1.015
+2026-12-29 18:52:48	gene filter (gene analysis only)	low_normalized_count=below 10; samples=10; samples_from=smallest condition; genes_kept=9586; genes_left_out=2412
+2026-12-29 18:52:48	sample QC	genes=9586; similarity=pearson; pca_genes=500; scaled=False; pc1=6.5%; pc2=5.3%; to_check=S17
+2026-12-29 18:52:48	heatmap	level=gene; rows=96; samples=46
+2026-12-29 18:52:52	saved	files=14; items=gene_annotation (gene_annotation_used.txt), gene_filter (gene_filter.txt), libraries (library_sizes.txt), norm_plot (normalization_overview.png), qc_table (qc_samples.txt), qc_pca (qc_pca.png), qc_share (qc_components.png), qc_plot (qc_measures.png), heatmap_samples (heatmap_samples.png), heatmap_genes (heatmap_genes.png)
+2026-12-29 18:52:52	differential expression test	method=limma-voom algorithm; compared=Mild_hypoxia; reference=Normoxia; samples=24; genes_tested=9586; genes_filtered=2412; df_prior=3.40537; s2_prior=1.00049; span=0.421397; zeros=as limma; batch=not used; lfc=1.0; fdr=0.05; up=89; down=58
+2026-12-29 18:52:52	heatmap	level=differential expression test; rows=50; samples=24; selected=True
+2026-12-29 18:52:59	GSEA	method=multilevel, exponent 1, eps 1e-10; sets_tested=1286; sets_given=2056; not_estimable=0; genes=9586; min_size=10; max_size=500; seed=1234; rank=t; gene_ids=Entrez; gene_sets=Reactome 96, NCI/Nature, BioCarta; compared=Mild_hypoxia; reference=Normoxia; activated=655; suppressed=631; adjusted_p_below_0_05=7
+2026-12-29 18:52:59	GSEA dot plot	sets=activated; top=20; order=NES; shown=20
+2026-12-29 18:52:59	GSEA dot plot	sets=suppressed; top=20; order=NES; shown=20
+2026-12-29 18:53:01	saved	files=10; items=deg (deg_results.txt), volcano_deg (deg_volcano.png), scatter_deg (deg_scatter_LDHA.png), heatmap_deg (heatmap_deg.png), trend_deg (deg_voom_trend.png), gsea (gsea_results.txt), dotplot_activated (gsea_dotplot_activated.png), dotplot_suppressed (gsea_dotplot_suppressed.png)
+2026-12-29 18:53:01	differential expression test	method=limma-voom algorithm; compared=Severe_hypoxia; reference=Normoxia; samples=24; genes_tested=9586; genes_filtered=2412; df_prior=3.38662; s2_prior=1.00346; span=0.421397; zeros=as limma; batch=not used; lfc=1.0; fdr=0.05; up=94; down=85
+2026-12-29 18:53:01	heatmap	level=differential expression test; rows=50; samples=24; selected=True
+2026-12-29 18:53:10	GSEA	method=multilevel, exponent 1, eps 1e-10; sets_tested=1286; sets_given=2056; not_estimable=0; genes=9586; min_size=10; max_size=500; seed=1234; rank=t; gene_ids=Entrez; gene_sets=Reactome 96, NCI/Nature, BioCarta; compared=Severe_hypoxia; reference=Normoxia; activated=700; suppressed=586; adjusted_p_below_0_05=63
+2026-12-29 18:53:10	GSEA dot plot	sets=activated; top=20; order=NES; shown=20
+2026-12-29 18:53:10	GSEA dot plot	sets=suppressed; top=20; order=NES; shown=20
+2026-12-29 18:53:11	saved	files=10; items=deg (deg_results.txt), volcano_deg (deg_volcano.png), scatter_deg (deg_scatter_LDHA.png), heatmap_deg (heatmap_deg.png), trend_deg (deg_voom_trend.png), gsea (gsea_results.txt), dotplot_activated (gsea_dotplot_activated.png), dotplot_suppressed (gsea_dotplot_suppressed.png)
+2026-12-29 18:53:12	differential expression test	method=limma-voom algorithm; compared=Reoxygenation; reference=Normoxia; samples=22; genes_tested=9586; genes_filtered=2412; df_prior=3.37025; s2_prior=1.00536; span=0.421397; zeros=as limma; batch=not used; lfc=1.0; fdr=0.05; up=43; down=95
+2026-12-29 18:53:12	heatmap	level=differential expression test; rows=50; samples=22; selected=True
+2026-12-29 18:53:18	GSEA	method=multilevel, exponent 1, eps 1e-10; sets_tested=1286; sets_given=2056; not_estimable=0; genes=9586; min_size=10; max_size=500; seed=1234; rank=t; gene_ids=Entrez; gene_sets=Reactome 96, NCI/Nature, BioCarta; compared=Reoxygenation; reference=Normoxia; activated=681; suppressed=605; adjusted_p_below_0_05=40
+2026-12-29 18:53:18	GSEA dot plot	sets=activated; top=20; order=NES; shown=20
+2026-12-29 18:53:18	GSEA dot plot	sets=suppressed; top=20; order=NES; shown=20
+2026-12-29 18:53:20	saved	files=10; items=deg (deg_results.txt), volcano_deg (deg_volcano.png), scatter_deg (deg_scatter_LDHA.png), heatmap_deg (heatmap_deg.png), trend_deg (deg_voom_trend.png), gsea (gsea_results.txt), dotplot_activated (gsea_dotplot_activated.png), dotplot_suppressed (gsea_dotplot_suppressed.png)
+2026-12-29 18:53:49	up/down probabilities	method=gamma; input=normalized expression (TMM + voom log2-CPM) of all 11998 genes; max_overlap=0.5; min_size=10.0; size_unit=percent; random_starts=4; single_cutoff=1.0; seed=1234; two_gammas=1950; one_gamma_(BIC,_AIC)=9505; one_gamma_(overlap)=156; one_value=31; all_counts_zero=9; one_gamma_(few_samples)=347
+2026-12-29 18:53:50	pathway scores	pathways=2056; samples=46; interactions=27902; scored=27829; scored_with_genes_skipped=735
+2026-12-29 18:53:50	heatmap	level=pathway; rows=123; samples=46
+2026-12-29 18:53:51	saved	files=6; items=udp_plot (UDP_overview.png), activity (pathway_activity.txt), consistency (pathway_consistency.txt), coverage (pathway_coverage.txt), heatmap_pathways (heatmap_pathways.png)
+2026-12-29 18:53:51	pathway test	test=binary; rows=4112; samples=24; best=act:erythrocyte differentiation pathway(biocarta); cutoff_active=0.5; cutoff_consistent=0.5
+2026-12-29 18:53:51	saved	files=3; items=activity_result (pathway_activity_results.txt), consistency_result (pathway_consistency_results.txt), state_counts (pathway_state_counts.txt)
+2026-12-29 18:53:51	pathway test	test=binary; rows=4112; samples=24; best=act:erythrocyte differentiation pathway(biocarta); cutoff_active=0.5; cutoff_consistent=0.5
+2026-12-29 18:53:51	saved	files=3; items=activity_result (pathway_activity_results.txt), consistency_result (pathway_consistency_results.txt), state_counts (pathway_state_counts.txt)
+2026-12-29 18:53:51	pathway test	test=binary; rows=4112; samples=22; best=act:tp53 regulates transcription of genes involved in g2 cell cycle arrest(reactome); cutoff_active=0.5; cutoff_consistent=0.5
+2026-12-29 18:53:51	saved	files=3; items=activity_result (pathway_activity_results.txt), consistency_result (pathway_consistency_results.txt), state_counts (pathway_state_counts.txt)
+2026-12-29 18:53:51	pathway test	test=binary; rows=4112; samples=46; best=con:hif-1-alpha transcription factor network(nci/nature); cutoff_active=0.5; cutoff_consistent=0.5
+2026-12-29 18:53:51	saved	files=3; items=activity_result (pathway_activity_results.txt), consistency_result (pathway_consistency_results.txt), state_counts (pathway_state_counts.txt)
+2026-12-29 18:53:51	pathway test	test=correlation; rows=4112; samples=46; best=con:hif-1-alpha transcription factor network(nci/nature)
+2026-12-29 18:53:51	pathway test	test=survival; rows=4112; samples=46; best=con:rora,b,c and nr1d1 (rev-erba) regulate gene expression(reactome)
+2026-12-29 18:53:52	saved	files=6; items=top_pathways_correlation (top_pathways_correlation.txt), top_pathways_survival (top_pathways_survival.txt)

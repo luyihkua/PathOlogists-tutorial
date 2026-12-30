@@ -1,0 +1,25 @@
+Metadata	Component	Type	R_squared	P_value
+Condition	PC1	4 groups	0.969131	9.8802e-32
+Condition	PC2	4 groups	0.952521	8.2712e-28
+Condition	PC3	4 groups	0.104496	1.9599e-01
+Oxygen_percent	PC1	3 groups	0.958756	1.6988e-30
+Oxygen_percent	PC2	3 groups	0.562316	1.9274e-08
+Oxygen_percent	PC3	3 groups	0.0457546	3.6534e-01
+Batch	PC1	2 groups	1.83006e-05	9.7749e-01
+Batch	PC2	2 groups	9.34211e-05	9.4917e-01
+Batch	PC3	2 groups	0.0114372	4.7931e-01
+Sex	PC1	2 groups	0.0155433	4.0907e-01
+Sex	PC2	2 groups	0.0511362	1.3075e-01
+Sex	PC3	2 groups	0.0707489	7.3986e-02
+Age	PC1	number	0.00374358	6.8626e-01
+Age	PC2	number	0.00399969	6.7628e-01
+Age	PC3	number	0.00989258	5.1076e-01
+Lactate_mM	PC1	number	0.820903	4.8587e-18
+Lactate_mM	PC2	number	0.0497311	1.3630e-01
+Lactate_mM	PC3	number	0.00836493	5.4550e-01
+Survival	PC1	number	0.185983	2.7694e-03
+Survival	PC2	number	0.0306952	2.4418e-01
+Survival	PC3	number	0.0251184	2.9280e-01
+Censor	PC1	2 groups	0.222798	9.2710e-04
+Censor	PC2	2 groups	0.0113932	4.8017e-01
+Censor	PC3	2 groups	0.00211139	7.6171e-01

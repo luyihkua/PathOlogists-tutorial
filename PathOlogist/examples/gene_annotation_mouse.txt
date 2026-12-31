@@ -1,0 +1,501 @@
+gene_id	chr	entrez	symbol	description
+ENSMUSG00000000001	3	14679	Gnai3	G protein subunit alpha i3
+ENSMUSG00000000028	16	12544	Cdc45	cell division cycle 45
+ENSMUSG00000000049	11	11818	Apoh	apolipoprotein H
+ENSMUSG00000000058	6	12390	Cav2	caveolin 2
+ENSMUSG00000000085	4	29871	Scmh1	Scm polycomb group homolog 1
+ENSMUSG00000000088	9	12858	Cox5a	cytochrome c oxidase subunit 5A
+ENSMUSG00000000093	11	21385	Tbx2	T-box 2
+ENSMUSG00000000120	11	18053	Ngfr	nerve growth factor receptor (TNFR superfamily, member 16)
+ENSMUSG00000000125	11	22415	Wnt3	wingless-type MMTV integration site family, member 3
+ENSMUSG00000000126	11	216795	Wnt9a	wingless-type MMTV integration site family, member 9A
+ENSMUSG00000000127	17	14158	Fer	FER tyrosine kinase
+ENSMUSG00000000134	X	209446	Tfe3	transcription factor E3
+ENSMUSG00000000142	11	12006	Axin2	axin 2
+ENSMUSG00000000149	5	14673	Gna12	guanine nucleotide binding protein, alpha 12
+ENSMUSG00000000154	7	18400	Slc22a18	solute carrier family 22 (organic cation transporter), member 18
+ENSMUSG00000000157	16	16415	Itgb2l	integrin beta 2-like
+ENSMUSG00000000168	9	235339	Dlat	dihydrolipoamide S-acetyltransferase
+ENSMUSG00000000171	9	66925	Sdhd	succinate dehydrogenase complex, subunit D, integral membrane protein
+ENSMUSG00000000182	6	64654	Fgf23	fibroblast growth factor 23
+ENSMUSG00000000183	6	14177	Fgf6	fibroblast growth factor 6
+ENSMUSG00000000184	6	12444	Ccnd2	cyclin D2
+ENSMUSG00000000197	14	338370	Nalcn	sodium leak channel, non-selective
+ENSMUSG00000000214	7	21823	Th	tyrosine hydroxylase
+ENSMUSG00000000215	7	16334	Ins2	insulin II
+ENSMUSG00000000216	7	20278	Scnn1g	sodium channel, nonvoltage-gated 1 gamma
+ENSMUSG00000000223	X	13497	Drp2	dystrophin related protein 2
+ENSMUSG00000000247	2	16870	Lhx2	LIM homeobox protein 2
+ENSMUSG00000000248	6	70809	Clec2g	C-type lectin domain family 2, member g
+ENSMUSG00000000253	13	66355	Gmpr	guanosine monophosphate reductase
+ENSMUSG00000000275	11	217069	Trim25	tripartite motif-containing 25
+ENSMUSG00000000276	11	56077	Dgke	diacylglycerol kinase, epsilon
+ENSMUSG00000000290	10	16414	Itgb2	integrin beta 2
+ENSMUSG00000000296	10	21987	Tpd52l1	tumor protein D52-like 1
+ENSMUSG00000000301	11	18618	Pemt	phosphatidylethanolamine N-methyltransferase
+ENSMUSG00000000303	8	12550	Cdh1	cadherin 1
+ENSMUSG00000000305	2	12561	Cdh4	cadherin 4
+ENSMUSG00000000308	2	12716	Ckmt1	creatine kinase, mitochondrial 1, ubiquitous
+ENSMUSG00000000318	11	17312	Clec10a	C-type lectin domain family 10, member A
+ENSMUSG00000000320	11	11684	Alox12	arachidonate 12-lipoxygenase
+ENSMUSG00000000326	16	12846	Comt	catechol-O-methyltransferase
+ENSMUSG00000000340	3	13171	Dbt	dihydrolipoamide branched chain transacylase E2
+ENSMUSG00000000374	10	216131	Trappc10	trafficking protein particle complex 10
+ENSMUSG00000000378	11	216527	Ccm2	cerebral cavernous malformation 2
+ENSMUSG00000000384	11	21379	Tbrg4	transforming growth factor beta regulated gene 4
+ENSMUSG00000000385	16	50528	Tmprss2	transmembrane protease, serine 2
+ENSMUSG00000000394	2	14526	Gcg	glucagon
+ENSMUSG00000000399	6	66108	Ndufa9	NADH:ubiquinone oxidoreductase subunit A9
+ENSMUSG00000000409	4	16818	Lck	lymphocyte protein tyrosine kinase
+ENSMUSG00000000420	18	14423	Galnt1	polypeptide N-acetylgalactosaminyltransferase 1
+ENSMUSG00000000435	10	17877	Myf5	myogenic factor 5
+ENSMUSG00000000440	6	19016	Pparg	peroxisome proliferator activated receptor gamma
+ENSMUSG00000000441	6	110157	Raf1	v-raf-leukemia viral oncogene 1
+ENSMUSG00000000486	7	54204	Septin1	septin 1
+ENSMUSG00000000486	7	100043580	Septin1	septin 1
+ENSMUSG00000000489	15	18591	Pdgfb	platelet derived growth factor, B polypeptide
+ENSMUSG00000000530	15	11482	Acvrl1	activin A receptor, type II-like 1
+ENSMUSG00000000531	15	56149	Tamalin	trafficking regulator and scaffold protein tamalin
+ENSMUSG00000000532	15	11479	Acvr1b	activin A receptor, type 1B
+ENSMUSG00000000552	15	29813	Zfp385a	zinc finger protein 385A
+ENSMUSG00000000555	15	16402	Itga5	integrin alpha 5 (fibronectin receptor alpha)
+ENSMUSG00000000560	5	14395	Gabra2	gamma-aminobutyric acid type A receptor subunit alpha 2
+ENSMUSG00000000561	3	70465	Wdr77	WD repeat domain 77
+ENSMUSG00000000562	3	11542	Adora3	adenosine A3 receptor
+ENSMUSG00000000563	3	11950	Atp5pb	ATP synthase peripheral stalk-membrane subunit b
+ENSMUSG00000000567	11	20682	Sox9	SRY (sex determining region Y)-box 9
+ENSMUSG00000000568	5	11991	Hnrnpd	heterogeneous nuclear ribonucleoprotein D
+ENSMUSG00000000579	17	100040563	Dynlt1c	dynein light chain Tctex-type 1C
+ENSMUSG00000000581	11	57316	C1d	C1D nuclear receptor co-repressor
+ENSMUSG00000000594	11	14667	Gm2a	GM2 ganglioside activator protein
+ENSMUSG00000000605	7	12727	Clcn4	chloride channel, voltage-sensitive 4
+ENSMUSG00000000617	11	108072	Grm6	glutamate receptor, metabotropic 6
+ENSMUSG00000000627	6	20355	Sema4f	sema domain, immunoglobulin domain (Ig), TM domain, and short cytoplasmic domain
+ENSMUSG00000000628	6	15277	Hk2	hexokinase 2
+ENSMUSG00000000631	11	360013	Myo18a	myosin XVIIIA
+ENSMUSG00000000673	17	107766	Haao	3-hydroxyanthranilate 3,4-dioxygenase
+ENSMUSG00000000693	6	16950	Loxl3	lysyl oxidase-like 3
+ENSMUSG00000000706	13	12231	Btn1a1	butyrophilin, subfamily 1, member A1
+ENSMUSG00000000708	17	18519	Kat2b	K(lysine) acetyltransferase 2B
+ENSMUSG00000000711	10	19344	Rab5b	RAB5B, member RAS oncogene family
+ENSMUSG00000000730	10	54427	Dnmt3l	DNA methyltransferase 3-like
+ENSMUSG00000000732	10	50723	Icosl	icos ligand
+ENSMUSG00000000738	8	234847	Spg7	SPG7, paraplegin matrix AAA peptidase subunit
+ENSMUSG00000000740	8	270106	Rpl13	ribosomal protein L13
+ENSMUSG00000000743	8	234852	Chmp1a	charged multivesicular body protein 1A
+ENSMUSG00000000751	11	68275	Rpa1	replication protein A1
+ENSMUSG00000000759	8	259279	Tubgcp3	tubulin, gamma complex component 3
+ENSMUSG00000000766	10	18390	Oprm1	opioid receptor, mu 1
+ENSMUSG00000000776	14	67065	Polr3d	polymerase (RNA) III (DNA directed) polypeptide D
+ENSMUSG00000000782	11	21414	Tcf7	transcription factor 7, T cell specific
+ENSMUSG00000000787	X	13205	Ddx3x	DEAD box helicase 3, X-linked
+ENSMUSG00000000791	8	16161	Il12rb1	interleukin 12 receptor, beta 1
+ENSMUSG00000000792	8	114479	Slc5a5	solute carrier family 5 (sodium iodide symporter), member 5
+ENSMUSG00000000794	3	140493	Kcnn3	potassium intermediate/small conductance calcium-activated channel, subfamily N, member 3
+ENSMUSG00000000804	11	237898	Usp32	ubiquitin specific peptidase 32
+ENSMUSG00000000805	11	12351	Car4	carbonic anhydrase 4
+ENSMUSG00000000817	1	14103	Fasl	Fas ligand
+ENSMUSG00000000823	2	269401	Zfp512b	zinc finger protein 512B
+ENSMUSG00000000826	2	13002	Dnajc5	DnaJ heat shock protein family (Hsp40) member C5
+ENSMUSG00000000861	11	14025	Bcl11a	BCL11 transcription factor A
+ENSMUSG00000000869	11	16189	Il4	interleukin 4
+ENSMUSG00000000876	2	59038	Pxmp4	peroxisomal membrane protein 4
+ENSMUSG00000000881	X	53310	Dlg3	discs large MAGUK scaffold protein 3
+ENSMUSG00000000889	2	13166	Dbh	dopamine beta hydroxylase
+ENSMUSG00000000901	10	17385	Mmp11	matrix metallopeptidase 11
+ENSMUSG00000000902	10	20587	Smarcb1	SWI/SNF related BAF chromatin remodeling complex subunit B1
+ENSMUSG00000000915	5	29816	Hip1r	huntingtin interacting protein 1 related
+ENSMUSG00000000938	6	15395	Hoxa10	homeobox A10
+ENSMUSG00000000942	6	15401	Hoxa4	homeobox A4
+ENSMUSG00000000957	14	17387	Mmp14	matrix metallopeptidase 14 (membrane-inserted)
+ENSMUSG00000000958	14	20540	Slc7a7	solute carrier family 7 (cationic amino acid transporter, y+ system), member 7
+ENSMUSG00000000959	14	69089	Oxa1l	oxidase assembly 1-like
+ENSMUSG00000000982	11	20302	Ccl3	C-C motif chemokine ligand 3
+ENSMUSG00000001014	9	78369	Icam4	intercellular adhesion molecule 4, Landsteiner-Wiener blood group
+ENSMUSG00000001016	3	67781	Ilf2	interleukin enhancer binding factor 2
+ENSMUSG00000001017	3	66511	Chtop	chromatin target of PRMT1
+ENSMUSG00000001018	3	20615	Snapin	SNAP-associated protein
+ENSMUSG00000001027	11	110880	Scn4a	sodium channel, voltage-gated, type IV, alpha
+ENSMUSG00000001029	11	15896	Icam2	intercellular adhesion molecule 2
+ENSMUSG00000001034	11	23939	Mapk7	mitogen-activated protein kinase 7
+ENSMUSG00000001036	11	13855	Epn2	epsin 2
+ENSMUSG00000001039	11	27078	B9d1	B9 protein domain 1
+ENSMUSG00000001052	3	99683	Sec24b	SEC24 homolog B, COPII coat complex component
+ENSMUSG00000001054	11	66089	Rmnd5b	required for meiotic nuclear division 5 homolog B
+ENSMUSG00000001056	11	52530	Nhp2	NHP2 ribonucleoprotein
+ENSMUSG00000001105	11	55978	Ift20	intraflagellar transport 20
+ENSMUSG00000001119	10	12833	Col6a1	collagen, type VI, alpha 1
+ENSMUSG00000001127	X	11836	Araf	Araf proto-oncogene, serine/threonine kinase
+ENSMUSG00000001128	X	18636	Cfp	complement factor properdin
+ENSMUSG00000001131	X	21857	Timp1	tissue inhibitor of metalloproteinase 1
+ENSMUSG00000001134	X	22294	Uxt	ubiquitously expressed prefoldin like chaperone
+ENSMUSG00000001143	1	214895	Lman2l	lectin, mannose-binding 2-like
+ENSMUSG00000001151	10	18541	Pcnt	pericentrin (kendrin)
+ENSMUSG00000001155	10	14317	Ftcd	formiminotransferase cyclodeaminase
+ENSMUSG00000001156	6	17119	Mxd1	MAX dimerization protein 1
+ENSMUSG00000001158	6	66618	Snrnp27	small nuclear ribonucleoprotein 27 (U4/U6.U5)
+ENSMUSG00000001166	5	114643	Oas1c	2'-5' oligoadenylate synthetase 1C
+ENSMUSG00000001168	5	246729	Oas1h	2'-5' oligoadenylate synthetase 1H
+ENSMUSG00000001173	X	320634	Ocrl	OCRL, inositol polyphosphate-5-phosphatase
+ENSMUSG00000001175	12	12313	Calm1	calmodulin 1
+ENSMUSG00000001211	10	28169	Agpat3	1-acylglycerol-3-phosphate O-acyltransferase 3
+ENSMUSG00000001225	12	13487	Slc26a3	solute carrier family 26, member 3
+ENSMUSG00000001228	17	18140	Uhrf1	ubiquitin-like, containing PHD and RING finger domains, 1
+ENSMUSG00000001240	11	54409	Ramp2	receptor (calcitonin) activity modifying protein 2
+ENSMUSG00000001247	7	54135	Lsr	lipolysis stimulated lipoprotein receptor
+ENSMUSG00000001249	7	15451	Hpn	hepsin
+ENSMUSG00000001270	12	12709	Ckb	creatine kinase, brain
+ENSMUSG00000001280	15	20683	Sp1	trans-acting transcription factor 1
+ENSMUSG00000001281	15	16421	Itgb7	integrin beta 7
+ENSMUSG00000001288	15	19411	Rarg	retinoic acid receptor, gamma
+ENSMUSG00000001289	15	56612	Pfdn5	prefoldin 5
+ENSMUSG00000001300	8	13642	Efnb2	ephrin B2
+ENSMUSG00000001313	11	11858	Rnd2	Rho family GTPase 2
+ENSMUSG00000001323	11	27364	Srr	serine racemase
+ENSMUSG00000001348	9	11433	Acp5	acid phosphatase 5, tartrate resistant
+ENSMUSG00000001366	9	71538	Fbxo9	F-box protein 9
+ENSMUSG00000001380	18	15115	Hars1	histidyl-tRNA synthetase 1
+ENSMUSG00000001383	18	66492	Zmat2	zinc finger, matrin type 2
+ENSMUSG00000001403	2	68612	Ube2c	ubiquitin-conjugating enzyme E2C
+ENSMUSG00000001415	3	229512	Smg5	SMG5 nonsense mediated mRNA decay factor
+ENSMUSG00000001416	3	12462	Cct3	chaperonin containing TCP1 subunit 3
+ENSMUSG00000001419	3	17261	Mef2d	myocyte enhancer factor 2D
+ENSMUSG00000001424	6	56463	Snd1	staphylococcal nuclease and tudor domain containing 1
+ENSMUSG00000001435	10	12822	Col18a1	collagen, type XVIII, alpha 1
+ENSMUSG00000001436	10	20509	Slc19a1	solute carrier family 19 (folate transporter), member 1
+ENSMUSG00000001440	11	16211	Kpnb1	karyopherin subunit beta 1
+ENSMUSG00000001441	11	19155	Npepps	aminopeptidase puromycin sensitive
+ENSMUSG00000001444	11	57765	Tbx21	T-box 21
+ENSMUSG00000001445	11	107732	Mrpl10	mitochondrial ribosomal protein L10
+ENSMUSG00000001467	5	13121	Cyp51	cytochrome P450, family 51
+ENSMUSG00000001472	8	66855	Tcf25	transcription factor 25 (basic helix-loop-helix)
+ENSMUSG00000001473	18	67951	Tubb6	tubulin, beta 6 class V
+ENSMUSG00000001494	11	74499	Sost	sclerostin
+ENSMUSG00000001496	12	21869	Nkx2-1	NK2 homeobox 1
+ENSMUSG00000001504	13	16372	Irx2	Iroquois homeobox 2
+ENSMUSG00000001506	11	12842	Col1a1	collagen, type I, alpha 1
+ENSMUSG00000001507	11	16400	Itga3	integrin alpha 3
+ENSMUSG00000001508	11	20391	Sgca	sarcoglycan, alpha (dystrophin-associated glycoprotein)
+ENSMUSG00000001517	6	14235	Foxm1	forkhead box M1
+ENSMUSG00000001518	6	101142	Itfg2	integrin alpha FG-GAP repeat containing 2
+ENSMUSG00000001524	17	14885	Gtf2h4	general transcription factor II H, polypeptide 4
+ENSMUSG00000001525	17	22154	Tubb5	tubulin, beta 5 class I
+ENSMUSG00000001542	13	192657	Ell2	elongation factor for RNA polymerase II 2
+ENSMUSG00000001552	11	16480	Jup	junction plakoglobin
+ENSMUSG00000001588	11	216859	Acap1	ArfGAP with coiled-coil, ankyrin repeat and PH domains 1
+ENSMUSG00000001632	6	78783	Brpf1	bromodomain and PHD finger containing, 1
+ENSMUSG00000001642	6	11677	Akr1b1	aldo-keto reductase family 1 member B
+ENSMUSG00000001656	15	109663	Hoxc11	homeobox C11
+ENSMUSG00000001657	15	15426	Hoxc8	homeobox C8
+ENSMUSG00000001670	8	234724	Tat	tyrosine aminotransferase
+ENSMUSG00000001674	1	66942	Ddx18	DEAD box helicase 18
+ENSMUSG00000001707	13	66143	Eef1e1	eukaryotic translation elongation factor 1 epsilon 1
+ENSMUSG00000001729	12	11651	Akt1	thymoma viral proto-oncogene 1
+ENSMUSG00000001739	5	60363	Cldn15	claudin 15
+ENSMUSG00000001741	7	16170	Il16	interleukin 16
+ENSMUSG00000001750	19	27060	Tcirg1	T cell, immune regulator 1, ATPase, H+ transporting, lysosomal V0 protein A3
+ENSMUSG00000001751	11	27419	Naglu	alpha-N-acetylglucosaminidase (Sanfilippo disease IIIB)
+ENSMUSG00000001755	11	71743	Coasy	Coenzyme A synthase
+ENSMUSG00000001761	6	319757	Smo	smoothened, frizzled class receptor
+ENSMUSG00000001763	6	232670	Tspan33	tetraspanin 33
+ENSMUSG00000001767	2	66877	Crnkl1	crooked neck pre-mRNA splicing factor 1
+ENSMUSG00000001768	2	74030	Rin2	Ras and Rab interactor 2
+ENSMUSG00000001768	2	408057	Rin2	Ras and Rab interactor 2
+ENSMUSG00000001773	7	53320	Folh1	folate hydrolase 1
+ENSMUSG00000001783	10	28088	Rtcb	RNA 2',3'-cyclic phosphate and 5'-OH ligase
+ENSMUSG00000001786	10	69754	Fbxo7	F-box protein 7
+ENSMUSG00000001794	7	12336	Capns1	calpain, small subunit 1
+ENSMUSG00000001804	18	16769	Dsg4	desmoglein 4
+ENSMUSG00000001827	7	14275	Folr1	folate receptor alpha
+ENSMUSG00000001833	9	235072	Septin7	septin 7
+ENSMUSG00000001847	5	19353	Rac1	Rac family small GTPase 1
+ENSMUSG00000001855	2	227720	Nup214	nucleoporin 214
+ENSMUSG00000001865	3	12873	Cpa3	carboxypeptidase A3, mast cell
+ENSMUSG00000001870	17	268977	Ltbp1	latent transforming growth factor beta binding protein 1
+ENSMUSG00000001891	11	216558	Ugp2	UDP-glucose pyrophosphorylase 2
+ENSMUSG00000001901	11	192775	Kcnh6	potassium voltage-gated channel, subfamily H (eag-related), member 6
+ENSMUSG00000001909	8	212528	Trmt1	tRNA methyltransferase 1
+ENSMUSG00000001911	8	18032	Nfix	nuclear factor I/X
+ENSMUSG00000001918	7	20514	Slc1a5	solute carrier family 1 (neutral amino acid transporter), member 5
+ENSMUSG00000001924	X	22201	Uba1	ubiquitin-like modifier activating enzyme 1
+ENSMUSG00000001930	6	22371	Vwf	Von Willebrand factor
+ENSMUSG00000001962	X	108160	Fam50a	family with sequence similarity 50, member A
+ENSMUSG00000001964	X	13726	Emd	emerin
+ENSMUSG00000001983	11	70207	Taco1	translational activator of mitochondrially encoded cytochrome c oxidase I
+ENSMUSG00000001985	4	14807	Grik3	glutamate receptor, ionotropic, kainate 3
+ENSMUSG00000001986	X	53623	Gria3	glutamate receptor, ionotropic, AMPA3 (alpha 3)
+ENSMUSG00000001998	2	108011	Ap4e1	adaptor-related protein complex AP-4, epsilon 1
+ENSMUSG00000001999	2	109778	Blvra	biliverdin reductase A
+ENSMUSG00000002010	X	15929	Idh3g	isocitrate dehydrogenase 3 (NAD+), gamma
+ENSMUSG00000002014	X	20832	Ssr4	signal sequence receptor, delta
+ENSMUSG00000002015	X	27061	Bcap31	B cell receptor associated protein 31
+ENSMUSG00000002020	12	16997	Ltbp2	latent transforming growth factor beta binding protein 2
+ENSMUSG00000002028	9	214162	Kmt2a	lysine (K)-specific methyltransferase 2A
+ENSMUSG00000002031	9	76568	Ift46	intraflagellar transport 46
+ENSMUSG00000002033	9	12502	Cd3g	CD3 antigen, gamma polypeptide
+ENSMUSG00000002043	7	67091	Trappc6a	trafficking protein particle complex 6A
+ENSMUSG00000002052	11	20926	Supt6	SPT6, histone chaperone and transcription elongation factor
+ENSMUSG00000002059	11	19376	Rab34	RAB34, member RAS oncogene family
+ENSMUSG00000002068	7	12447	Ccne1	cyclin E1
+ENSMUSG00000002083	7	170770	Bbc3	BCL2 binding component 3
+ENSMUSG00000002100	2	17868	Mybpc3	myosin binding protein C, cardiac
+ENSMUSG00000002102	2	19182	Psmc3	proteasome (prosome, macropain) 26S subunit, ATPase 3
+ENSMUSG00000002104	2	19400	Rapsn	receptor-associated protein of the synapse
+ENSMUSG00000002108	2	22259	Nr1h3	nuclear receptor subfamily 1, group H, member 3
+ENSMUSG00000002109	2	107986	Ddb2	damage specific DNA binding protein 2
+ENSMUSG00000002111	2	20375	Spi1	Spi-1 proto-oncogene
+ENSMUSG00000002129	11	67465	Sf3a1	splicing factor 3a, subunit 1
+ENSMUSG00000002147	10	20852	Stat6	signal transducer and activator of transcription 6
+ENSMUSG00000002204	7	16541	Napsa	napsin A aspartic peptidase
+ENSMUSG00000002205	7	101568	Vrk3	vaccinia related kinase 3
+ENSMUSG00000002210	7	71997	Smg9	SMG9 nonsense mediated mRNA decay factor
+ENSMUSG00000002221	5	55982	Paxip1	PAX interacting (with transcription-activation domain) protein 1
+ENSMUSG00000002222	6	68477	Rmnd5a	required for meiotic nuclear division 5 homolog A
+ENSMUSG00000002227	3	17454	Mov10	Mov10 RISC complex RNA helicase
+ENSMUSG00000002228	3	71887	Ppm1j	protein phosphatase 1J
+ENSMUSG00000002233	3	11853	Rhoc	ras homolog family member C
+ENSMUSG00000002249	17	21678	Tead3	TEA domain family member 3
+ENSMUSG00000002250	17	19015	Ppard	peroxisome proliferator activator receptor delta
+ENSMUSG00000002257	17	23853	Def6	differentially expressed in FDCP 6
+ENSMUSG00000002279	17	76483	Lmf1	lipase maturation factor 1
+ENSMUSG00000002280	17	67563	Ciao3	cytosolic iron-sulfur assembly component 3
+ENSMUSG00000002289	17	57875	Angptl4	angiopoietin-like 4
+ENSMUSG00000002297	5	27214	Dbf4	DBF4 zinc finger
+ENSMUSG00000002307	17	13163	Daxx	Fas death domain-associated protein
+ENSMUSG00000002308	17	54219	Cd320	CD320 antigen
+ENSMUSG00000002324	14	56739	Rec8	REC8 meiotic recombination protein
+ENSMUSG00000002325	14	16391	Irf9	interferon regulatory factor 9
+ENSMUSG00000002326	14	105446	Gmpr2	guanosine monophosphate reductase 2
+ENSMUSG00000002341	8	13004	Ncan	neurocan
+ENSMUSG00000002346	8	73095	Slc25a42	solute carrier family 25, member 42
+ENSMUSG00000002365	17	66616	Snx9	sorting nexin 9
+ENSMUSG00000002372	17	71810	Ranbp3	RAN binding protein 3
+ENSMUSG00000002379	17	69875	Ndufa11	NADH:ubiquinone oxidoreductase subunit A11
+ENSMUSG00000002393	8	13864	Nr2f6	nuclear receptor subfamily 2, group F, member 6
+ENSMUSG00000002395	8	67023	Use1	unconventional SNARE in the ER 1 homolog (S. cerevisiae)
+ENSMUSG00000002409	7	13549	Dyrk1b	dual-specificity tyrosine phosphorylation regulated kinase 1b
+ENSMUSG00000002413	6	109880	Braf	Braf transforming gene
+ENSMUSG00000002416	6	68198	Ndufb2	NADH:ubiquinone oxidoreductase subunit B2
+ENSMUSG00000002428	3	20585	Hltf	helicase-like transcription factor
+ENSMUSG00000002455	2	68879	Prpf6	pre-mRNA splicing factor 6
+ENSMUSG00000002458	2	56470	Rgs19	regulator of G-protein signaling 19
+ENSMUSG00000002459	1	58175	Rgs20	regulator of G-protein signaling 20
+ENSMUSG00000002475	18	106861	Abhd3	abhydrolase domain containing 3
+ENSMUSG00000002477	18	20641	Snrpd1	small nuclear ribonucleoprotein D1
+ENSMUSG00000002489	16	21844	Tiam1	T cell lymphoma invasion and metastasis 1
+ENSMUSG00000002496	17	22084	Tsc2	TSC complex subunit 2
+ENSMUSG00000002500	17	66211	Rpl3l	ribosomal protein L3-like
+ENSMUSG00000002504	17	65962	Nherf2	NHERF family PDZ scaffold protein 2
+ENSMUSG00000002524	15	67959	Puf60	poly-U binding splicing factor 60
+ENSMUSG00000002546	2	99412	Golga2	golgin A2
+ENSMUSG00000002550	2	22245	Uck1	uridine-cytidine kinase 1
+ENSMUSG00000002588	6	18979	Pon1	paraoxonase 1
+ENSMUSG00000002602	7	26362	Axl	AXL receptor tyrosine kinase
+ENSMUSG00000002603	7	21803	Tgfb1	transforming growth factor, beta 1
+ENSMUSG00000002625	17	54194	Akap8l	A kinase anchor protein 8-like
+ENSMUSG00000002633	5	20423	Shh	sonic hedgehog
+ENSMUSG00000002658	17	98053	Gtf2f1	general transcription factor IIF, polypeptide 1
+ENSMUSG00000002660	17	53895	Clpp	caseinolytic mitochondrial matrix peptidase proteolytic subunit
+ENSMUSG00000002664	17	19197	Pspn	persephin
+ENSMUSG00000002668	17	70785	Dennd1c	DENN domain containing 1C
+ENSMUSG00000002679	12	69792	Med6	mediator complex subunit 6
+ENSMUSG00000002688	12	18760	Prkd1	protein kinase D1
+ENSMUSG00000002699	11	16822	Lcp2	lymphocyte cytosolic protein 2
+ENSMUSG00000002718	2	110750	Cse1l	chromosome segregation 1 like
+ENSMUSG00000002731	2	23992	Prkra	protein kinase, interferon inducible double stranded RNA dependent activator
+ENSMUSG00000002733	2	83435	Plekha3	pleckstrin homology domain-containing, family A (phosphoinositide binding specific) member 3
+ENSMUSG00000002741	11	56418	Ykt6	YKT6 v-SNARE homolog (S. cerevisiae)
+ENSMUSG00000002748	5	22385	Baz1b	bromodomain adjacent to zinc finger domain, 1B
+ENSMUSG00000002763	17	224824	Pex6	peroxisomal biogenesis factor 6
+ENSMUSG00000002767	17	27398	Mrpl2	mitochondrial ribosomal protein L2
+ENSMUSG00000002769	17	14711	Gnmt	glycine N-methyltransferase
+ENSMUSG00000002771	7	14814	Grin2d	glutamate receptor, ionotropic, NMDA2D (epsilon 4)
+ENSMUSG00000002778	7	68137	Kdelr1	KDEL (Lys-Asp-Glu-Leu) endoplasmic reticulum protein retention receptor 1
+ENSMUSG00000002797	6	110175	Ggct	gamma-glutamyl cyclotransferase
+ENSMUSG00000002799	12	16450	Jag2	jagged 2
+ENSMUSG00000002803	12	399566	Btbd6	BTB domain containing 6
+ENSMUSG00000002804	12	66174	Nudt14	nudix hydrolase 14
+ENSMUSG00000002814	11	21975	Top3a	topoisomerase (DNA) III alpha
+ENSMUSG00000002825	9	60507	Qtrt1	queuine tRNA-ribosyltransferase catalytic subunit 1
+ENSMUSG00000002835	17	27221	Chaf1a	chromatin assembly factor 1, subunit A
+ENSMUSG00000002846	16	76916	Timmdc1	translocase of inner mitochondrial membrane domain containing 1
+ENSMUSG00000002847	16	85031	Pla1a	phospholipase A1 member A
+ENSMUSG00000002870	6	17216	Mcm2	minichromosome maintenance complex component 2
+ENSMUSG00000002881	1	17936	Nab1	Ngfi-A binding protein 1
+ENSMUSG00000002885	8	26364	Adgre5	adhesion G protein-coupled receptor E5
+ENSMUSG00000002897	6	16172	Il17ra	interleukin 17 receptor A
+ENSMUSG00000002900	12	16777	Lamb1	laminin B1
+ENSMUSG00000002908	8	84036	Kcnn1	potassium intermediate/small conductance calcium-activated channel, subfamily N, member 1
+ENSMUSG00000002944	5	12491	Cd36	CD36 molecule
+ENSMUSG00000002948	8	26400	Map2k7	mitogen-activated protein kinase kinase 7
+ENSMUSG00000002949	8	21856	Timm44	translocase of inner mitochondrial membrane 44
+ENSMUSG00000002957	7	11772	Ap2a2	adaptor-related protein complex 2, alpha 2 subunit
+ENSMUSG00000002963	7	59047	Pnkp	polynucleotide kinase 3'- phosphatase
+ENSMUSG00000002968	7	75613	Med25	mediator complex subunit 25
+ENSMUSG00000002983	7	19698	Relb	avian reticuloendotheliosis viral (v-rel) oncogene related B
+ENSMUSG00000002984	7	53333	Tomm40	translocase of outer mitochondrial membrane 40
+ENSMUSG00000002985	7	11816	Apoe	apolipoprotein E
+ENSMUSG00000002992	7	11813	Apoc2	apolipoprotein C2
+ENSMUSG00000002996	12	73389	Hbp1	high mobility group box transcription factor 1
+ENSMUSG00000002997	12	19088	Prkar2b	protein kinase, cAMP dependent regulatory, type II beta
+ENSMUSG00000003031	6	12576	Cdkn1b	cyclin dependent kinase inhibitor 1B
+ENSMUSG00000003032	4	16600	Klf4	Kruppel-like transcription factor 4 (gut)
+ENSMUSG00000003033	8	11767	Ap1m1	adaptor-related protein complex AP-1, mu subunit 1
+ENSMUSG00000003037	8	17274	Rab8a	RAB8A, member RAS oncogene family
+ENSMUSG00000003039	8	67922	Fam32a	family with sequence similarity 32, member A
+ENSMUSG00000003051	1	13710	Elf3	E74-like factor 3
+ENSMUSG00000003053	19	13095	Cyp2c29	cytochrome P450, family 2, subfamily c, polypeptide 29
+ENSMUSG00000003062	13	76205	Stard3nl	STARD3 N-terminal like
+ENSMUSG00000003068	10	20869	Stk11	serine/threonine kinase 11
+ENSMUSG00000003070	10	13637	Efna2	ephrin A2
+ENSMUSG00000003072	10	66043	Atp5f1d	ATP synthase F1 subunit delta
+ENSMUSG00000003099	7	19060	Ppp5c	protein phosphatase 5, catalytic subunit
+ENSMUSG00000003119	11	69131	Cdk12	cyclin dependent kinase 12
+ENSMUSG00000003123	7	16890	Lipe	lipase, hormone sensitive
+ENSMUSG00000003131	9	18475	Pafah1b2	platelet-activating factor acetylhydrolase, isoform 1b, subunit 2
+ENSMUSG00000003135	1	52846	Cnot11	CCR4-NOT transcription complex, subunit 11
+ENSMUSG00000003153	6	20527	Slc2a3	solute carrier family 2 (facilitated glucose transporter), member 3
+ENSMUSG00000003154	6	60611	Foxj2	forkhead box J2
+ENSMUSG00000003161	5	109552	Sri	sorcin
+ENSMUSG00000003184	7	54131	Irf3	interferon regulatory factor 3
+ENSMUSG00000003200	17	20405	Sh3gl1	SH3-domain GRB2-like 1
+ENSMUSG00000003206	17	50498	Ebi3	Epstein-Barr virus induced gene 3
+ENSMUSG00000003208	17	72886	Yju2	YJU2 splicing factor
+ENSMUSG00000003226	10	19386	Ranbp2	RAN binding protein 2
+ENSMUSG00000003227	10	13608	Edar	ectodysplasin-A receptor
+ENSMUSG00000003228	19	14773	Grk5	G protein-coupled receptor kinase 5
+ENSMUSG00000003233	16	13544	Dvl3	dishevelled segment polarity protein 3
+ENSMUSG00000003235	16	224045	Eif2b5	eukaryotic translation initiation factor 2B, subunit 5 epsilon
+ENSMUSG00000003269	7	19158	Cyth2	cytohesin 2
+ENSMUSG00000003271	7	54200	Sult2b1	sulfotransferase family, cytosolic, 2B, member 1
+ENSMUSG00000003271	7	545963	Sult2b1	sulfotransferase family, cytosolic, 2B, member 1
+ENSMUSG00000003279	17	224997	Dlgap1	DLG associated protein 1
+ENSMUSG00000003283	2	15162	Hck	hemopoietic cell kinase
+ENSMUSG00000003299	9	66163	Mrpl4	mitochondrial ribosomal protein L4
+ENSMUSG00000003308	9	50868	Keap1	kelch-like ECH-associated protein 1
+ENSMUSG00000003309	9	11768	Ap1m2	adaptor protein complex AP-1, mu 2 subunit
+ENSMUSG00000003341	10	67331	Atp8b3	ATPase, class I, type 8B, member 3
+ENSMUSG00000003345	10	103236	Csnk1g2	casein kinase 1, gamma 2
+ENSMUSG00000003346	10	216169	Abhd17a	abhydrolase domain containing 17A
+ENSMUSG00000003352	15	12297	Cacnb3	calcium channel, voltage-dependent, beta 3 subunit
+ENSMUSG00000003360	15	74351	Ddx23	DEAD box helicase 23
+ENSMUSG00000003363	7	18807	Pld3	phospholipase D family member 3
+ENSMUSG00000003378	7	14809	Grik5	glutamate receptor, ionotropic, kainate 5 (gamma 2)
+ENSMUSG00000003379	7	12518	Cd79a	CD79A antigen (immunoglobulin-associated alpha)
+ENSMUSG00000003382	3	27049	Etv3	ets variant 3
+ENSMUSG00000003402	9	19089	Prkcsh	protein kinase C substrate 80K-H
+ENSMUSG00000003411	4	69908	Rab3b	RAB3B, member RAS oncogene family
+ENSMUSG00000003418	2	241230	St8sia6	ST8 alpha-N-acetyl-neuraminide alpha-2,8-sialyltransferase 6
+ENSMUSG00000003421	7	66394	Nosip	nitric oxide synthase interacting protein
+ENSMUSG00000003429	7	27207	Rps11	ribosomal protein S11
+ENSMUSG00000003435	7	20924	Supt5	suppressor of Ty 5, DSIF elongation factor subunit
+ENSMUSG00000003436	7	13389	Dll3	delta like canonical Notch ligand 3
+ENSMUSG00000003437	7	54624	Paf1	Paf1, RNA polymerase II complex component
+ENSMUSG00000003438	7	66525	Timm50	translocase of inner mitochondrial membrane 50
+ENSMUSG00000003444	7	67224	Med29	mediator complex subunit 29
+ENSMUSG00000003452	6	12121	Bicd1	BICD cargo adaptor 1
+ENSMUSG00000003458	1	59287	Ncstn	nicastrin
+ENSMUSG00000003464	1	19298	Pex19	peroxisomal biogenesis factor 19
+ENSMUSG00000003476	6	12922	Crhr2	corticotropin releasing hormone receptor 2
+ENSMUSG00000003477	6	21743	Inmt	indolethylamine N-methyltransferase
+ENSMUSG00000003484	8	72054	Cyp4f18	cytochrome P450, family 4, subfamily f, polypeptide 18
+ENSMUSG00000003500	6	23917	Impdh1	inosine monophosphate dehydrogenase 1
+ENSMUSG00000003518	11	72349	Dusp3	dual specificity phosphatase 3 (vaccinia virus phosphatase VH1-related)
+ENSMUSG00000003526	16	19125	Prodh	proline dehydrogenase
+ENSMUSG00000003528	16	13358	Slc25a1	solute carrier family 25 (mitochondrial carrier, citrate transporter), member 1
+ENSMUSG00000003534	17	12305	Ddr1	discoidin domain receptor family, member 1
+ENSMUSG00000003541	17	15937	Ier3	immediate early response 3
+ENSMUSG00000003545	7	14282	Fosb	FBJ osteosarcoma oncogene B
+ENSMUSG00000003546	17	74764	Klc4	kinesin light chain 4
+ENSMUSG00000003549	7	13870	Ercc1	excision repair cross-complementing rodent repair deficiency, complementation group 1
+ENSMUSG00000003555	19	13074	Cyp17a1	cytochrome P450, family 17, subfamily a, polypeptide 1
+ENSMUSG00000003559	19	57344	As3mt	arsenite methyltransferase
+ENSMUSG00000003573	8	26558	Homer3	homer scaffolding protein 3
+ENSMUSG00000003575	8	382056	Crtc1	CREB regulated transcription coactivator 1
+ENSMUSG00000003585	11	67815	Sec14l2	SEC14-like lipid binding 2
+ENSMUSG00000003604	2	74268	Aven	apoptosis, caspase activation inhibitor
+ENSMUSG00000003617	3	12870	Cp	ceruloplasmin
+ENSMUSG00000003623	5	74114	Crot	carnitine O-octanoyltransferase
+ENSMUSG00000003644	4	20111	Rps6ka1	ribosomal protein S6 kinase polypeptide 1
+ENSMUSG00000003660	2	320632	Snrnp200	small nuclear ribonucleoprotein 200 (U5)
+ENSMUSG00000003662	2	26371	Ciao1	cytosolic iron-sulfur protein assembly 1
+ENSMUSG00000003665	17	15116	Has1	hyaluronan synthase 1
+ENSMUSG00000003680	19	225895	Taf6l	TATA-box binding protein associated factor 6 like
+ENSMUSG00000003721	1	72999	Insig2	insulin induced gene 2
+ENSMUSG00000003731	4	16650	Kpna6	karyopherin subunit alpha 6
+ENSMUSG00000003746	10	17155	Man1a	mannosidase 1, alpha
+ENSMUSG00000003752	7	233011	Itpkc	inositol 1,4,5-trisphosphate 3-kinase C
+ENSMUSG00000003762	7	76889	Coq8b	coenzyme Q8B
+ENSMUSG00000003778	18	78656	Brd8	bromodomain containing 8
+ENSMUSG00000003779	18	19348	Kif20a	kinesin family member 20A
+ENSMUSG00000003808	8	66590	Farsa	phenylalanyl-tRNA synthetase, alpha subunit
+ENSMUSG00000003809	8	270076	Gcdh	glutaryl-Coenzyme A dehydrogenase
+ENSMUSG00000003812	8	13423	Dnase2a	deoxyribonuclease II alpha
+ENSMUSG00000003812	8	100503676	Dnase2a	deoxyribonuclease II alpha
+ENSMUSG00000003813	8	19358	Rad23a	RAD23 homolog A, nucleotide excision repair protein
+ENSMUSG00000003814	8	12317	Calr	calreticulin
+ENSMUSG00000003824	8	71846	Syce2	synaptonemal complex central element protein 2
+ENSMUSG00000003848	8	67619	Nob1	NIN1/RPN12 binding protein 1 homolog
+ENSMUSG00000003849	8	18104	Nqo1	NAD(P)H dehydrogenase, quinone 1
+ENSMUSG00000003863	7	76787	Ppfia3	protein tyrosine phosphatase, receptor type, f polypeptide (PTPRF), interacting protein (liprin), alpha 3
+ENSMUSG00000003865	7	14936	Gys1	glycogen synthase 1, muscle
+ENSMUSG00000003868	7	20174	Ruvbl2	RuvB-like AAA ATPase 2
+ENSMUSG00000003872	7	22342	Lin7b	lin-7 homolog B, crumbs cell polarity complex component
+ENSMUSG00000003873	7	12028	Bax	BCL2-associated X protein
+ENSMUSG00000003882	15	16197	Il7r	interleukin 7 receptor
+ENSMUSG00000003923	10	21780	Tfam	transcription factor A, mitochondrial
+ENSMUSG00000003934	11	13643	Efnb3	ephrin B3
+ENSMUSG00000003970	15	26961	Rpl8	ribosomal protein L8
+ENSMUSG00000003974	5	108069	Grm3	glutamate receptor, metabotropic 3
+ENSMUSG00000004018	11	67030	Fancl	Fanconi anemia, complementation group L
+ENSMUSG00000004032	3	14866	Gstm5	glutathione S-transferase, mu 5
+ENSMUSG00000004035	3	68312	Gstm7	glutathione S-transferase, mu 7
+ENSMUSG00000004038	3	14864	Gstm3	glutathione S-transferase, mu 3
+ENSMUSG00000004040	11	20848	Stat3	signal transducer and activator of transcription 3
+ENSMUSG00000004043	11	20850	Stat5a	signal transducer and activator of transcription 5A
+ENSMUSG00000004044	11	19285	Cavin1	caveolae associated 1
+ENSMUSG00000004054	19	26403	Map3k11	mitogen-activated protein kinase kinase kinase 11
+ENSMUSG00000004056	7	11652	Akt2	thymoma viral proto-oncogene 2
+ENSMUSG00000004069	16	83945	Dnaja3	DnaJ heat shock protein family (Hsp40) member A3
+ENSMUSG00000004070	16	15369	Hmox2	heme oxygenase 2
+ENSMUSG00000004085	2	65964	Map3k20	mitogen-activated protein kinase kinase kinase 20
+ENSMUSG00000004096	9	66070	Cwc15	CWC15 spliceosome-associated protein
+ENSMUSG00000004098	9	53867	Col5a3	collagen, type V, alpha 3
+ENSMUSG00000004099	9	13433	Dnmt1	DNA methyltransferase 1
+ENSMUSG00000004110	1	12290	Cacna1e	calcium channel, voltage-dependent, R type, alpha 1E subunit
+ENSMUSG00000004113	2	12287	Cacna1b	calcium channel, voltage-dependent, N type, alpha 1B subunit
+ENSMUSG00000004127	3	108943	Trmt10a	tRNA methyltransferase 10A
+ENSMUSG00000004151	12	14009	Etv1	ets variant 1
+ENSMUSG00000004187	15	16581	Kifc2	kinesin family member C2
+ENSMUSG00000004207	10	19156	Psap	prosaposin
+ENSMUSG00000004221	X	16151	Ikbkg	inhibitor of kappaB kinase gamma
+ENSMUSG00000004231	19	18504	Pax2	paired box 2
+ENSMUSG00000004233	3	70560	Wars2	tryptophanyl tRNA synthetase 2 (mitochondrial)
+ENSMUSG00000004263	6	13498	Atn1	atrophin 1
+ENSMUSG00000004264	6	12034	Phb2	prohibitin 2
+ENSMUSG00000004266	6	15170	Ptpn6	protein tyrosine phosphatase, non-receptor type 6
+ENSMUSG00000004267	6	13807	Eno2	enolase 2, gamma neuronal
+ENSMUSG00000004268	6	14791	Emg1	EMG1 N1-specific pseudouridine methyltransferase
+ENSMUSG00000004270	6	14792	Lpcat3	lysophosphatidylcholine acyltransferase 3
+ENSMUSG00000004285	6	66144	Atp6v1f	ATPase, H+ transporting, lysosomal V1 subunit F
+ENSMUSG00000004296	11	16160	Il12b	interleukin 12b
+ENSMUSG00000004317	X	12728	Clcn5	chloride channel, voltage-sensitive 5
+ENSMUSG00000004319	8	12725	Clcn3	chloride channel, voltage-sensitive 3
+ENSMUSG00000004328	7	53417	Hif3a	hypoxia inducible factor 3, alpha subunit
+ENSMUSG00000004341	13	75512	Gpx6	glutathione peroxidase 6
+ENSMUSG00000004344	13	14780	Gpx5	glutathione peroxidase 5
+ENSMUSG00000004347	6	18575	Pde1c	phosphodiesterase 1C
+ENSMUSG00000004356	10	70683	Utp20	UTP20 small subunit processome component
+ENSMUSG00000004364	1	26554	Cul3	cullin 3
+ENSMUSG00000004366	16	20604	Sst	somatostatin
+ENSMUSG00000004371	7	16156	Il11	interleukin 11
+ENSMUSG00000004383	8	16795	Large1	LARGE xylosyl- and glucuronyltransferase 1
+ENSMUSG00000004415	5	140709	Col26a1	collagen, type XXVI, alpha 1
+ENSMUSG00000004446	6	12122	Bid	BH3 interacting domain death agonist
+ENSMUSG00000004451	1	64143	Ralb	v-ral simian leukemia viral oncogene B
+ENSMUSG00000004455	5	19047	Ppp1cc	protein phosphatase 1 catalytic subunit gamma
+ENSMUSG00000004455	5	434233	Ppp1cc	protein phosphatase 1 catalytic subunit gamma
+ENSMUSG00000004460	16	67838	Dnajb11	DnaJ heat shock protein family (Hsp40) member B11
+ENSMUSG00000004500	7	243834	Zfp324	zinc finger protein 324
+ENSMUSG00000004508	7	14389	Gab2	growth factor receptor bound protein 2-associated protein 2
+ENSMUSG00000004535	6	52440	Tax1bp1	Tax1 (human T cell leukemia virus type I) binding protein 1

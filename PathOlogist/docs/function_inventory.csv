@@ -1,0 +1,234 @@
+Original file,Original function,New MATLAB,New Python (pathologist.),Action,Note
+PathOlogist.m,PathOlogist,PathOlogist,gui.Main,Revised,GUIDE gui_mainfcn replaced by po_ui
+PathOlogist.m,PathOlogist_OpeningFcn,PathOlogist,gui.Main,Replaced,section of the one window
+PathOlogist.m,PathOlogist_OutputFcn,PathOlogist,gui.Main,Replaced,section of the one window
+PathOlogist.m,load_dataButton_Callback,PathOlogist,gui.Main,Replaced,section of the one window
+PathOlogist.m,calc_pwButton_Callback,PathOlogist,gui.Main,Replaced,section of the one window
+PathOlogist.m,draw_pwButton_Callback,PathOlogist,gui.Main,Replaced,section of the one window
+PathOlogist.m,sample_dataButton_Callback,PathOlogist,gui.Main,Replaced,section of the one window
+PathOlogist.m,heatmapButton_Callback,PathOlogist,gui.Main,Replaced,section of the one window
+PathOlogist.m,analyzeButton_Callback,PathOlogist,gui.Main,Replaced,section of the one window
+PathOlogist.m,checkbox7_Callback,-,-,Removed,empty callback
+PathOlogist.m,checkbox8_Callback,-,-,Removed,empty callback
+PathOlogist.m,udpCheck_Callback,-,-,Removed,empty callback
+PathOlogist.m,loadCheck_Callback,-,-,Removed,empty callback
+PathOlogist.m,drawCheck_Callback,-,-,Removed,empty callback
+PathOlogist.m,samplesCheck_Callback,-,-,Removed,empty callback
+PathOlogist.m,pwCheck_Callback,-,-,Removed,empty callback
+PathOlogist.m,calculateCheck_Callback,-,-,Removed,empty callback
+RMA_gui.m,RMA_gui,"pg_normalize/calc, po_normcounts","gui.NormPage, normalize.normalize_counts",Replaced,array RMA replaced by TMM + voom on raw counts
+RMA_gui.m,RMA_gui_OpeningFcn,"pg_normalize/calc, po_normcounts","gui.NormPage, normalize.normalize_counts",Replaced,array RMA replaced by TMM + voom on raw counts
+RMA_gui.m,RMA_gui_OutputFcn,"pg_normalize/calc, po_normcounts","gui.NormPage, normalize.normalize_counts",Replaced,array RMA replaced by TMM + voom on raw counts
+RMA_gui.m,celButton_Callback,"pg_normalize/calc, po_normcounts","gui.NormPage, normalize.normalize_counts",Replaced,array RMA replaced by TMM + voom on raw counts
+RMA_gui.m,cdfButton_Callback,"pg_normalize/calc, po_normcounts","gui.NormPage, normalize.normalize_counts",Replaced,array RMA replaced by TMM + voom on raw counts
+RMA_gui.m,calculateButton_Callback,"pg_normalize/calc, po_normcounts","gui.NormPage, normalize.normalize_counts",Replaced,array RMA replaced by TMM + voom on raw counts
+RMA_gui.m,pushbutton5_Callback,-,-,Removed,empty callback or GUIDE start-up code
+UDP_gui.m,UDP_gui,pg_files,"gui.InputPage, gui.UdpPage",Merged,one load window for raw counts
+UDP_gui.m,UDP_gui_OpeningFcn,pg_files,"gui.InputPage, gui.UdpPage",Merged,one load window for raw counts
+UDP_gui.m,UDP_gui_OutputFcn,pg_files,"gui.InputPage, gui.UdpPage",Merged,one load window for raw counts
+UDP_gui.m,chipMenu_CreateFcn,-,-,Removed,empty callback or GUIDE start-up code
+UDP_gui.m,sample_labelButton_Callback,pg_files,"gui.InputPage, gui.UdpPage",Merged,one load window for raw counts
+UDP_gui.m,calculateButton_Callback,pg_files,"gui.InputPage, gui.UdpPage",Merged,one load window for raw counts
+UDP_gui.m,chipMenu_Callback,pg_files,"gui.InputPage, gui.UdpPage",Merged,one load window for raw counts
+UDP_gui.m,nextButton_Callback,pg_files,"gui.InputPage, gui.UdpPage",Merged,one load window for raw counts
+UDP_gui.m,returnButton_Callback,pg_files,"gui.InputPage, gui.UdpPage",Merged,one load window for raw counts
+UDP_gui.m,PUD_calc,-,udp.percentile,Kept,min-max scaling; Python only
+UDP_gui.m,UDP_calc,po_udp,udp.udp_calc,Replaced,one implementation
+UDP_gui.m,updateWaitbar,po_progress,gui.Task,Replaced,
+UDP_gui.m,deleteIfValid,po_waitbar,gui.Task,Replaced,
+UDP_gui.m,mixgam_zig_auto_strict,po_gamma2,gamma2.udp_block,Replaced,zero-inflated branch was never reached; zero counts now stay 0 and are not fitted
+UDP_gui.m,em_fit_2gamma,po_gamma2/fit_mixture,gamma2.fit_mixture,Replaced,responsibilities were used in reverse and the likelihood was added twice
+UDP_gui.m,computeGammaOverlap,po_gamma2/overlap,gamma2.overlap,Kept,same formula
+UDP_gui.m,fastGamFit,po_gamma2/shape_of,gamma2.fit_single,Replaced,exact maximum likelihood instead of an approximation
+UDP_gui.m,fastGamFitWeighted,po_gamma2/shape_of,gamma2._shape,Replaced,same
+UDP_gui.m,getP_Present_Absent_vec_fast,po_gamma2,gamma2.posterior,Replaced,
+UDP_gui.m,getP_Present_Absent_vec_gpu,-,-,Removed,GPU copy of the same formula; the vectorised version does not need it
+UDP_gui.m,TMM_Voom_Normalize,po_normcounts,normalize.normalize_counts,Rewritten,always returned NaN; now equal to edgeR/limma
+analyzepws_gui.m,analyzepws_gui,pg_tests,"gui.TestPage, GeneTestPage",Replaced,separate window; now a section of the one window
+analyzepws_gui.m,analyzepws_gui_OpeningFcn,pg_tests,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,analyzepws_gui_OutputFcn,pg_tests,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,goButton_Callback,pg_tests/run_test,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,sampleclassPanel_SelectionChangeFcn,-,-,Removed,uses controls that the window does not contain
+analyzepws_gui.m,returnButton_Callback,pg_tests,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,writeButton_Callback,po_ui/write_files,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,setgroupButton_Callback,pg_tests,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,heatmapButton_Callback,pg_tests/to_heat,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,test_typePanel_SelectionChangeFcn,pg_tests,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,pushbutton9_Callback,pg_tests,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,plotButton_Callback,po_viewresult,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,checkbox1_Callback,pg_tests,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,group1Listbox_Callback,-,-,Removed,empty callback
+analyzepws_gui.m,group1Listbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+analyzepws_gui.m,group2Listbox_Callback,-,-,Removed,empty callback
+analyzepws_gui.m,group2Listbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+analyzepws_gui.m,minsamplesPopup_Callback,-,-,Removed,empty callback
+analyzepws_gui.m,minsamplesPopup_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+analyzepws_gui.m,corr_classListbox_Callback,-,-,Removed,empty callback
+analyzepws_gui.m,top_pwsText_Callback,pg_tests,"gui.TestPage, GeneTestPage",Replaced,section of the one window
+analyzepws_gui.m,percentText_Callback,-,-,Removed,empty callback
+analyzepws_gui.m,percentText_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+analyzepws_gui.m,corr_classListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+analyzepws_gui.m,indicesEdit_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+analyzepws_gui.m,indicesEdit_Callback,-,-,Removed,empty callback
+analyzepws_gui.m,samplesListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+analyzepws_gui.m,samplesListbox_Callback,-,-,Removed,empty callback
+analyzepws_gui.m,get_pwgenesLL,po_genesets,data.PathwayDB.gene_sets,Replaced,gene sets are read from pathologist.gmt.txt
+analyzepws_gui.m,get_parsedlink,po_parselink,metrics.parse_link,Merged,
+analyzepws_gui.m,HitTest,-,-,Removed,gene hits are no longer part of the program (2026.13)
+analyzepws_gui.m,testfisheromnibus,-,-,Removed,used by the gene-hits test only (2026.13)
+analyzepws_gui.m,write_data,po_writeresult,analysis.write_result,Revised,column count was wrong for survival
+analyzepws_gui.m,randomCheck_Callback,pg_tests/run_test,"gui.TestPage, GeneTestPage.run_test",Merged,check box is read when the test runs
+calcpw_gui.m,calcpw_gui,pg_scores,gui.MetricPage,Replaced,separate window; now a section of the one window
+calcpw_gui.m,calcpw_gui_OpeningFcn,pg_scores,gui.MetricPage,Replaced,section of the one window
+calcpw_gui.m,calcpw_gui_OutputFcn,pg_scores,gui.MetricPage,Replaced,section of the one window
+calcpw_gui.m,calculateButton_Callback,pg_scores/calc,gui.MetricPage,Replaced,section of the one window
+calcpw_gui.m,nUpdateWaitbar,po_progress,gui.Task,Replaced,
+calcpw_gui.m,get_molList,po_model,metrics.MoleculeModel,Merged,one copy for calculation and drawing
+calcpw_gui.m,local_cell_value,-,-,Removed,not needed
+calcpw_gui.m,get_class,po_molprob,metrics.MoleculeModel.prob,Merged,
+calcpw_gui.m,get_probs,po_molprob,metrics.MoleculeModel.prob,Merged,
+calcpw_gui.m,get_parsedlink,po_parselink,metrics.parse_link,Merged,
+calcpw_gui.m,get_proberows,po_molecule/gene,metrics.MoleculeModel.gene,Merged,
+calcpw_gui.m,get_pr,po_molprob,metrics.MoleculeModel.prob,Merged,
+calcpw_gui.m,pw_calc,po_pwcalc,metrics.score_rows,Kept,vectorised over samples; genes that are not in the data are skipped; every gene counts once
+calcpw_gui.m,nextButton_Callback,pg_scores,gui.MetricPage,Replaced,section of the one window
+calcpw_gui.m,returnButton_Callback,pg_scores,gui.MetricPage,Replaced,section of the one window
+calcpw_gui.m,samplesListbox_Callback,-,-,Removed,empty callback
+calcpw_gui.m,samplesListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+calcpw_gui.m,allCheck_Callback,pg_scores,gui.MetricPage,Replaced,section of the one window
+calcpw_gui.m,pw_Listbox_Callback,-,-,Removed,empty callback
+calcpw_gui.m,pw_Listbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+calcpw_gui.m,checkbox1_Callback,pg_scores,gui.MetricPage,Replaced,section of the one window
+create_pw.m,create_pw,create_pw,network.create_pw,Revised,needed two files that are not in the original package
+create_pw.m,get_molList,po_model,metrics.MoleculeModel,Merged,one copy for calculation and drawing
+create_pw.m,pw_draw,po_drawnetwork,network.Network.draw,Merged,
+create_pw.m,make_BG,"po_network, po_layered",network.Network.layout,Merged,
+create_pw.m,bg2text,po_writenetwork,network.Network.write_text,Merged,
+drawpw_gui.m,drawpw_gui,pg_network,gui.DrawPage,Replaced,separate window; now a section of the one window
+drawpw_gui.m,drawpw_gui_OpeningFcn,pg_network,gui.DrawPage,Replaced,section of the one window
+drawpw_gui.m,drawpw_gui_OutputFcn,pg_network,gui.DrawPage,Replaced,section of the one window
+drawpw_gui.m,draw_pwButton_Callback,pg_network/draw,gui.DrawPage,Replaced,section of the one window
+drawpw_gui.m,pw_draw,"po_drawnetwork, po_network",network.Network.draw,Replaced,"biograph/digraph drawing with the paper's colours, shapes and widths"
+drawpw_gui.m,make_BG,"po_network, po_layered",network.Network.layout,Replaced,biograph object and dolayout
+drawpw_gui.m,bg2text,po_writenetwork,network.Network.write_text,Revised,call had been commented out
+drawpw_gui.m,get_molList,po_model,metrics.MoleculeModel,Merged,one copy for calculation and drawing
+drawpw_gui.m,get_probs,po_molprob,metrics.MoleculeModel.prob,Merged,
+drawpw_gui.m,get_class,po_molprob,metrics.MoleculeModel.prob,Merged,
+drawpw_gui.m,get_parsedlink,po_parselink,metrics.parse_link,Merged,
+drawpw_gui.m,get_proberows,po_molecule/gene,metrics.MoleculeModel.gene,Merged,
+drawpw_gui.m,get_pr,po_molprob,metrics.MoleculeModel.prob,Merged,
+drawpw_gui.m,pw_calc,po_pwcalc,metrics.score_rows,Kept,vectorised over samples; genes that are not in the data are skipped; every gene counts once
+drawpw_gui.m,nodeclick,po_drawnetwork,network.Network.open_gene,Replaced,was not connected; opens NCBI Gene in place of the closed CGAP pages
+drawpw_gui.m,returnButton_Callback,pg_network,gui.DrawPage,Replaced,section of the one window
+drawpw_gui.m,addpw_levels,po_addlevels,network.add_levels,Kept,vectorised
+drawpw_gui.m,textCheck_Callback,-,-,Removed,empty callback
+drawpw_gui.m,excelRadio_Callback,-,-,Removed,empty callback
+drawpw_gui.m,textRadio_Callback,-,-,Removed,empty callback
+drawpw_gui.m,bgCheck_Callback,-,-,Removed,empty callback
+drawpw_gui.m,addlevelCheck_Callback,-,-,Removed,empty callback
+drawpw_gui.m,samplesListbox_Callback,-,-,Removed,empty callback
+drawpw_gui.m,samplesListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+drawpw_gui.m,pw_Listbox_Callback,-,-,Removed,empty callback
+drawpw_gui.m,pw_Listbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+entersampledata_gui.m,entersampledata_gui,pg_samples,gui.SamplePage.paste,Replaced,separate window; now a section of the one window
+entersampledata_gui.m,entersampledata_gui_OpeningFcn,pg_samples,gui.SamplePage.paste,Replaced,section of the one window
+entersampledata_gui.m,entersampledata_gui_OutputFcn,pg_samples,gui.SamplePage.paste,Replaced,section of the one window
+entersampledata_gui.m,dataText_Callback,pg_samples,gui.SamplePage.paste,Replaced,section of the one window
+entersampledata_gui.m,dataText_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+entersampledata_gui.m,pushbutton1_Callback,pg_samples,gui.SamplePage.paste,Replaced,section of the one window
+entersampledata_gui.m,pushbutton2_Callback,pg_samples,gui.SamplePage.paste,Replaced,section of the one window
+entersampledata_gui.m,clearButton_Callback,pg_samples,gui.SamplePage.paste,Replaced,section of the one window
+entersampledata_gui.m,samplesListbox_Callback,-,gui.SamplePage,Removed,had no effect on the edit box
+entersampledata_gui.m,samplesListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+kmplot.m,kmplot,kmplot (unchanged),"analysis.kaplan_meier, plots.km_single",Kept,
+loaddata_gui.m,loaddata_gui,pg_files,gui.InputPage,Replaced,separate window; now a section of the one window
+loaddata_gui.m,loaddata_gui_OpeningFcn,pg_files,gui.InputPage,Replaced,section of the one window
+loaddata_gui.m,loaddata_gui_OutputFcn,pg_files,gui.InputPage,Replaced,section of the one window
+loaddata_gui.m,chipMenu_CreateFcn,po_ui,gui.InputPage.build,Removed,menu now lists gene ID types
+loaddata_gui.m,update_loaddata,pg_files,gui.InputPage,Replaced,section of the one window
+loaddata_gui.m,find_fileButton_Callback,pg_files,gui.InputPage,Replaced,section of the one window
+loaddata_gui.m,loadData,"pg_files, po_readcounts",data.read_counts,Replaced,raw counts; unsuitable input is refused
+loaddata_gui.m,clear_data1Button_Callback,pg_files/wipe,gui.InputPage,Replaced,section of the one window
+loaddata_gui.m,clear_data2Button_Callback,pg_files/wipe,gui.InputPage,Replaced,section of the one window
+loaddata_gui.m,chipMenu_Callback,pg_files/set_ids,gui.InputPage,Replaced,section of the one window
+loaddata_gui.m,backButton_Callback,pg_files,gui.InputPage,Replaced,section of the one window
+loaddata_gui.m,rma_calcButton_Callback,pg_normalize/calc,gui.InputPage,Replaced,section of the one window
+loaddata_gui.m,udp_calcButton_Callback,pg_updown/calc,gui.InputPage,Replaced,section of the one window
+loaddata_gui.m,UDP_calc,"po_udp, po_gamma2",udp.udp_calc,Revised,two separated gammas on the non-zero samples; parallel; zero counts stay 0
+loaddata_gui.m,nUpdateWaitbar,"po_progress, po_waitbar",gui.Task,Replaced,"one progress helper, can be cancelled"
+loaddata_gui.m,mixgam,po_gamma2/fit_mixture,gamma2.fit_mixture,Replaced,"EM from 8 fixed or seeded starts, BIC and AIC, overlap"
+loaddata_gui.m,getP_Present_Absent_x,po_gamma2,gamma2.posterior,Replaced,"posterior probability, never decreasing with expression"
+loaddata_gui.m,button_enable,pg_files,gui.InputPage,Replaced,section of the one window
+loaddata_gui.m,sample_labelsButton_Callback,pg_files,gui.InputPage,Replaced,section of the one window
+pw_corr.m,pw_corr,pw_corr,analysis.difference_correlation,Revised,script turned into a function
+sampledata_gui.m,sampledata_gui,pg_samples,gui.SamplePage,Replaced,separate window; now a section of the one window
+sampledata_gui.m,sampledata_gui_OpeningFcn,pg_samples,gui.SamplePage,Replaced,section of the one window
+sampledata_gui.m,sampledata_gui_OutputFcn,pg_samples,gui.SamplePage,Replaced,section of the one window
+sampledata_gui.m,pushbutton16_Callback,pg_samples,gui.SamplePage,Replaced,section of the one window
+sampledata_gui.m,IDsListbox_Callback,pg_samples,gui.SamplePage,Replaced,section of the one window
+sampledata_gui.m,IDsListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+sampledata_gui.m,LabelsListbox_Callback,-,-,Removed,empty callback
+sampledata_gui.m,LabelsListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+sampledata_gui.m,ClassListbox_Callback,-,-,Removed,empty callback
+sampledata_gui.m,ClassListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+sampledata_gui.m,ValueListbox_Callback,-,-,Removed,empty callback
+sampledata_gui.m,ValueListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+sampledata_gui.m,TimeListbox_Callback,-,-,Removed,empty callback
+sampledata_gui.m,TimeListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+sampledata_gui.m,SurvivalListbox_Callback,-,-,Removed,empty callback
+sampledata_gui.m,SurvivalListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+sampledata_gui.m,CensorListbox_Callback,-,-,Removed,empty callback
+sampledata_gui.m,CensorListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+sampledata_gui.m,pushbutton11_Callback,pg_samples,gui.SamplePage,Replaced,section of the one window
+sampledata_gui.m,uipanel3_SelectionChangeFcn,pg_samples,gui.SamplePage,Replaced,section of the one window
+sampledata_gui.m,nextButton_Callback,pg_samples,gui.SamplePage,Replaced,section of the one window
+selectpw_gui.m,selectpw_gui,pg_scores,gui.PickList,Replaced,separate window; now a section of the one window
+selectpw_gui.m,selectpw_gui_OpeningFcn,pg_scores,gui.PickList,Replaced,section of the one window
+selectpw_gui.m,selectpw_gui_OutputFcn,pg_scores,gui.PickList,Replaced,section of the one window
+selectpw_gui.m,pw_Listbox_Callback,-,-,Removed,empty callback
+selectpw_gui.m,pw_Listbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+selectpw_gui.m,backButton_Callback,pg_scores,gui.PickList,Replaced,section of the one window
+selectpw_gui.m,nextButton_Callback,pg_scores,gui.PickList,Replaced,section of the one window
+selectpw_gui.m,checkbox1_Callback,pg_scores,gui.PickList,Replaced,section of the one window
+selectpw_gui.m,choose_pwPanel_SelectionChangeFcn,-,-,Removed,empty callback
+selectsample_gui.m,selectsample_gui,pg_scores,gui.PickList,Replaced,separate window; now a section of the one window
+selectsample_gui.m,selectsample_gui_OpeningFcn,pg_scores,gui.PickList,Replaced,section of the one window
+selectsample_gui.m,selectsample_gui_OutputFcn,pg_scores,gui.PickList,Replaced,section of the one window
+selectsample_gui.m,samplesListbox_Callback,-,-,Removed,empty callback
+selectsample_gui.m,samplesListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+selectsample_gui.m,returnButton_Callback,pg_scores,gui.PickList,Replaced,section of the one window
+selectsample_gui.m,allCheck_Callback,pg_scores,gui.PickList,Replaced,section of the one window
+selectsample_gui.m,uipanel3_SelectionChangeFcn,-,-,Removed,uses controls that the window does not contain
+selectsample_gui.m,nextButton_Callback,pg_scores,gui.PickList,Replaced,section of the one window
+selectsample_gui.m,choose_samplesPanel_SelectionChangeFcn,-,-,Removed,uses controls that the window does not contain
+setDefaultValues.m,setDefaultValues,setDefaultValues (unchanged),keyword arguments,Kept,
+start_gui.m,start_gui,PathOlogist,gui.Main,Removed,choice between CEL files and loaded data; input is now raw counts
+start_gui.m,start_gui_OpeningFcn,PathOlogist,gui.Main,Removed,choice between CEL files and loaded data; input is now raw counts
+start_gui.m,start_gui_OutputFcn,PathOlogist,gui.Main,Removed,choice between CEL files and loaded data; input is now raw counts
+start_gui.m,RMAButton_Callback,PathOlogist,gui.Main,Removed,choice between CEL files and loaded data; input is now raw counts
+start_gui.m,LoadButton_Callback,-,-,Removed,empty callback or GUIDE start-up code
+view_heatmaps.m,view_heatmaps,pg_heatmap,"gui.HeatPage, GeneHeatPage",Replaced,separate window; now a section of the one window
+view_heatmaps.m,view_heatmaps_OpeningFcn,pg_heatmap,"gui.HeatPage, GeneHeatPage",Replaced,section of the one window
+view_heatmaps.m,view_heatmaps_OutputFcn,pg_heatmap,"gui.HeatPage, GeneHeatPage",Replaced,section of the one window
+view_heatmaps.m,actCheck_Callback,-,-,Removed,empty callback
+view_heatmaps.m,conCheck_Callback,-,-,Removed,empty callback
+view_heatmaps.m,checkbox4_Callback,-,-,Removed,empty callback
+view_heatmaps.m,checkbox5_Callback,-,-,Removed,empty callback
+view_heatmaps.m,checkbox6_Callback,-,-,Removed,empty callback
+view_heatmaps.m,checkbox7_Callback,-,-,Removed,empty callback
+view_heatmaps.m,select_samplesButton_Callback,pg_heatmap,"gui.HeatPage, GeneHeatPage",Replaced,section of the one window
+view_heatmaps.m,classListbox_Callback,-,-,Removed,empty callback
+view_heatmaps.m,classListbox_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+view_heatmaps.m,variable_pwsEdit_Callback,-,-,Removed,empty callback
+view_heatmaps.m,variable_pwsEdit_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+view_heatmaps.m,select_pwsButton_Callback,pg_heatmap,"gui.HeatPage, GeneHeatPage",Replaced,section of the one window
+view_heatmaps.m,returnButton_Callback,pg_heatmap,"gui.HeatPage, GeneHeatPage",Replaced,section of the one window
+view_heatmaps.m,nextButton_Callback,pg_heatmap,"gui.HeatPage, GeneHeatPage",Replaced,section of the one window
+view_heatmaps.m,viewButton_Callback,pg_heatmap/draw,"gui.HeatPage, GeneHeatPage",Replaced,section of the one window
+view_heatmaps.m,pushbutton8_Callback,-,-,Removed,empty callback
+view_pws.m,view_pws,pg_heatmap,"gui.HeatPage, GeneHeatPage",Replaced,separate window; now a section of the one window
+view_pws.m,view_pws_OpeningFcn,pg_heatmap,"gui.HeatPage, GeneHeatPage",Replaced,section of the one window
+view_pws.m,view_pws_OutputFcn,pg_heatmap,"gui.HeatPage, GeneHeatPage",Replaced,section of the one window
+view_pws.m,listbox1_Callback,-,-,Removed,empty callback
+view_pws.m,listbox1_CreateFcn,po_ui,-,Removed,GUIDE start-up code (background colour only)
+view_pws.m,pushbutton1_Callback,pg_heatmap,"gui.HeatPage, GeneHeatPage",Replaced,section of the one window
